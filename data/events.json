@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-11-28T12:44:49.072Z",
+  "lastUpdated": "2026-11-28T18:33:34.385Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.4,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 32,
     "poolOccupancy": {
-      "occupied": 10,
+      "occupied": 11,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 8,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -561,23 +561,6 @@
       "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
     },
     {
-      "id": "hb-mdko-culture-2026-11-28-1500-vanoce-s-kalamajkou",
-      "category": "culture",
-      "subcategory": "theatre",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Městské divadlo a kino Ostrov",
-      "title": "Vánoce s Kalamajkou",
-      "subtitle": "Od Martina do Tří králů • Vstupné: vstupné dobrovolné",
-      "date": "2026-11-28",
-      "startTime": "15:00",
-      "startIso": "2026-11-28T14:00:00.000Z",
-      "endIso": "2026-11-28T16:00:00.000Z",
-      "url": "https://mdko.cz/program-divadla/vanoce-s-kalamajkou-3.html",
-      "sourceUrl": "https://mdko.cz/program-divadla/vanoce-s-kalamajkou-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7845.jpg?m=1791476995"
-    },
-    {
       "id": "humpolec-culture-2026-11-28-1630-starocesky-jarmarek-s-mikulassskou-nadil",
       "category": "culture",
       "subcategory": "event",
@@ -659,23 +642,6 @@
       "url": "https://humpolec.cz/akce/janette-de-la-colette-cas-radosti/",
       "sourceUrl": "https://humpolec.cz/akce/janette-de-la-colette-cas-radosti/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-11-28-1900-hunger-games-usvit-sklizne",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Hunger Games: Úsvit sklizně",
-      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / 159 min.",
-      "date": "2026-11-28",
-      "startTime": "19:00",
-      "startIso": "2026-11-28T18:00:00.000Z",
-      "endIso": "2026-11-28T20:39:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(fvbxuezlvvdbr2wpux4zyxo2))/akce3.aspx?id=lc7BR9UUZZCNcnoC3N6t2g",
-      "sourceUrl": "https://mdko.cz/program-kina/hunger-games-usvit-sklizne-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7935.jpg?m=1794320109"
     },
     {
       "id": "hb-kdostrov-2026-11-28-1900-rcz-rammstein-tribute-show",
@@ -1616,6 +1582,23 @@
       "note": "Mikuláššské plavání pro rodiny",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "svetla-skating-2026-12-05-1515-1715",
+      "category": "sport",
+      "subcategory": "ice_skating",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Zimní stadion Pěšinky",
+      "title": "Veřejné bruslení",
+      "date": "2026-12-05",
+      "startTime": "15:15",
+      "endTime": "17:15",
+      "startIso": "2026-12-05T14:15:00.000Z",
+      "endIso": "2026-12-05T16:15:00.000Z",
+      "url": "https://www.pesinky.cz/verejne-brusleni-7",
+      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-7",
+      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
     },
     {
       "id": "hb-pool-2026-12-05-1530-2130",
@@ -2643,6 +2626,23 @@
       "imageUrl": "https://attendio-library.attendio.online/c507e5ea7beedbfecd01353a2d509bfb288193d0.jpg"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-20-1700-avengers-doomsday-3d",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Avengers: Doomsday - 3D",
+      "subtitle": "Fantasy, Sci-fi / titulky • Vstupné: 180,- / od 12 let / min.",
+      "date": "2026-12-20",
+      "startTime": "17:00",
+      "startIso": "2026-12-20T16:00:00.000Z",
+      "endIso": "2026-12-20T18:00:00.000Z",
+      "url": "https://mdko.cz/program-kina/avengers-doomsday-3d.html",
+      "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-3d.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7986.jpg?m=1795602303"
+    },
+    {
       "id": "svetla-kytice-131628",
       "category": "culture",
       "subcategory": "concert",
@@ -2759,7 +2759,7 @@
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2799,7 +2799,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",

@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-29T00:38:17.325Z",
+  "lastUpdated": "2026-11-29T06:50:56.903Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.7,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 27.8,
+    "kidsPoolTempC": 32.4,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -177,6 +177,22 @@
       "endIso": "2026-11-25T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "humpolec-culture-2026-11-25-1000-putovani-za-predky",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Skanzen Zichpil",
+      "title": "Putování za předky",
+      "date": "2026-11-25",
+      "startTime": "10:00",
+      "startIso": "2026-11-25T09:00:00.000Z",
+      "endIso": "2026-11-25T11:00:00.000Z",
+      "url": "https://humpolec.cz/akce/putovani-za-predky/",
+      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
     },
     {
       "id": "hb-sauna-2026-11-25-1400-2100",
@@ -359,6 +375,22 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-11-28-1100-vanocni-dilnicky-v-klastere-zeliv",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Vánoční dílničky v Klášteře Želiv",
+      "date": "2026-11-28",
+      "startTime": "11:00",
+      "startIso": "2026-11-28T10:00:00.000Z",
+      "endIso": "2026-11-28T12:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-dilnicky-v-klastere-zeliv/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-dilnicky-v-klastere-zeliv/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
+    },
+    {
       "id": "hb-sauna-2026-11-28-1400-2100",
       "category": "sport",
       "subcategory": "sauna",
@@ -424,6 +456,24 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-11-29-1000-tovarna-na-krasno",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "8SMIČKA – zóna pro umění",
+      "title": "Továrna na krásno",
+      "subtitle": "8 Kč • Probíhá do 31. 10.",
+      "date": "2026-11-29",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "startIso": "2026-11-29T09:00:00.000Z",
+      "endIso": "2026-11-29T17:00:00.000Z",
+      "url": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-culture-2026-11-29-1130-vernisaz-a-vanocni-vystava-betlemu-v-kla",
       "category": "culture",
       "subcategory": "exhibition",
@@ -440,6 +490,24 @@
       "url": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
       "sourceUrl": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-11-29-1300-boty-plne-fantazie",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Knihovna Jiřiny Zábranové",
+      "title": "Boty plné fantazie",
+      "subtitle": "zdarma • Probíhá do 30. 11.",
+      "date": "2026-11-29",
+      "startTime": "13:00",
+      "endTime": "17:30",
+      "startIso": "2026-11-29T12:00:00.000Z",
+      "endIso": "2026-11-29T16:30:00.000Z",
+      "url": "https://humpolec.cz/akce/boty-plne-fantazie/",
+      "sourceUrl": "https://humpolec.cz/akce/boty-plne-fantazie/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/boty-2-450x300.jpeg.webp"
     },
     {
       "id": "hb-sauna-2026-11-29-1400-2100",
@@ -658,6 +726,23 @@
       "url": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
       "sourceUrl": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Adventni-putovani-s-Pernickem-herni-karta2-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-11-29-1800-janette-de-la-colette-cas-radosti",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Dolní náměstí 253",
+      "title": "Janette de la Colette – Čas radosti",
+      "subtitle": "20 Kč • Probíhá do 29. 11.",
+      "date": "2026-11-29",
+      "startTime": "18:00",
+      "startIso": "2026-11-29T17:00:00.000Z",
+      "endIso": "2026-11-29T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/janette-de-la-colette-cas-radosti/",
+      "sourceUrl": "https://humpolec.cz/akce/janette-de-la-colette-cas-radosti/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
     },
     {
       "id": "humpolec-culture-2026-11-29-1800-putovani-za-hadankou",
@@ -1204,24 +1289,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "humpolec-culture-2026-12-04-1130-komentovky-bytem-sberatele",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "8SMIČKA – zóna pro umění",
-      "title": "Komentovky Bytem sběratele",
-      "subtitle": "88 Kč",
-      "date": "2026-12-04",
-      "startTime": "11:30",
-      "endTime": "17:00",
-      "startIso": "2026-12-04T10:30:00.000Z",
-      "endIso": "2026-12-04T16:00:00.000Z",
-      "url": "https://humpolec.cz/akce/komentovky-bytem-sberatele-4/",
-      "sourceUrl": "https://humpolec.cz/akce/komentovky-bytem-sberatele-4/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Komentovky_bytem_sberatele-450x300.jpg.webp"
-    },
-    {
       "id": "hb-sauna-2026-12-04-1400-2100",
       "category": "sport",
       "subcategory": "sauna",
@@ -1252,23 +1319,6 @@
       "endIso": "2026-12-04T15:30:00.000Z",
       "url": "https://shop.entradio.cz/event/133293",
       "sourceUrl": "https://kyticesvetla.cz/akce/51306"
-    },
-    {
-      "id": "humpolec-culture-2026-12-04-1500-mikulasska-nadilka",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Horní náměstí",
-      "title": "Mikulášská nadílka",
-      "date": "2026-12-04",
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "startIso": "2026-12-04T14:00:00.000Z",
-      "endIso": "2026-12-04T17:00:00.000Z",
-      "url": "https://humpolec.cz/akce/mikulasska-nadilka/",
-      "sourceUrl": "https://humpolec.cz/akce/mikulasska-nadilka/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/humpolec-akce-mikulasska-nadilka-450x300.jpg.webp"
     },
     {
       "id": "hb-pool-2026-12-04-1600-2130",

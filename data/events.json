@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-11-29T06:50:56.903Z",
+  "lastUpdated": "2026-11-29T12:46:06.962Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 32.4,
+    "poolTempC": 27.5,
+    "kidsPoolTempC": 32.9,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -561,23 +561,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/kurz_grafiky-450x300.jpg.webp"
     },
     {
-      "id": "svetla-skating-2026-11-29-1400-1600",
-      "category": "sport",
-      "subcategory": "ice_skating",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Zimní stadion Pěšinky",
-      "title": "Veřejné bruslení",
-      "date": "2026-11-29",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "startIso": "2026-11-29T13:00:00.000Z",
-      "endIso": "2026-11-29T15:00:00.000Z",
-      "url": "https://www.pesinky.cz/verejne-brusleni-5",
-      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-5",
-      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
-    },
-    {
       "id": "hb-mdko-cinema-2026-11-29-1430-hexe-magicky-svet-3d",
       "category": "cinema",
       "subcategory": "movie",
@@ -593,24 +576,6 @@
       "url": "https://prodej2.disdata.cz/(S(fvbxuezlvvdbr2wpux4zyxo2))/akce3.aspx?id=d8NSAHVzp2fo%2f19END%2fMiw",
       "sourceUrl": "https://mdko.cz/program-kina/hexe-magicky-svet-3d.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7974.jpg?m=1795591346"
-    },
-    {
-      "id": "svetla-mesto-2026-11-29-advent-ve-svetle",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Advent ve Světlé",
-      "subtitle": "Doporučené • Probíhá do 28. 12.",
-      "date": "2026-11-29",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "startIso": "2026-11-29T13:30:00.000Z",
-      "endIso": "2026-11-29T14:00:00.000Z",
-      "url": "https://www.svetlans.cz/advent-ve-svetle",
-      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4666109/600/600/"
     },
     {
       "id": "humpolec-cinema-2026-11-29-1500-santova-kouzelna-dilna",
@@ -1486,23 +1451,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/Nepojmenovane-2-565x800.jpg.webp"
     },
     {
-      "id": "svetla-skating-2026-12-05-1515-1715",
-      "category": "sport",
-      "subcategory": "ice_skating",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Zimní stadion Pěšinky",
-      "title": "Veřejné bruslení",
-      "date": "2026-12-05",
-      "startTime": "15:15",
-      "endTime": "17:15",
-      "startIso": "2026-12-05T14:15:00.000Z",
-      "endIso": "2026-12-05T16:15:00.000Z",
-      "url": "https://www.pesinky.cz/verejne-brusleni-7",
-      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-7",
-      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
-    },
-    {
       "id": "hb-pool-2026-12-05-1530-2130",
       "category": "sport",
       "subcategory": "pool",
@@ -1615,23 +1563,6 @@
       "endIso": "2026-12-06T20:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "svetla-skating-2026-12-06-1415-1545",
-      "category": "sport",
-      "subcategory": "ice_skating",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Zimní stadion Pěšinky",
-      "title": "Veřejné bruslení",
-      "date": "2026-12-06",
-      "startTime": "14:15",
-      "endTime": "15:45",
-      "startIso": "2026-12-06T13:15:00.000Z",
-      "endIso": "2026-12-06T14:45:00.000Z",
-      "url": "https://www.pesinky.cz/verejne-brusleni-6",
-      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-6",
-      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
     },
     {
       "id": "hb-pool-2026-12-06-1430-2130",
@@ -2677,8 +2608,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2693,8 +2625,9 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",

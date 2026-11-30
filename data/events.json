@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-30T07:10:05.537Z",
+  "lastUpdated": "2026-11-30T12:55:30.757Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 32.5,
+    "poolTempC": 27.7,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 16,
       "capacity": 116
     },
     "saunaOccupancy": {
@@ -134,7 +134,7 @@
       "endIso": "2026-11-30T14:00:00.000Z",
       "url": "https://www.svetlans.cz/advent-ve-svetle",
       "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4666109/600/600/"
+      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
     },
     {
       "id": "hb-pool-2026-11-30-1700-2130",
@@ -2302,21 +2302,21 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7974.jpg?m=1795591346"
     },
     {
-      "id": "hb-mdko-cinema-2026-12-19-1800-louskacek-vanocni-pribeh",
+      "id": "hb-mdko-cinema-2026-12-19-1800-louskacek-vanocni-pribeh-primy-prenos-ze",
       "category": "cinema",
       "subcategory": "movie",
       "city": "hb",
       "cityName": "Havlíčkův Brod",
       "venue": "Kino Ostrov",
-      "title": "Louskáček – Vánoční příběh",
-      "subtitle": "balet • Vstupné: Zdarma / přístupné",
+      "title": "Louskáček - Vánoční příběh, přímý přenos ze Státní opery",
+      "subtitle": "přímý přenos ze Státní opery • Vstupné: zdarma / rezervujte si své místo",
       "date": "2026-12-19",
       "startTime": "18:00",
       "startIso": "2026-12-19T17:00:00.000Z",
       "endIso": "2026-12-19T19:00:00.000Z",
-      "url": "https://mdko.cz/program-kina/louskacek-vanocni-pribeh.html",
-      "sourceUrl": "https://mdko.cz/program-kina/louskacek-vanocni-pribeh.html",
-      "imageUrl": "https://mdko.cz/photos/vychozi-obrazky/d.jpg?v=1"
+      "url": "https://mdko.cz/program-kina/louskacek-vanocni-pribeh-primy-prenos-ze-statni-opery.html",
+      "sourceUrl": "https://mdko.cz/program-kina/louskacek-vanocni-pribeh-primy-prenos-ze-statni-opery.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7999.jpg?m=1796039710"
     },
     {
       "id": "svetla-kytice-140123",
@@ -2608,7 +2608,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",

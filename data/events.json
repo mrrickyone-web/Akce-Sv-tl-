@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-01T13:50:15.578Z",
+  "lastUpdated": "2026-12-01T19:44:22.657Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.2,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 27.5,
+    "kidsPoolTempC": 33,
     "poolOccupancy": {
-      "occupied": 17,
+      "occupied": 10,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 4,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -912,21 +912,21 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "humpolec-culture-2026-12-05-1400-adventni-duchovni-obnova",
+      "id": "humpolec-culture-2026-12-05-1400-rozsviceni-vanocniho-stromecku-a-certi-v",
       "category": "culture",
       "subcategory": "event",
       "city": "humpolec",
       "cityName": "Humpolec",
-      "venue": "Muzeum dr. Aleše Hrdličky – výstavní sál",
-      "title": "Adventní duchovní obnova",
-      "subtitle": "zdarma",
+      "venue": "Želivský Klášter",
+      "title": "Rozsvícení vánočního stromečku a čerti v Klášteře Želiv",
       "date": "2026-12-05",
       "startTime": "14:00",
+      "endTime": "18:00",
       "startIso": "2026-12-05T13:00:00.000Z",
-      "endIso": "2026-12-05T15:00:00.000Z",
-      "url": "https://humpolec.cz/akce/adventni-duchovni-obnova/",
-      "sourceUrl": "https://humpolec.cz/akce/adventni-duchovni-obnova/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/12/Humpolec-Milan-Makovicka-10-450x300.jpg.webp"
+      "endIso": "2026-12-05T17:00:00.000Z",
+      "url": "https://humpolec.cz/akce/rozsviceni-vanocniho-stromecku-v-klastere-zeliv/",
+      "sourceUrl": "https://humpolec.cz/akce/rozsviceni-vanocniho-stromecku-v-klastere-zeliv/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
       "id": "humpolec-cinema-2026-12-05-1500-asterix-a-obelix-kralovstvi-nubie",
@@ -1042,6 +1042,22 @@
       "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=MJSvmfcNYjXLSPVVyIkGcg",
       "sourceUrl": "https://mdko.cz/program-kina/hunger-games-usvit-sklizne-4.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7935.jpg?m=1794320109"
+    },
+    {
+      "id": "hb-kluboko-2026-12-05-2000-vagon-tribute",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Klub Oko",
+      "title": "Vagon Tribute",
+      "subtitle": "Bar Oko · Koncert • Vstupné: 200,-",
+      "date": "2026-12-05",
+      "startTime": "20:00",
+      "startIso": "2026-12-05T19:00:00.000Z",
+      "endIso": "2026-12-05T22:00:00.000Z",
+      "url": "https://kluboko.cz/detail-akce/834-vagon-tribute",
+      "sourceUrl": "https://kluboko.cz/detail-akce/834-vagon-tribute"
     },
     {
       "id": "humpolec-cinema-2026-12-05-2000-duna-cast-druha",
@@ -2654,7 +2670,7 @@
       "label": "Havlíčkův Brod – Klub Oko",
       "url": "https://kluboko.cz/program",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "ledec_events": {
       "id": "ledec_events",

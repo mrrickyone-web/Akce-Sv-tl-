@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-01T01:07:41.192Z",
+  "lastUpdated": "2026-12-01T08:06:02.060Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
     "poolTempC": 27.8,
-    "kidsPoolTempC": 32.8,
+    "kidsPoolTempC": 32.4,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -97,6 +97,42 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-12-01-1000-tovarna-na-krasno",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "8SMIČKA – zóna pro umění",
+      "title": "Továrna na krásno",
+      "subtitle": "8 Kč • Probíhá do 31. 10.",
+      "date": "2026-12-01",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "startIso": "2026-12-01T09:00:00.000Z",
+      "endIso": "2026-12-01T17:00:00.000Z",
+      "url": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-01-1130-vernisaz-a-vanocni-vystava-betlemu-v-kla",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Vernisáž a vánoční výstava betlémů v Klášteře Želiv",
+      "subtitle": "Probíhá do 15. 1.",
+      "date": "2026-12-01",
+      "startTime": "11:30",
+      "endTime": "16:00",
+      "startIso": "2026-12-01T10:30:00.000Z",
+      "endIso": "2026-12-01T15:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
+      "sourceUrl": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
+    },
+    {
       "id": "hb-pool-2026-12-01-1330-2130",
       "category": "sport",
       "subcategory": "pool",
@@ -148,6 +184,23 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-12-01-1800-adventni-putovani-s-pernickem",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Humpolec",
+      "title": "Adventní putování s Perníčkem",
+      "subtitle": "Probíhá do 9. 1.",
+      "date": "2026-12-01",
+      "startTime": "18:00",
+      "startIso": "2026-12-01T17:00:00.000Z",
+      "endIso": "2026-12-01T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "sourceUrl": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Adventni-putovani-s-Pernickem-herni-karta2-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-culture-2026-12-01-1800-vanocni-koncert-josefa-vagnera-a-zus-gus",
       "category": "culture",
       "subcategory": "concert",
@@ -162,6 +215,23 @@
       "url": "https://online.colosseum.eu/divadlo-za-kominem-humpolec/standard/Hall/Index/4320441/xRq4yu6gPBNeKU_plu_h_sla_fqmhg_rov__rov__xcodex_AGA1gFbU4wiXOAIf7PHjS7H0L2bsjRTvdg63Mg__?",
       "sourceUrl": "https://humpolec.cz/akce/vanocni-koncert-josefa-vagnera-a-zus-gustava-mahlera-humpolec/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/04/277560031_347292360750201_8740243669685080403_n-450x300.png.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-01-1800-vanocni-vystava-betlemu-ze-sbirky-josefa",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Horní náměstí 273",
+      "title": "Vánoční výstava betlémů ze sbírky Josefa Horkého",
+      "subtitle": "20 Kč • Probíhá do 27. 12.",
+      "date": "2026-12-01",
+      "startTime": "18:00",
+      "startIso": "2026-12-01T17:00:00.000Z",
+      "endIso": "2026-12-01T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
     },
     {
       "id": "hb-kdostrov-2026-12-01-1900-tereza-maskova",
@@ -860,24 +930,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
-      "id": "humpolec-culture-2026-12-05-1400-vanocni-dilna-ozdoby-balici-papir",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "8SMIČKA – zóna pro umění",
-      "title": "Vánoční dílna #OZDOBY & BALICÍ PAPÍR",
-      "subtitle": "88 Kč",
-      "date": "2026-12-05",
-      "startTime": "14:00",
-      "endTime": "15:30",
-      "startIso": "2026-12-05T13:00:00.000Z",
-      "endIso": "2026-12-05T14:30:00.000Z",
-      "url": "https://humpolec.cz/akce/vanocni-dilna-ozdoby-balici-papir/",
-      "sourceUrl": "https://humpolec.cz/akce/vanocni-dilna-ozdoby-balici-papir/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/dilna-450x300.jpg.webp"
-    },
-    {
       "id": "humpolec-cinema-2026-12-05-1500-asterix-a-obelix-kralovstvi-nubie",
       "category": "cinema",
       "subcategory": "movie",
@@ -926,22 +978,6 @@
       "endIso": "2026-12-05T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-05-1700-adventni-koncert-v-zahradce",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Zahrádka",
-      "title": "Adventní koncert v Zahrádce",
-      "date": "2026-12-05",
-      "startTime": "17:00",
-      "startIso": "2026-12-05T16:00:00.000Z",
-      "endIso": "2026-12-05T18:00:00.000Z",
-      "url": "https://humpolec.cz/akce/predvanocni-koncert-skupiny-diogenes/",
-      "sourceUrl": "https://humpolec.cz/akce/predvanocni-koncert-skupiny-diogenes/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/IMG_5836-450x300.jpg.webp"
     },
     {
       "id": "hb-mdko-cinema-2026-12-05-1800-neco-jako-rodina",

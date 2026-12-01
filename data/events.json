@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-01T08:06:02.060Z",
+  "lastUpdated": "2026-12-01T13:50:15.578Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 32.4,
+    "poolTempC": 27.2,
+    "kidsPoolTempC": 32.8,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 17,
       "capacity": 116
     },
     "saunaOccupancy": {
@@ -729,7 +729,7 @@
       "endIso": "2026-12-04T17:56:00.000Z",
       "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=w2WTnaj8dC4L3%2fsHwgeSeg",
       "sourceUrl": "https://mdko.cz/program-kina/asterix-a-obelix-kralovstvi-nubie.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7979.jpg?m=1795600617"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8019.jpg?m=1796115333"
     },
     {
       "id": "humpolec-culture-2026-12-04-1800-svareny-sane-vojta-kostka",
@@ -762,7 +762,7 @@
       "endIso": "2026-12-04T20:20:00.000Z",
       "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=afR4bRSk3pHLeJuyOZHPKg",
       "sourceUrl": "https://mdko.cz/program-kina/silena-noc-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7980.jpg?m=1795600867"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8020.jpg?m=1796115478"
     },
     {
       "id": "humpolec-cinema-2026-12-04-2000-duna",
@@ -862,6 +862,22 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
     },
     {
+      "id": "humpolec-culture-2026-12-05-1100-prohlidky-klasterniho-pivovaru-zeliv-s-c",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Prohlídky Klášterního pivovaru Želiv s čertem",
+      "date": "2026-12-05",
+      "startTime": "11:00",
+      "startIso": "2026-12-05T10:00:00.000Z",
+      "endIso": "2026-12-05T12:00:00.000Z",
+      "url": "https://humpolec.cz/akce/prohlidky-klasterniho-pivovaru-zeliv-s-certem/",
+      "sourceUrl": "https://humpolec.cz/akce/prohlidky-klasterniho-pivovaru-zeliv-s-certem/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
+    },
+    {
       "id": "hb-sauna-2026-12-05-1400-2100",
       "category": "sport",
       "subcategory": "sauna",
@@ -911,23 +927,6 @@
       "url": "https://humpolec.cz/akce/adventni-duchovni-obnova/",
       "sourceUrl": "https://humpolec.cz/akce/adventni-duchovni-obnova/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/12/Humpolec-Milan-Makovicka-10-450x300.jpg.webp"
-    },
-    {
-      "id": "humpolec-culture-2026-12-05-1400-rozsviceni-vanocniho-stromecku-a-certi-v",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Želivský Klášter",
-      "title": "Rozsvícení vánočního stromečku a čerti v Klášteře Želiv",
-      "date": "2026-12-05",
-      "startTime": "14:00",
-      "endTime": "18:00",
-      "startIso": "2026-12-05T13:00:00.000Z",
-      "endIso": "2026-12-05T17:00:00.000Z",
-      "url": "https://humpolec.cz/akce/rozsviceni-vanocniho-stromecku-v-klastere-zeliv/",
-      "sourceUrl": "https://humpolec.cz/akce/rozsviceni-vanocniho-stromecku-v-klastere-zeliv/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
       "id": "humpolec-cinema-2026-12-05-1500-asterix-a-obelix-kralovstvi-nubie",
@@ -1984,7 +1983,7 @@
       "endIso": "2026-12-13T15:34:00.000Z",
       "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=DX7q0BfaWHC3UFwdSBPQHQ",
       "sourceUrl": "https://mdko.cz/program-kina/kamenakovi.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7983.jpg?m=1795601402"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8005.jpg?m=1796115035"
     },
     {
       "id": "svetla-kytice-121626",
@@ -2149,7 +2148,7 @@
       "endIso": "2026-12-17T18:00:00.000Z",
       "url": "https://mdko.cz/program-kina/avengers-doomsday.html",
       "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7984.jpg?m=1795601754"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8006.jpg?m=1796115051"
     },
     {
       "id": "humpolec-culture-2026-12-17-1700-ceska-mse-vanocni-jakuba-jana-ryby",
@@ -2183,7 +2182,7 @@
       "endIso": "2026-12-17T21:30:00.000Z",
       "url": "https://mdko.cz/program-kina/duna-cast-treti.html",
       "sourceUrl": "https://mdko.cz/program-kina/duna-cast-treti.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7985.jpg?m=1795602007"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8007.jpg?m=1796115093"
     },
     {
       "id": "svetla-kytice-133297",
@@ -2232,7 +2231,7 @@
       "endIso": "2026-12-18T20:30:00.000Z",
       "url": "https://mdko.cz/program-kina/duna-cast-treti-2.html",
       "sourceUrl": "https://mdko.cz/program-kina/duna-cast-treti-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7985.jpg?m=1795602007"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8007.jpg?m=1796115093"
     },
     {
       "id": "hb-kdostrov-2026-12-18-1900-maturitni-ples-gymnazium-chotebor",
@@ -2429,7 +2428,7 @@
       "endIso": "2026-12-20T15:26:00.000Z",
       "url": "https://mdko.cz/program-kina/asterix-a-obelix-kralovstvi-nubie-2.html",
       "sourceUrl": "https://mdko.cz/program-kina/asterix-a-obelix-kralovstvi-nubie-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7979.jpg?m=1795600617"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8019.jpg?m=1796115333"
     },
     {
       "id": "svetla-kytice-138350",
@@ -2463,7 +2462,7 @@
       "endIso": "2026-12-20T18:00:00.000Z",
       "url": "https://mdko.cz/program-kina/avengers-doomsday-3d.html",
       "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-3d.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7986.jpg?m=1795602303"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8013.jpg?m=1796115182"
     },
     {
       "id": "svetla-kytice-131628",
@@ -2512,7 +2511,7 @@
       "endIso": "2026-12-21T18:30:00.000Z",
       "url": "https://mdko.cz/program-kina/duna-cast-treti-3.html",
       "sourceUrl": "https://mdko.cz/program-kina/duna-cast-treti-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7985.jpg?m=1795602007"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8007.jpg?m=1796115093"
     },
     {
       "id": "hb-kdostrov-2026-12-25-1900-stepanska-zabava",

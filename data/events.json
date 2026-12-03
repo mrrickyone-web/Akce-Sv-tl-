@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-03T01:53:18.706Z",
+  "lastUpdated": "2026-12-03T08:05:51.240Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 33.3,
+    "poolTempC": 27.8,
+    "kidsPoolTempC": 32.6,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -228,6 +228,23 @@
       "sourceUrl": "https://www.kdostrov.cz/abba-2-12-2026"
     },
     {
+      "id": "svetla-mesto-2026-12-02-finale-poharu-sfcr",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Finále poháru SFČR",
+      "subtitle": "Doporučené",
+      "date": "2026-12-02",
+      "startTime": "20:00",
+      "startIso": "2026-12-02T19:00:00.000Z",
+      "endIso": "2026-12-02T21:00:00.000Z",
+      "url": "https://www.svetlans.cz/finale-poharu-sfcr",
+      "sourceUrl": "https://www.svetlans.cz/finale-poharu-sfcr",
+      "imageUrl": "https://www.svetlans.cz/image/4689742/600/600/"
+    },
+    {
       "id": "hb-pool-2026-12-03-0600-0730",
       "category": "sport",
       "subcategory": "pool",
@@ -242,57 +259,6 @@
       "endIso": "2026-12-03T06:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "ledec-2026-12-03-0700-vystava-velkoformatovych-fotografii",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Háta o.p.s.",
-      "title": "Výstava velkoformátových fotografií",
-      "subtitle": "Probíhá do 24. 12.",
-      "date": "2026-12-03",
-      "startTime": "07:00",
-      "startIso": "2026-12-03T06:00:00.000Z",
-      "endIso": "2026-12-03T08:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/vystava-velkoformatovych-fotografii/",
-      "sourceUrl": "https://www.ledecsko.cz/event/vystava-velkoformatovych-fotografii/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/11/Vystava-velkoformatovych-fotografii-2026-1.jpg"
-    },
-    {
-      "id": "ledec-2026-12-03-0800-adventni-cas",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Ledeč nad Sázavou",
-      "title": "Adventní čas",
-      "subtitle": "Probíhá do 2. 1.",
-      "date": "2026-12-03",
-      "startTime": "08:00",
-      "startIso": "2026-12-03T07:00:00.000Z",
-      "endIso": "2026-12-03T09:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/adventni-cas/",
-      "sourceUrl": "https://www.ledecsko.cz/event/adventni-cas/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/11/Adventni-program-v-Ledci-nad-Sazavou-1.jpg"
-    },
-    {
-      "id": "ledec-2026-12-03-0900-dopoledni-plavani-pro-seniory",
-      "category": "sport",
-      "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Intex Aréna",
-      "title": "Dopolední plavání pro seniory",
-      "subtitle": "Probíhá do 21. 12.",
-      "date": "2026-12-03",
-      "startTime": "09:00",
-      "startIso": "2026-12-03T08:00:00.000Z",
-      "endIso": "2026-12-03T10:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/dopoledni-plavani-pro-seniory/",
-      "sourceUrl": "https://www.ledecsko.cz/event/dopoledni-plavani-pro-seniory/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/10/Fotografie-na-celou-stranku-rotated.jpg"
     },
     {
       "id": "svetla-kytice-133738",
@@ -347,23 +313,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
     },
     {
-      "id": "ledec-2026-12-03-1000-silovy-trenink-pro-seniory",
-      "category": "sport",
-      "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Intex Aréna",
-      "title": "Silový trénink pro seniory",
-      "subtitle": "Probíhá do 21. 12.",
-      "date": "2026-12-03",
-      "startTime": "10:00",
-      "startIso": "2026-12-03T09:00:00.000Z",
-      "endIso": "2026-12-03T11:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/silovy-trenink-pro-seniory/",
-      "sourceUrl": "https://www.ledecsko.cz/event/silovy-trenink-pro-seniory/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/10/4444444444444444-rotated.jpg"
-    },
-    {
       "id": "svetla-kytice-133739",
       "category": "culture",
       "subcategory": "theatre",
@@ -416,21 +365,22 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "ledec-2026-12-03-1400-betlemy",
+      "id": "svetla-mesto-2026-12-03-advent-ve-svetle",
       "category": "culture",
       "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Husův sbor",
-      "title": "Betlémy",
-      "subtitle": "Probíhá do 6. 1.",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Advent ve Světlé",
+      "subtitle": "Doporučené • Probíhá do 28. 12.",
       "date": "2026-12-03",
-      "startTime": "14:00",
-      "startIso": "2026-12-03T13:00:00.000Z",
-      "endIso": "2026-12-03T15:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/betlemy/",
-      "sourceUrl": "https://www.ledecsko.cz/event/betlemy/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/11/Betlemy-sbor.jpeg"
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "startIso": "2026-12-03T13:30:00.000Z",
+      "endIso": "2026-12-03T14:00:00.000Z",
+      "url": "https://www.svetlans.cz/advent-ve-svetle",
+      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
+      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
     },
     {
       "id": "hb-pool-2026-12-03-1500-2130",
@@ -550,23 +500,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "ledec-2026-12-04-0800-vanocni-vystava",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Hrad Ledeč n. S.",
-      "title": "Vánoční výstava",
-      "subtitle": "Probíhá do 3. 1.",
-      "date": "2026-12-04",
-      "startTime": "08:00",
-      "startIso": "2026-12-04T07:00:00.000Z",
-      "endIso": "2026-12-04T09:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/vanocni-vystava-od-dob-monarchie-az-po-90-leta/",
-      "sourceUrl": "https://www.ledecsko.cz/event/vanocni-vystava-od-dob-monarchie-az-po-90-leta/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/11/vanocni-vystava-2.jpg"
-    },
-    {
       "id": "humpolec-culture-2026-12-04-1130-komentovky-bytem-sberatele",
       "category": "culture",
       "subcategory": "event",
@@ -617,6 +550,24 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "svetla-mesto-2026-12-04-kreativni-vila-tvoreni-pro-vsechny",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Kreativní vila - Tvoření pro všechny",
+      "subtitle": "Doporučené",
+      "date": "2026-12-04",
+      "startTime": "14:30",
+      "endTime": "18:30",
+      "startIso": "2026-12-04T13:30:00.000Z",
+      "endIso": "2026-12-04T17:30:00.000Z",
+      "url": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
+      "sourceUrl": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
+      "imageUrl": "https://www.svetlans.cz/image/4671275/600/600/"
+    },
+    {
       "id": "svetla-kytice-133293",
       "category": "culture",
       "subcategory": "event",
@@ -664,23 +615,6 @@
       "url": "https://humpolec.cz/akce/tvorivy-napadnik-prosincove-setkani/",
       "sourceUrl": "https://humpolec.cz/akce/tvorivy-napadnik-prosincove-setkani/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/napadnik_venecek-2-450x300.jpg.webp"
-    },
-    {
-      "id": "ledec-2026-12-04-1500-gratis-den-otevrenych-dveri",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Vedle vrátnice firmy Kovofiniš",
-      "title": "Grátis: Den otevřených dveří",
-      "date": "2026-12-04",
-      "startTime": "15:00",
-      "endTime": "18:00",
-      "startIso": "2026-12-04T14:00:00.000Z",
-      "endIso": "2026-12-04T17:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/gratis-den-otevrenych-dveri/",
-      "sourceUrl": "https://www.ledecsko.cz/event/gratis-den-otevrenych-dveri/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/10/Plakat_2026_11-12.jpg"
     },
     {
       "id": "hb-pool-2026-12-04-1600-2130",
@@ -746,24 +680,6 @@
       "url": "https://humpolec.cz/akce/svareny-sane-jana-jirasko/",
       "sourceUrl": "https://humpolec.cz/akce/svareny-sane-jana-jirasko/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/470198215_921914373251133_2562582203432244515_n-450x300.jpg.webp"
-    },
-    {
-      "id": "ledec-2026-12-04-1830-mikulassky-cas-se-blizi-a-s-nim-i-ledove",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Zimní stadion Ledeč n/S",
-      "title": "Mikulášský čas se blíží a s ním i LEDOVÉ PEKLO!",
-      "subtitle": "<p>Zveme všechny děti, rodiče i ostatní příznivce bruslení na zábavný mikulášský podvečer plný čertů, andělů a vánoční atmosféry. Společně s",
-      "date": "2026-12-04",
-      "startTime": "18:30",
-      "endTime": "19:00",
-      "startIso": "2026-12-04T17:30:00.000Z",
-      "endIso": "2026-12-04T18:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/mikulassky-cas-se-blizi-a-s-nim-i-ledove-peklo/",
-      "sourceUrl": "https://www.ledecsko.cz/event/mikulassky-cas-se-blizi-a-s-nim-i-ledove-peklo/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/11/LEDOVE-PEKLO_2026.jpg"
     },
     {
       "id": "hb-mdko-cinema-2026-12-04-1930-silena-noc-2",
@@ -999,6 +915,23 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/Nepojmenovane-2.jpg.webp"
     },
     {
+      "id": "svetla-skating-2026-12-05-1515-1715",
+      "category": "sport",
+      "subcategory": "ice_skating",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Zimní stadion Pěšinky",
+      "title": "Veřejné bruslení",
+      "date": "2026-12-05",
+      "startTime": "15:15",
+      "endTime": "17:15",
+      "startIso": "2026-12-05T14:15:00.000Z",
+      "endIso": "2026-12-05T16:15:00.000Z",
+      "url": "https://www.pesinky.cz/verejne-brusleni-7",
+      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-7",
+      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
+    },
+    {
       "id": "hb-pool-2026-12-05-1530-2130",
       "category": "sport",
       "subcategory": "pool",
@@ -1013,74 +946,6 @@
       "endIso": "2026-12-05T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "ledec-2026-12-05-1600-mikulaseni",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Ledeč nad Sázavou",
-      "title": "Mikulášení",
-      "date": "2026-12-05",
-      "startTime": "16:00",
-      "endTime": "21:00",
-      "startIso": "2026-12-05T15:00:00.000Z",
-      "endIso": "2026-12-05T20:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/mikulaseni-2/",
-      "sourceUrl": "https://www.ledecsko.cz/event/mikulaseni-2/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/11/Mikulaseni.jpg"
-    },
-    {
-      "id": "ledec-2026-12-05-1600-mikulasska-besidka-v-prosickach",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Kulturní dům Prosíčka",
-      "title": "Mikulášská besídka v Prosíčkách",
-      "date": "2026-12-05",
-      "startTime": "16:00",
-      "endTime": "17:00",
-      "startIso": "2026-12-05T15:00:00.000Z",
-      "endIso": "2026-12-05T16:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/mikulasska-besidka/",
-      "sourceUrl": "https://www.ledecsko.cz/event/mikulasska-besidka/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/11/mb_26-scaled.jpg"
-    },
-    {
-      "id": "ledec-2026-12-05-1630-mikulas-na-hrade",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Hrad Ledeč n. S.",
-      "title": "Mikuláš na hradě",
-      "date": "2026-12-05",
-      "startTime": "16:30",
-      "endTime": "18:00",
-      "startIso": "2026-12-05T15:30:00.000Z",
-      "endIso": "2026-12-05T17:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/mikulas-na-hrade-3/",
-      "sourceUrl": "https://www.ledecsko.cz/event/mikulas-na-hrade-3/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/10/SVC_Mikulasska-002-scaled.jpeg"
-    },
-    {
-      "id": "ledec-2026-12-05-1700-adventni-koncert-diogenes",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "ledec",
-      "cityName": "Ledeč nad Sázavou",
-      "venue": "Kostel sv. Víta v Zahrádce",
-      "title": "Adventní koncert Diogenes",
-      "subtitle": "<p> V sobotu 5. prosince od 17 hodin vystoupí skupina Diogenes z Čechtic. Program skupiny Diogenes je každoročně originální a posluchači, si",
-      "date": "2026-12-05",
-      "startTime": "17:00",
-      "startIso": "2026-12-05T16:00:00.000Z",
-      "endIso": "2026-12-05T18:00:00.000Z",
-      "url": "https://www.ledecsko.cz/event/adventni-koncert-diogenes/",
-      "sourceUrl": "https://www.ledecsko.cz/event/adventni-koncert-diogenes/",
-      "imageUrl": "https://www.ledecsko.cz/wp-content/uploads/2026/11/Zahradka_Diogenes_plakat_20261205.jpeg"
     },
     {
       "id": "hb-mdko-cinema-2026-12-05-1800-neco-jako-rodina",
@@ -1212,6 +1077,23 @@
       "endIso": "2026-12-06T20:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "svetla-skating-2026-12-06-1415-1545",
+      "category": "sport",
+      "subcategory": "ice_skating",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Zimní stadion Pěšinky",
+      "title": "Veřejné bruslení",
+      "date": "2026-12-06",
+      "startTime": "14:15",
+      "endTime": "15:45",
+      "startIso": "2026-12-06T13:15:00.000Z",
+      "endIso": "2026-12-06T14:45:00.000Z",
+      "url": "https://www.pesinky.cz/verejne-brusleni-6",
+      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-6",
+      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
     },
     {
       "id": "hb-pool-2026-12-06-1430-2130",
@@ -2901,9 +2783,8 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 2
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2918,9 +2799,8 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 3
     },
     "hb_pool": {
       "id": "hb_pool",
@@ -2967,8 +2847,9 @@
       "city": "ledec",
       "label": "Ledeč nad Sázavou – Kalendář Ledečsko.cz",
       "url": "https://www.ledecsko.cz/events/",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403 Forbidden for https://www.ledecsko.cz/events/"
     },
     "humpolec_kino": {
       "id": "humpolec_kino",

@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-03T13:51:23.803Z",
+  "lastUpdated": "2026-12-03T19:38:57.504Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.3,
-    "kidsPoolTempC": 33.1,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 32.9,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 10,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 11,
+      "occupied": 7,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -161,22 +161,6 @@
       "endIso": "2026-12-02T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-02-1000-putovani-za-predky",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Skanzen Zichpil",
-      "title": "Putování za předky",
-      "date": "2026-12-02",
-      "startTime": "10:00",
-      "startIso": "2026-12-02T09:00:00.000Z",
-      "endIso": "2026-12-02T11:00:00.000Z",
-      "url": "https://humpolec.cz/akce/putovani-za-predky/",
-      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
     },
     {
       "id": "hb-sauna-2026-12-02-1400-2100",
@@ -415,23 +399,6 @@
       "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
-    },
-    {
-      "id": "hb-mdko-culture-2026-12-03-1900-vandraci-na-ostrove-lidojedu-pavel-liska",
-      "category": "culture",
-      "subcategory": "theatre",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Městské divadlo a kino Ostrov",
-      "title": "VANDRÁCI na ostrově lidojedů – Pavel Liška a Jan Révai",
-      "subtitle": "Beseda s promítáním • Vstupné: 390 Kč, 350 Kč",
-      "date": "2026-12-03",
-      "startTime": "19:00",
-      "startIso": "2026-12-03T18:00:00.000Z",
-      "endIso": "2026-12-03T20:00:00.000Z",
-      "url": "https://prodej2.disdata.cz:3443/(S(nt40wsihe5unddq5tqol5vj2))/akce3.aspx?id=VUvD25hp4gfvUbPm0Zy5Ew",
-      "sourceUrl": "https://mdko.cz/program-divadla/vandraci-na-ostrove-lidojedu-pavel-liska-a-jan-revai.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7991.jpg?m=1795699494"
     },
     {
       "id": "humpolec-cinema-2026-12-03-1900-ebenezer-vanocni-koleda",
@@ -747,6 +714,22 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/1791874144_logo-LMSR_Vysocina-450x300.jpeg.webp"
     },
     {
+      "id": "humpolec-culture-2026-12-05-1000-putovani-za-predky",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Skanzen Zichpil",
+      "title": "Putování za předky",
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "startIso": "2026-12-05T09:00:00.000Z",
+      "endIso": "2026-12-05T11:00:00.000Z",
+      "url": "https://humpolec.cz/akce/putovani-za-predky/",
+      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-culture-2026-12-05-1100-mikulas-v-napravnikove-staveni",
       "category": "culture",
       "subcategory": "event",
@@ -760,7 +743,7 @@
       "endIso": "2026-12-05T12:00:00.000Z",
       "url": "https://humpolec.cz/akce/mikulas-v-napravnikove-staveni/",
       "sourceUrl": "https://humpolec.cz/akce/mikulas-v-napravnikove-staveni/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/IMG_20210108_125917-450x300.jpg.webp"
     },
     {
       "id": "humpolec-culture-2026-12-05-1100-prohlidky-klasterniho-pivovaru-zeliv-s-c",
@@ -2806,7 +2789,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 13
+      "count": 12
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",

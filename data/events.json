@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-03T08:05:51.240Z",
+  "lastUpdated": "2026-12-03T13:51:23.803Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 32.6,
+    "poolTempC": 27.3,
+    "kidsPoolTempC": 33.1,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 11,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -210,39 +210,6 @@
       "endIso": "2026-12-02T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "hb-kdostrov-2026-12-02-1900-abba",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "KD Ostrov",
-      "title": "ABBA",
-      "subtitle": "Koncerty",
-      "date": "2026-12-02",
-      "startTime": "19:00",
-      "startIso": "2026-12-02T18:00:00.000Z",
-      "endIso": "2026-12-02T20:30:00.000Z",
-      "url": "https://www.kdostrov.cz/abba-2-12-2026",
-      "sourceUrl": "https://www.kdostrov.cz/abba-2-12-2026"
-    },
-    {
-      "id": "svetla-mesto-2026-12-02-finale-poharu-sfcr",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Finále poháru SFČR",
-      "subtitle": "Doporučené",
-      "date": "2026-12-02",
-      "startTime": "20:00",
-      "startIso": "2026-12-02T19:00:00.000Z",
-      "endIso": "2026-12-02T21:00:00.000Z",
-      "url": "https://www.svetlans.cz/finale-poharu-sfcr",
-      "sourceUrl": "https://www.svetlans.cz/finale-poharu-sfcr",
-      "imageUrl": "https://www.svetlans.cz/image/4689742/600/600/"
     },
     {
       "id": "hb-pool-2026-12-03-0600-0730",
@@ -2262,7 +2229,7 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/840642408_2314348759355954_3922025362679600964_n.jpeg.webp"
     },
     {
-      "id": "svetla-kytice-144315",
+      "id": "svetla-kytice-144594",
       "category": "culture",
       "subcategory": "theatre",
       "city": "svetla",
@@ -2273,7 +2240,7 @@
       "startTime": "17:30",
       "startIso": "2026-12-17T16:30:00.000Z",
       "endIso": "2026-12-17T18:30:00.000Z",
-      "url": "https://shop.entradio.cz/event/144315",
+      "url": "https://shop.entradio.cz/event/144594",
       "sourceUrl": "https://kyticesvetla.cz/akce/55297"
     },
     {
@@ -2604,6 +2571,21 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/50606"
     },
     {
+      "id": "svetla-kytice-144595",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Zámek)",
+      "title": "Adventní koncert žáků ZUŠ",
+      "date": "2026-12-20",
+      "startTime": "18:00",
+      "startIso": "2026-12-20T17:00:00.000Z",
+      "endIso": "2026-12-20T19:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/144595",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55297"
+    },
+    {
       "id": "svetla-kytice-144320",
       "category": "culture",
       "subcategory": "concert",
@@ -2792,7 +2774,7 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 41
+      "count": 43
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
@@ -2832,7 +2814,7 @@
       "label": "Havlíčkův Brod – KD Ostrov",
       "url": "https://www.kdostrov.cz/program",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "hb_kluboko": {
       "id": "hb_kluboko",

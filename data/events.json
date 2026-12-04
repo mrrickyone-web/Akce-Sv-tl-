@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-04T06:57:23.280Z",
+  "lastUpdated": "2026-12-04T13:02:13.823Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 19.8,
+    "kidsPoolTempC": 32.4,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 2,
       "capacity": 116
     },
     "saunaOccupancy": {
@@ -2194,20 +2194,21 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/840642408_2314348759355954_3922025362679600964_n.jpeg.webp"
     },
     {
-      "id": "svetla-kytice-144756",
+      "id": "svetla-kytice-144830",
       "category": "culture",
       "subcategory": "theatre",
       "city": "svetla",
       "cityName": "Světlá nad Sázavou",
       "venue": "KD Kytice (Kivadlo – Divadelní sál)",
-      "title": "Vánoční koncert žáků ZUŠ",
+      "title": "Adventní koncert žáků ZUŠ",
+      "subtitle": "Adventní vystoupení",
       "date": "2026-12-17",
       "startTime": "17:30",
       "startIso": "2026-12-17T16:30:00.000Z",
       "endIso": "2026-12-17T18:30:00.000Z",
-      "url": "https://shop.entradio.cz/event/144756",
-      "sourceUrl": "https://kyticesvetla.cz/akce/55417",
-      "imageUrl": "https://attendio-library.attendio.online/b7245e6ca5efcc438c64348a81b0fa5ccf31dda2.jpg"
+      "url": "https://shop.entradio.cz/event/144830",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55444",
+      "imageUrl": "https://attendio-library.attendio.online/92d74c5231c835c87fa121561ec5697debb41dba.jpg"
     },
     {
       "id": "hb-mdko-cinema-2026-12-17-2000-duna-cast-treti",
@@ -2537,19 +2538,21 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/50606"
     },
     {
-      "id": "svetla-kytice-144755",
+      "id": "svetla-kytice-144824",
       "category": "culture",
       "subcategory": "concert",
       "city": "svetla",
       "cityName": "Světlá nad Sázavou",
       "venue": "KD Kytice (Zámek)",
       "title": "Vánoční koncert žáků ZUŠ",
+      "subtitle": "Adventní vystoupení",
       "date": "2026-12-20",
       "startTime": "18:00",
       "startIso": "2026-12-20T17:00:00.000Z",
       "endIso": "2026-12-20T19:00:00.000Z",
-      "url": "https://shop.entradio.cz/event/144755",
-      "sourceUrl": "https://kyticesvetla.cz/akce/55299"
+      "url": "https://shop.entradio.cz/event/144824",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55417",
+      "imageUrl": "https://attendio-library.attendio.online/b7245e6ca5efcc438c64348a81b0fa5ccf31dda2.jpg"
     },
     {
       "id": "svetla-kytice-141936",
@@ -2741,7 +2744,7 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 40
+      "count": 41
     },
     "svetla_mesto": {
       "id": "svetla_mesto",

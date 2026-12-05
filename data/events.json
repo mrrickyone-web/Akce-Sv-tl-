@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-05T12:46:50.151Z",
+  "lastUpdated": "2026-12-05T18:39:24.560Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.6,
+    "poolTempC": 27.5,
     "kidsPoolTempC": 32.9,
     "poolOccupancy": {
-      "occupied": 15,
+      "occupied": 25,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 12,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -564,23 +564,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/Nepojmenovane-2.jpg.webp"
     },
     {
-      "id": "svetla-skating-2026-12-05-1515-1715",
-      "category": "sport",
-      "subcategory": "ice_skating",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Zimní stadion Pěšinky",
-      "title": "Veřejné bruslení",
-      "date": "2026-12-05",
-      "startTime": "15:15",
-      "endTime": "17:15",
-      "startIso": "2026-12-05T14:15:00.000Z",
-      "endIso": "2026-12-05T16:15:00.000Z",
-      "url": "https://www.pesinky.cz/verejne-brusleni-7",
-      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-7",
-      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
-    },
-    {
       "id": "hb-pool-2026-12-05-1530-2130",
       "category": "sport",
       "subcategory": "pool",
@@ -611,23 +594,6 @@
       "url": "https://humpolec.cz/akce/predvanocni-koncert-skupiny-diogenes/",
       "sourceUrl": "https://humpolec.cz/akce/predvanocni-koncert-skupiny-diogenes/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/IMG_5836-450x300.jpg.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-05-1800-neco-jako-rodina",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Něco jako rodina",
-      "subtitle": "Komedie • Vstupné: 180,- / od 12 let / 95 min.",
-      "date": "2026-12-05",
-      "startTime": "18:00",
-      "startIso": "2026-12-05T17:00:00.000Z",
-      "endIso": "2026-12-05T18:35:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=lwmHz6UyeazzH1ClARF4yg",
-      "sourceUrl": "https://mdko.cz/program-kina/neco-jako-rodina-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7977.jpg?m=1795591511"
     },
     {
       "id": "humpolec-culture-2026-12-05-1800-adventni-putovani-s-pernickem",
@@ -2590,6 +2556,23 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8013.jpg?m=1796115182"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-22-2000-zeny-v-lihu",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Ženy v lihu",
+      "subtitle": "Komedie • Vstupné: 180,- / od 12 let / 93 min.",
+      "date": "2026-12-22",
+      "startTime": "20:00",
+      "startIso": "2026-12-22T19:00:00.000Z",
+      "endIso": "2026-12-22T20:33:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=LiGiVWLJoW6qjmNWExLECQ",
+      "sourceUrl": "https://mdko.cz/program-kina/zeny-v-lihu-4.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7928.jpg?m=1794319451"
+    },
+    {
       "id": "svetla-kytice-144327",
       "category": "culture",
       "subcategory": "event",
@@ -2722,7 +2705,7 @@
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "svetla_kytice": {
       "id": "svetla_kytice",

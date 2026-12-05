@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-05T00:57:19.811Z",
+  "lastUpdated": "2026-12-05T06:53:53.340Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.6,
-    "kidsPoolTempC": 32.9,
+    "poolTempC": 27.9,
+    "kidsPoolTempC": 32.6,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -375,6 +375,24 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
     },
     {
+      "id": "humpolec-culture-2026-12-05-1000-tovarna-na-krasno",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "8SMIČKA – zóna pro umění",
+      "title": "Továrna na krásno",
+      "subtitle": "8 Kč • Probíhá do 31. 10.",
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "startIso": "2026-12-05T09:00:00.000Z",
+      "endIso": "2026-12-05T17:00:00.000Z",
+      "url": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-culture-2026-12-05-1100-mikulas-v-napravnikove-staveni",
       "category": "culture",
       "subcategory": "event",
@@ -404,6 +422,24 @@
       "endIso": "2026-12-05T12:00:00.000Z",
       "url": "https://humpolec.cz/akce/prohlidky-klasterniho-pivovaru-zeliv-s-certem/",
       "sourceUrl": "https://humpolec.cz/akce/prohlidky-klasterniho-pivovaru-zeliv-s-certem/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-05-1130-vernisaz-a-vanocni-vystava-betlemu-v-kla",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Vernisáž a vánoční výstava betlémů v Klášteře Želiv",
+      "subtitle": "Probíhá do 15. 1.",
+      "date": "2026-12-05",
+      "startTime": "11:30",
+      "endTime": "16:00",
+      "startIso": "2026-12-05T10:30:00.000Z",
+      "endIso": "2026-12-05T15:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
+      "sourceUrl": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
@@ -592,6 +628,40 @@
       "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=lwmHz6UyeazzH1ClARF4yg",
       "sourceUrl": "https://mdko.cz/program-kina/neco-jako-rodina-2.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7977.jpg?m=1795591511"
+    },
+    {
+      "id": "humpolec-culture-2026-12-05-1800-adventni-putovani-s-pernickem",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Humpolec",
+      "title": "Adventní putování s Perníčkem",
+      "subtitle": "Probíhá do 9. 1.",
+      "date": "2026-12-05",
+      "startTime": "18:00",
+      "startIso": "2026-12-05T17:00:00.000Z",
+      "endIso": "2026-12-05T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "sourceUrl": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Adventni-putovani-s-Pernickem-herni-karta2-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-05-1800-vanocni-vystava-betlemu-ze-sbirky-josefa",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Horní náměstí 273",
+      "title": "Vánoční výstava betlémů ze sbírky Josefa Horkého",
+      "subtitle": "20 Kč • Probíhá do 27. 12.",
+      "date": "2026-12-05",
+      "startTime": "18:00",
+      "startIso": "2026-12-05T17:00:00.000Z",
+      "endIso": "2026-12-05T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
     },
     {
       "id": "svetla-kytice-128839",
@@ -1258,23 +1328,6 @@
       "endIso": "2026-12-09T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-09-1800-betlemy-z-dilny-pavla-zavisky",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Knihovna Jiřiny Zábranové",
-      "title": "Betlémy z dílny Pavla Závišky",
-      "subtitle": "zdarma • Probíhá do 6. 1.",
-      "date": "2026-12-09",
-      "startTime": "18:00",
-      "startIso": "2026-12-09T17:00:00.000Z",
-      "endIso": "2026-12-09T19:00:00.000Z",
-      "url": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
-      "sourceUrl": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/1000004283-450x300.jpg.webp"
     },
     {
       "id": "svetla-kytice-138707",

@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-06T00:42:31.799Z",
+  "lastUpdated": "2026-12-06T06:52:26.028Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 27.7,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -327,6 +327,22 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-12-05-1000-putovani-za-predky",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Skanzen Zichpil",
+      "title": "Putování za předky",
+      "date": "2026-12-05",
+      "startTime": "10:00",
+      "startIso": "2026-12-05T09:00:00.000Z",
+      "endIso": "2026-12-05T11:00:00.000Z",
+      "url": "https://humpolec.cz/akce/putovani-za-predky/",
+      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
+    },
+    {
       "id": "hb-sauna-2026-12-05-1400-2100",
       "category": "sport",
       "subcategory": "sauna",
@@ -377,6 +393,24 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-12-06-1000-tovarna-na-krasno",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "8SMIČKA – zóna pro umění",
+      "title": "Továrna na krásno",
+      "subtitle": "8 Kč • Probíhá do 31. 10.",
+      "date": "2026-12-06",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "startIso": "2026-12-06T09:00:00.000Z",
+      "endIso": "2026-12-06T17:00:00.000Z",
+      "url": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
+    },
+    {
       "id": "hb-pool-2026-12-06-1100-1300",
       "category": "sport",
       "subcategory": "pool",
@@ -391,6 +425,24 @@
       "endIso": "2026-12-06T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "humpolec-culture-2026-12-06-1130-vernisaz-a-vanocni-vystava-betlemu-v-kla",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Vernisáž a vánoční výstava betlémů v Klášteře Želiv",
+      "subtitle": "Probíhá do 15. 1.",
+      "date": "2026-12-06",
+      "startTime": "11:30",
+      "endTime": "16:00",
+      "startIso": "2026-12-06T10:30:00.000Z",
+      "endIso": "2026-12-06T15:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
+      "sourceUrl": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
       "id": "hb-sauna-2026-12-06-1400-2100",
@@ -596,6 +648,40 @@
       "url": "https://humpolec.cz/akce/adventni-koncerty-v-mladych-bristich/",
       "sourceUrl": "https://humpolec.cz/akce/adventni-koncerty-v-mladych-bristich/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/12/mlade_briste-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-06-1800-adventni-putovani-s-pernickem",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Humpolec",
+      "title": "Adventní putování s Perníčkem",
+      "subtitle": "Probíhá do 9. 1.",
+      "date": "2026-12-06",
+      "startTime": "18:00",
+      "startIso": "2026-12-06T17:00:00.000Z",
+      "endIso": "2026-12-06T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "sourceUrl": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Adventni-putovani-s-Pernickem-herni-karta2-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-06-1800-vanocni-vystava-betlemu-ze-sbirky-josefa",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Horní náměstí 273",
+      "title": "Vánoční výstava betlémů ze sbírky Josefa Horkého",
+      "subtitle": "20 Kč • Probíhá do 27. 12.",
+      "date": "2026-12-06",
+      "startTime": "18:00",
+      "startIso": "2026-12-06T17:00:00.000Z",
+      "endIso": "2026-12-06T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
     },
     {
       "id": "hb-mdko-cinema-2026-12-06-1900-zeny-v-lihu",
@@ -1147,23 +1233,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/UV_Digiposter_prave_promitame-450x800.jpg.webp"
     },
     {
-      "id": "humpolec-culture-2026-12-09-1900-vanocni-komorni-recital-bary-basikove-za",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Divadlo Za komínem z. s.",
-      "title": "Vánoční komorní recitál Báry Basikové za klavírního doprovodu prof. Luboše Přibyla",
-      "subtitle": "780 Kč v předprodeji, 880 Kč na místě",
-      "date": "2026-12-09",
-      "startTime": "19:00",
-      "startIso": "2026-12-09T18:00:00.000Z",
-      "endIso": "2026-12-09T20:00:00.000Z",
-      "url": "https://online.colosseum.eu/divadlo-za-kominem-humpolec/standard/Hall/Index/4209199/kal_sla_WT7y_sla_AvmsFkDGz6gHg_rov__rov__xcodex_AGA1gFbU4wj3xxgB8kyksXN9HlWs9jUKhXaHpA__?",
-      "sourceUrl": "https://humpolec.cz/akce/vanocni-komorni-recital-bary-basikove-za-klavirniho-doprovodu-prof-lubose-pribyla/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/04/277560031_347292360750201_8740243669685080403_n-450x300.png.webp"
-    },
-    {
       "id": "hb-pool-2026-12-10-0600-0730",
       "category": "sport",
       "subcategory": "pool",
@@ -1362,22 +1431,6 @@
       "endIso": "2026-12-11T07:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-11-1000-vanocni-den-v-medou",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Sociální služby pro lidi se zdravotním postižením – Medou z.s.",
-      "title": "Vánoční den v Medou",
-      "date": "2026-12-11",
-      "startTime": "10:00",
-      "startIso": "2026-12-11T09:00:00.000Z",
-      "endIso": "2026-12-11T11:00:00.000Z",
-      "url": "https://humpolec.cz/akce/vanocni-den-v-medou/",
-      "sourceUrl": "https://humpolec.cz/akce/vanocni-den-v-medou/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/03/navigace-medou.png.webp"
     },
     {
       "id": "hb-pool-2026-12-11-1230-2130",

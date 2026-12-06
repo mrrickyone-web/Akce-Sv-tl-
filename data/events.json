@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-06T06:52:26.028Z",
+  "lastUpdated": "2026-12-06T18:35:35.592Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.7,
-    "kidsPoolTempC": 32.7,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 29.6,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 10,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 17,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -479,23 +479,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
-      "id": "svetla-skating-2026-12-06-1415-1545",
-      "category": "sport",
-      "subcategory": "ice_skating",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Zimní stadion Pěšinky",
-      "title": "Veřejné bruslení",
-      "date": "2026-12-06",
-      "startTime": "14:15",
-      "endTime": "15:45",
-      "startIso": "2026-12-06T13:15:00.000Z",
-      "endIso": "2026-12-06T14:45:00.000Z",
-      "url": "https://www.pesinky.cz/verejne-brusleni-6",
-      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-6",
-      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
-    },
-    {
       "id": "hb-pool-2026-12-06-1430-2130",
       "category": "sport",
       "subcategory": "pool",
@@ -528,23 +511,6 @@
       "url": "https://www.svetlans.cz/advent-ve-svetle",
       "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
       "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-06-1500-mikulasske-odpoledne",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Mikulášské odpoledne",
-      "subtitle": "Zábavný program pro děti - Mikulášská besídka • Vstupné: 100 Kč, pro děti Mikulášský balíček",
-      "date": "2026-12-06",
-      "startTime": "15:00",
-      "startIso": "2026-12-06T14:00:00.000Z",
-      "endIso": "2026-12-06T16:00:00.000Z",
-      "url": "https://prodej2.disdata.cz:3443/(S(nt40wsihe5unddq5tqol5vj2))/akce3.aspx?id=n1s6Rl4DoNqJS81w0T9JqA",
-      "sourceUrl": "https://mdko.cz/program-kina/mikulasske-odpoledne-7.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7825.jpg?m=1791189217"
     },
     {
       "id": "humpolec-culture-2026-12-06-1500-28-minut-s-abstraktnim-umenim",
@@ -682,23 +648,6 @@
       "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-06-1900-zeny-v-lihu",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Ženy v lihu",
-      "subtitle": "Komedie • Vstupné: 180,- / od 12 let / 93 min.",
-      "date": "2026-12-06",
-      "startTime": "19:00",
-      "startIso": "2026-12-06T18:00:00.000Z",
-      "endIso": "2026-12-06T19:33:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=lM4lQeOw1oqaaTkGZzDQDg",
-      "sourceUrl": "https://mdko.cz/program-kina/zeny-v-lihu-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7928.jpg?m=1794319451"
     },
     {
       "id": "humpolec-cinema-2026-12-06-1900-vyvoleny",
@@ -2492,6 +2441,23 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8021.jpg?m=1796115496"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-23-1900-jumanji-velky-utek",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Jumanji: Velký útěk",
+      "subtitle": "Dobrodružný, komedie / dabing • Vstupné: 180,- / přístupný / 121 min.",
+      "date": "2026-12-23",
+      "startTime": "19:00",
+      "startIso": "2026-12-23T18:00:00.000Z",
+      "endIso": "2026-12-23T20:01:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=mXokonpvqo3UPCqwbpzI7g",
+      "sourceUrl": "https://mdko.cz/program-kina/jumanji-velky-utek.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8025.jpg?m=1796115584"
+    },
+    {
       "id": "hb-kdostrov-2026-12-25-1900-stepanska-zabava",
       "category": "culture",
       "subcategory": "event",
@@ -2552,6 +2518,23 @@
       "endIso": "2026-12-27T15:50:00.000Z",
       "url": "https://shop.entradio.cz/event/137680",
       "sourceUrl": "https://kyticesvetla.cz/akce/53053"
+    },
+    {
+      "id": "hb-mdko-cinema-2026-12-27-1500-angry-birds-ve-filmu-3",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Angry Birds ve filmu 3",
+      "subtitle": "Animovaný, komedie / dabing • Vstupné: 160,- / přístupné / 96 min.",
+      "date": "2026-12-27",
+      "startTime": "15:00",
+      "startIso": "2026-12-27T14:00:00.000Z",
+      "endIso": "2026-12-27T15:36:00.000Z",
+      "url": "https://mdko.cz/program-kina/angry-birds-ve-filmu-3-2.html",
+      "sourceUrl": "https://mdko.cz/program-kina/angry-birds-ve-filmu-3-2.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8021.jpg?m=1796115496"
     },
     {
       "id": "svetla-kytice-141436",
@@ -2626,7 +2609,7 @@
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2666,7 +2649,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",

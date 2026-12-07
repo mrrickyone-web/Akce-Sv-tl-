@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-07T07:13:13.864Z",
+  "lastUpdated": "2026-12-07T12:56:19.324Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 32.5,
+    "poolTempC": 27.5,
+    "kidsPoolTempC": 32.8,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 23,
       "capacity": 116
     },
     "saunaOccupancy": {
@@ -30,24 +30,6 @@
       "endIso": "2026-12-07T06:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "svetla-mesto-2026-12-07-vzp-na-urade",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "VZP na úřadě",
-      "subtitle": "Doporučené",
-      "date": "2026-12-07",
-      "startTime": "08:00",
-      "endTime": "17:00",
-      "startIso": "2026-12-07T07:00:00.000Z",
-      "endIso": "2026-12-07T16:00:00.000Z",
-      "url": "https://www.svetlans.cz/vzp-na-urade",
-      "sourceUrl": "https://www.svetlans.cz/vzp-na-urade",
-      "imageUrl": "https://www.svetlans.cz/image/3247502/600/600/"
     },
     {
       "id": "humpolec-culture-2026-12-07-1000-tovarna-na-krasno",
@@ -119,24 +101,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "svetla-mesto-2026-12-07-advent-ve-svetle",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Advent ve Světlé",
-      "subtitle": "Doporučené • Probíhá do 28. 12.",
-      "date": "2026-12-07",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "startIso": "2026-12-07T13:30:00.000Z",
-      "endIso": "2026-12-07T14:00:00.000Z",
-      "url": "https://www.svetlans.cz/advent-ve-svetle",
-      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
-    },
-    {
       "id": "svetla-kytice-144319",
       "category": "culture",
       "subcategory": "event",
@@ -166,6 +130,22 @@
       "endIso": "2026-12-07T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "humpolec-culture-2026-12-07-1700-program-spolku-pratel-krasonova-prosinec",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Krasoňov",
+      "title": "Program Spolku přátel Krasoňova – prosinec 2026",
+      "date": "2026-12-07",
+      "startTime": "17:00",
+      "startIso": "2026-12-07T16:00:00.000Z",
+      "endIso": "2026-12-07T18:00:00.000Z",
+      "url": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
+      "sourceUrl": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/krasonov.jpeg.webp"
     },
     {
       "id": "humpolec-culture-2026-12-07-1800-adventni-putovani-s-pernickem",
@@ -402,6 +382,22 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-12-09-1000-putovani-za-predky",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Skanzen Zichpil",
+      "title": "Putování za předky",
+      "date": "2026-12-09",
+      "startTime": "10:00",
+      "startIso": "2026-12-09T09:00:00.000Z",
+      "endIso": "2026-12-09T11:00:00.000Z",
+      "url": "https://humpolec.cz/akce/putovani-za-predky/",
+      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
+    },
+    {
       "id": "hb-sauna-2026-12-09-1400-2100",
       "category": "sport",
       "subcategory": "sauna",
@@ -434,23 +430,6 @@
       "url": "https://humpolec.cz/akce/vanoce-mezi-knizkami/",
       "sourceUrl": "https://humpolec.cz/akce/vanoce-mezi-knizkami/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/napadnik_venecek-6-450x300.jpg.webp"
-    },
-    {
-      "id": "svetla-mesto-2026-12-09-zasedani-zastupitelstva-mesta-svetla-nad",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Zasedání Zastupitelstva města Světlá nad Sázavou",
-      "subtitle": "Doporučené",
-      "date": "2026-12-09",
-      "startTime": "16:00",
-      "startIso": "2026-12-09T15:00:00.000Z",
-      "endIso": "2026-12-09T17:00:00.000Z",
-      "url": "https://www.svetlans.cz/zasedani-zastupitelstva-mesta-svetla-nad-sazavou",
-      "sourceUrl": "https://www.svetlans.cz/zasedani-zastupitelstva-mesta-svetla-nad-sazavou",
-      "imageUrl": "https://www.svetlans.cz/image/4776075/600/600/"
     },
     {
       "id": "hb-pool-2026-12-09-1630-2130",
@@ -2523,8 +2502,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2539,8 +2519,9 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",
@@ -2605,7 +2586,7 @@
       "label": "Humpolec – Kulturní akce (MěKIS)",
       "url": "https://humpolec.cz/akce/",
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "hb_pool_status": {
       "id": "hb_pool_status",

@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-07T12:56:19.324Z",
+  "lastUpdated": "2026-12-07T18:56:04.316Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.5,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 32.9,
     "poolOccupancy": {
-      "occupied": 23,
+      "occupied": 20,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 11,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -30,6 +30,24 @@
       "endIso": "2026-12-07T06:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "svetla-mesto-2026-12-07-vzp-na-urade",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "VZP na úřadě",
+      "subtitle": "Doporučené",
+      "date": "2026-12-07",
+      "startTime": "08:00",
+      "endTime": "17:00",
+      "startIso": "2026-12-07T07:00:00.000Z",
+      "endIso": "2026-12-07T16:00:00.000Z",
+      "url": "https://www.svetlans.cz/vzp-na-urade",
+      "sourceUrl": "https://www.svetlans.cz/vzp-na-urade",
+      "imageUrl": "https://www.svetlans.cz/image/3247502/600/600/"
     },
     {
       "id": "humpolec-culture-2026-12-07-1000-tovarna-na-krasno",
@@ -99,6 +117,24 @@
       "endIso": "2026-12-07T20:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "svetla-mesto-2026-12-07-advent-ve-svetle",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Advent ve Světlé",
+      "subtitle": "Doporučené • Probíhá do 28. 12.",
+      "date": "2026-12-07",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "startIso": "2026-12-07T13:30:00.000Z",
+      "endIso": "2026-12-07T14:00:00.000Z",
+      "url": "https://www.svetlans.cz/advent-ve-svetle",
+      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
+      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
     },
     {
       "id": "svetla-kytice-144319",
@@ -430,6 +466,23 @@
       "url": "https://humpolec.cz/akce/vanoce-mezi-knizkami/",
       "sourceUrl": "https://humpolec.cz/akce/vanoce-mezi-knizkami/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/napadnik_venecek-6-450x300.jpg.webp"
+    },
+    {
+      "id": "svetla-mesto-2026-12-09-zasedani-zastupitelstva-mesta-svetla-nad",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Zasedání Zastupitelstva města Světlá nad Sázavou",
+      "subtitle": "Doporučené",
+      "date": "2026-12-09",
+      "startTime": "16:00",
+      "startIso": "2026-12-09T15:00:00.000Z",
+      "endIso": "2026-12-09T17:00:00.000Z",
+      "url": "https://www.svetlans.cz/zasedani-zastupitelstva-mesta-svetla-nad-sazavou",
+      "sourceUrl": "https://www.svetlans.cz/zasedani-zastupitelstva-mesta-svetla-nad-sazavou",
+      "imageUrl": "https://www.svetlans.cz/image/4776075/600/600/"
     },
     {
       "id": "hb-pool-2026-12-09-1630-2130",
@@ -1188,6 +1241,23 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "svetla-skating-2026-12-13-1400-1600",
+      "category": "sport",
+      "subcategory": "ice_skating",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Zimní stadion Pěšinky",
+      "title": "Veřejné bruslení",
+      "date": "2026-12-13",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "startIso": "2026-12-13T13:00:00.000Z",
+      "endIso": "2026-12-13T15:00:00.000Z",
+      "url": "https://www.pesinky.cz/verejne-brusleni-8",
+      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-8",
+      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
+    },
+    {
       "id": "hb-mdko-cinema-2026-12-13-1500-kamenakovi",
       "category": "cinema",
       "subcategory": "movie",
@@ -1892,21 +1962,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "svetla-kytice-137757",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Akce v okolí)",
-      "title": "Staročeské vánoce na Michalově statku",
-      "date": "2026-12-19",
-      "startTime": "10:00",
-      "startIso": "2026-12-19T09:00:00.000Z",
-      "endIso": "2026-12-19T11:00:00.000Z",
-      "url": "https://shop.entradio.cz/event/137757",
-      "sourceUrl": "https://kyticesvetla.cz/akce/53058"
-    },
-    {
       "id": "hb-sauna-2026-12-19-1400-2100",
       "category": "sport",
       "subcategory": "sauna",
@@ -2038,21 +2093,6 @@
       "endIso": "2026-12-20T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "svetla-kytice-137760",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Akce v okolí)",
-      "title": "Staročeské vánoce na Michalově statku",
-      "date": "2026-12-20",
-      "startTime": "10:00",
-      "startIso": "2026-12-20T09:00:00.000Z",
-      "endIso": "2026-12-20T11:00:00.000Z",
-      "url": "https://shop.entradio.cz/event/137760",
-      "sourceUrl": "https://kyticesvetla.cz/akce/53058"
     },
     {
       "id": "svetla-kytice-144335",
@@ -2502,9 +2542,8 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 1
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2512,16 +2551,15 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 38
+      "count": 36
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 3
     },
     "hb_pool": {
       "id": "hb_pool",

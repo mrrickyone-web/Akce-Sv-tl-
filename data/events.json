@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-09T13:16:02.750Z",
+  "lastUpdated": "2026-12-09T18:50:17.738Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.1,
-    "kidsPoolTempC": 32.7,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 33.1,
     "poolOccupancy": {
-      "occupied": 15,
+      "occupied": 10,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 7,
+      "occupied": 16,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -449,22 +449,6 @@
       "url": "https://humpolec.cz/akce/svareny-sane-tensing/",
       "sourceUrl": "https://humpolec.cz/akce/svareny-sane-tensing/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/470198215_921914373251133_2562582203432244515_n-450x300.jpg.webp"
-    },
-    {
-      "id": "hb-kdostrov-2026-12-09-1900-ivan-mladek-banjo-band",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "KD Ostrov",
-      "title": "IVAN MLÁDEK & BANJO BAND",
-      "subtitle": "Koncerty",
-      "date": "2026-12-09",
-      "startTime": "19:00",
-      "startIso": "2026-12-09T18:00:00.000Z",
-      "endIso": "2026-12-09T20:30:00.000Z",
-      "url": "https://www.kdostrov.cz/ivan-mladek-and-banjo-band",
-      "sourceUrl": "https://www.kdostrov.cz/ivan-mladek-and-banjo-band"
     },
     {
       "id": "humpolec-cinema-2026-12-09-1900-uvidis-vsechno",
@@ -2588,7 +2572,7 @@
       "label": "Havlíčkův Brod – KD Ostrov",
       "url": "https://www.kdostrov.cz/program",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "hb_kluboko": {
       "id": "hb_kluboko",

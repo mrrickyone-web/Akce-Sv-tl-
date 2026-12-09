@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-09T07:29:09.880Z",
+  "lastUpdated": "2026-12-09T13:16:02.750Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 32.9,
+    "poolTempC": 27.1,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 15,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 7,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -128,22 +128,6 @@
       "endIso": "2026-12-08T20:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "hb-kdostrov-2026-12-08-1900-martin-hranac",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "KD Ostrov",
-      "title": "Martin HRANÁČ",
-      "subtitle": "Koncerty",
-      "date": "2026-12-08",
-      "startTime": "19:00",
-      "startIso": "2026-12-08T18:00:00.000Z",
-      "endIso": "2026-12-08T20:30:00.000Z",
-      "url": "https://www.kdostrov.cz/martin-hranac",
-      "sourceUrl": "https://www.kdostrov.cz/martin-hranac"
     },
     {
       "id": "hb-pool-2026-12-09-0600-0730",
@@ -782,24 +766,6 @@
       "endIso": "2026-12-11T20:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "svetla-mesto-2026-12-11-kreativni-vila-tvoreni-pro-vsechny",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Kreativní vila - Tvoření pro všechny",
-      "subtitle": "Doporučené",
-      "date": "2026-12-11",
-      "startTime": "14:30",
-      "endTime": "18:30",
-      "startIso": "2026-12-11T13:30:00.000Z",
-      "endIso": "2026-12-11T17:30:00.000Z",
-      "url": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
-      "sourceUrl": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
-      "imageUrl": "https://www.svetlans.cz/image/4671275/600/600/"
     },
     {
       "id": "svetla-kytice-133296",
@@ -1898,6 +1864,21 @@
       "sourceUrl": "https://kluboko.cz/detail-akce/810-18-12-rottor-techno"
     },
     {
+      "id": "svetla-kytice-145744",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce ve městě)",
+      "title": "Betlémské světlo v Posázaví",
+      "date": "2026-12-19",
+      "startTime": "08:25",
+      "startIso": "2026-12-19T07:25:00.000Z",
+      "endIso": "2026-12-19T09:25:00.000Z",
+      "url": "https://shop.entradio.cz/event/145744",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55708"
+    },
+    {
       "id": "hb-pool-2026-12-19-0900-1100",
       "category": "sport",
       "subcategory": "pool",
@@ -1979,6 +1960,21 @@
       "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=44ZhcN9Ff2yHbq9BQQdUCg",
       "sourceUrl": "https://mdko.cz/program-kina/louskacek-vanocni-pribeh-primy-prenos-ze-statni-opery.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7999.jpg?m=1796039710"
+    },
+    {
+      "id": "svetla-kytice-145777",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce v okolí)",
+      "title": "Česká mše vánoční",
+      "date": "2026-12-19",
+      "startTime": "18:00",
+      "startIso": "2026-12-19T17:00:00.000Z",
+      "endIso": "2026-12-19T19:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/145777",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55719"
     },
     {
       "id": "svetla-kytice-140123",
@@ -2327,6 +2323,23 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8025.jpg?m=1796115584"
     },
     {
+      "id": "hb-mdko-culture-2026-12-24-2359-pulnocni-mse-svata",
+      "category": "culture",
+      "subcategory": "theatre",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Městské divadlo a kino Ostrov",
+      "title": "Půlnoční mše svatá",
+      "subtitle": "klášterní kostel sv. Rodiny • Vstupné:",
+      "date": "2026-12-24",
+      "startTime": "23:59",
+      "startIso": "2026-12-24T22:59:00.000Z",
+      "endIso": "2026-12-25T00:59:00.000Z",
+      "url": "https://mdko.cz/program-divadla/pulnocni-mse-svata-2.html",
+      "sourceUrl": "https://mdko.cz/program-divadla/pulnocni-mse-svata-2.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/4/4336.jpg?m=1702983875"
+    },
+    {
       "id": "hb-kdostrov-2026-12-25-1900-stepanska-zabava",
       "category": "culture",
       "subcategory": "event",
@@ -2419,6 +2432,21 @@
       "endIso": "2026-12-28T17:00:00.000Z",
       "url": "https://shop.entradio.cz/event/141436",
       "sourceUrl": "https://kyticesvetla.cz/akce/54412"
+    },
+    {
+      "id": "svetla-kytice-145778",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce ve městě)",
+      "title": "Silvestr v Pivnici Na Zastávce",
+      "date": "2026-12-31",
+      "startTime": "12:00",
+      "startIso": "2026-12-31T11:00:00.000Z",
+      "endIso": "2026-12-31T13:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/145778",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55721"
     },
     {
       "id": "svetla-kytice-133742",
@@ -2520,7 +2548,7 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 34
+      "count": 37
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
@@ -2552,7 +2580,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",
@@ -2560,7 +2588,7 @@
       "label": "Havlíčkův Brod – KD Ostrov",
       "url": "https://www.kdostrov.cz/program",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "hb_kluboko": {
       "id": "hb_kluboko",

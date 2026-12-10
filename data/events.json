@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-10T13:25:23.325Z",
+  "lastUpdated": "2026-12-10T19:02:51.186Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.7,
-    "kidsPoolTempC": 32.7,
+    "poolTempC": 27.2,
+    "kidsPoolTempC": 27.3,
     "poolOccupancy": {
-      "occupied": 15,
+      "occupied": 6,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 3,
+      "occupied": 5,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -332,23 +332,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "hb-mdko-cinema-2026-12-10-1700-biograf-sen-dokonaly-den",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Biograf SEN: Dokonalý den",
-      "subtitle": "Komedie • Vstupné: 80,- / přístupný /89 min.",
-      "date": "2026-12-10",
-      "startTime": "17:00",
-      "startIso": "2026-12-10T16:00:00.000Z",
-      "endIso": "2026-12-10T17:29:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=TsoBd18wiFGphE8ngqCkSA",
-      "sourceUrl": "https://mdko.cz/program-kina/biograf-sen-dokonaly-den.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7981.jpg?m=1795601098"
-    },
-    {
       "id": "humpolec-cinema-2026-12-10-1700-zimni-kino-severni-pohadka",
       "category": "cinema",
       "subcategory": "movie",
@@ -465,23 +448,6 @@
       "url": "https://www.smsticket.cz/vstupenky/79203-neco-jako-rodina?utm_campaign=smsticket-prodejni-odkaz",
       "sourceUrl": "https://humpolec.cz/akce/neco-jako-rodina-3/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/NJR_A1_V-bez-log-3-2034x2880.jpg.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-10-1930-ebenezer-vanocni-koleda",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Ebenezer: Vánoční koleda",
-      "subtitle": "Fantasy, drama / dabing • Vstupné: 180,- / od 12 let / 117 min.",
-      "date": "2026-12-10",
-      "startTime": "19:30",
-      "startIso": "2026-12-10T18:30:00.000Z",
-      "endIso": "2026-12-10T20:27:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=RYURjuJIvJEu%2bn%2fw2tyPpw",
-      "sourceUrl": "https://mdko.cz/program-kina/ebenezer-vanocni-koleda-4.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7898.jpg?m=1793696766"
     },
     {
       "id": "hb-pool-2026-12-11-0600-0800",
@@ -974,22 +940,6 @@
       "url": "https://www.smsticket.cz/vstupenky/79082-ebenezer-vanocni-koleda?utm_campaign=smsticket-prodejni-odkaz",
       "sourceUrl": "https://humpolec.cz/akce/ebenezer-vanocni-koleda-2/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26048-001-565x800.jpg.webp"
-    },
-    {
-      "id": "hb-kluboko-2026-12-12-2100-kvietah-a-vcely",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Klub Oko",
-      "title": "KVIETAH a Včely",
-      "subtitle": "Velký sál · Koncert • Vstupné: 320,-",
-      "date": "2026-12-12",
-      "startTime": "21:00",
-      "startIso": "2026-12-12T20:00:00.000Z",
-      "endIso": "2026-12-12T23:00:00.000Z",
-      "url": "https://www.smsticket.cz/vstupenky/75012-kvietah-vcely-klub-oko-klub-oko-havlickuv-brod",
-      "sourceUrl": "https://kluboko.cz/detail-akce/809-12-12-kvietah-a-vcely"
     },
     {
       "id": "hb-pool-2026-12-13-1000-1300",
@@ -2352,6 +2302,40 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8021.jpg?m=1796115496"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-27-1700-avengers-doomsday",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Avengers: Doomsday",
+      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / min.",
+      "date": "2026-12-27",
+      "startTime": "17:00",
+      "startIso": "2026-12-27T16:00:00.000Z",
+      "endIso": "2026-12-27T18:00:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=ZgrJsxUribvCP3KkWA8cFA",
+      "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-4.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8006.jpg?m=1796115051"
+    },
+    {
+      "id": "hb-mdko-cinema-2026-12-27-2000-lajna-konecne-film",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Lajna - Konečně film!",
+      "subtitle": "Komedie • Vstupné: 180,- / od 15 let / 109 min.",
+      "date": "2026-12-27",
+      "startTime": "20:00",
+      "startIso": "2026-12-27T19:00:00.000Z",
+      "endIso": "2026-12-27T20:49:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(m1yex3ikxki0xmocdguvbtf3))/akce3.aspx?id=ZQ8Rwpex98B1VSnLjRAKdw",
+      "sourceUrl": "https://mdko.cz/program-kina/lajna-konecne-film.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8047.jpg?m=1796813085"
+    },
+    {
       "id": "svetla-kytice-141436",
       "category": "culture",
       "subcategory": "event",
@@ -2529,7 +2513,7 @@
       "label": "Havlíčkův Brod – Klub Oko",
       "url": "https://kluboko.cz/program",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "ledec_events": {
       "id": "ledec_events",

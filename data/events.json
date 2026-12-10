@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-10T07:33:42.777Z",
+  "lastUpdated": "2026-12-10T13:25:23.325Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 28,
-    "kidsPoolTempC": 33.3,
+    "poolTempC": 27.7,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 15,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 3,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -243,23 +243,6 @@
       "endIso": "2026-12-10T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "hb-mdko-culture-2026-12-10-1000-vanocni-pohadka",
-      "category": "culture",
-      "subcategory": "theatre",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Městské divadlo a kino Ostrov",
-      "title": "Vánoční pohádka",
-      "subtitle": "Divadýlko Mrak • Vstupné: 80 Kč",
-      "date": "2026-12-10",
-      "startTime": "10:00",
-      "startIso": "2026-12-10T09:00:00.000Z",
-      "endIso": "2026-12-10T11:00:00.000Z",
-      "url": "https://mdko.cz/program-divadla/vanocni-pohadka-2.html",
-      "sourceUrl": "https://mdko.cz/program-divadla/vanocni-pohadka-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7368.jpg?m=1776675606"
     },
     {
       "id": "humpolec-culture-2026-12-10-1000-tovarna-na-krasno",
@@ -2530,7 +2513,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",

@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-11T07:28:18.009Z",
+  "lastUpdated": "2026-12-11T13:12:13.910Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 33.1,
+    "poolTempC": 27.4,
+    "kidsPoolTempC": 32.6,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 4,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 5,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -161,22 +161,6 @@
       "endIso": "2026-12-09T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-09-1000-putovani-za-predky",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Skanzen Zichpil",
-      "title": "Putování za předky",
-      "date": "2026-12-09",
-      "startTime": "10:00",
-      "startIso": "2026-12-09T09:00:00.000Z",
-      "endIso": "2026-12-09T11:00:00.000Z",
-      "url": "https://humpolec.cz/akce/putovani-za-predky/",
-      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
     },
     {
       "id": "hb-sauna-2026-12-09-1400-2100",
@@ -413,42 +397,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "svetla-mesto-2026-12-11-advent-ve-svetle",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Advent ve Světlé",
-      "subtitle": "Doporučené • Probíhá do 28. 12.",
-      "date": "2026-12-11",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "startIso": "2026-12-11T13:30:00.000Z",
-      "endIso": "2026-12-11T14:00:00.000Z",
-      "url": "https://www.svetlans.cz/advent-ve-svetle",
-      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
-    },
-    {
-      "id": "svetla-mesto-2026-12-11-kreativni-vila-tvoreni-pro-vsechny",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Kreativní vila - Tvoření pro všechny",
-      "subtitle": "Doporučené",
-      "date": "2026-12-11",
-      "startTime": "14:30",
-      "endTime": "18:30",
-      "startIso": "2026-12-11T13:30:00.000Z",
-      "endIso": "2026-12-11T17:30:00.000Z",
-      "url": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
-      "sourceUrl": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
-      "imageUrl": "https://www.svetlans.cz/image/4671275/600/600/"
-    },
-    {
       "id": "svetla-kytice-133296",
       "category": "culture",
       "subcategory": "event",
@@ -664,6 +612,22 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/11/vanocni-jizda-2026-1-450x300.png.webp"
     },
     {
+      "id": "humpolec-culture-2026-12-12-1000-putovani-za-predky",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Skanzen Zichpil",
+      "title": "Putování za předky",
+      "date": "2026-12-12",
+      "startTime": "10:00",
+      "startIso": "2026-12-12T09:00:00.000Z",
+      "endIso": "2026-12-12T11:00:00.000Z",
+      "url": "https://humpolec.cz/akce/putovani-za-predky/",
+      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-culture-2026-12-12-1000-vanoce-ve-skanzenu-zichpil",
       "category": "culture",
       "subcategory": "event",
@@ -678,7 +642,7 @@
       "endIso": "2026-12-12T16:00:00.000Z",
       "url": "https://humpolec.cz/akce/stedry-vecer-na-chaloupce/",
       "sourceUrl": "https://humpolec.cz/akce/stedry-vecer-na-chaloupce/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/IMG_20210108_125917-450x300.jpg.webp"
     },
     {
       "id": "humpolec-culture-2026-12-12-1100-vanocni-dilnicky-v-klastere-zeliv",
@@ -989,23 +953,6 @@
       "endIso": "2026-12-13T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "svetla-skating-2026-12-13-1400-1600",
-      "category": "sport",
-      "subcategory": "ice_skating",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Zimní stadion Pěšinky",
-      "title": "Veřejné bruslení",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "startIso": "2026-12-13T13:00:00.000Z",
-      "endIso": "2026-12-13T15:00:00.000Z",
-      "url": "https://www.pesinky.cz/verejne-brusleni-8",
-      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-8",
-      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
     },
     {
       "id": "hb-mdko-cinema-2026-12-13-1500-kamenakovi",
@@ -1417,6 +1364,22 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "hb-kluboko-2026-12-16-1800-labile-bones-cvicenci-za-carou",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Klub Oko",
+      "title": "Labile Bones: Cvičenci za čarou",
+      "subtitle": "Velký sál · Divadlo • Vstupné: 100,-",
+      "date": "2026-12-16",
+      "startTime": "18:00",
+      "startIso": "2026-12-16T17:00:00.000Z",
+      "endIso": "2026-12-16T20:00:00.000Z",
+      "url": "https://kluboko.cz/detail-akce/827-labile-bones-cvicenci-za-carou",
+      "sourceUrl": "https://kluboko.cz/detail-akce/827-labile-bones-cvicenci-za-carou"
+    },
+    {
       "id": "svetla-kytice-138333",
       "category": "cinema",
       "subcategory": "movie",
@@ -1749,6 +1712,22 @@
       "imageUrl": "https://attendio-library.attendio.online/88653bb67dafef4b0325fd22f8b5f51746804176.jpg"
     },
     {
+      "id": "hb-kluboko-2026-12-18-2000-rotor-techno",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Klub Oko",
+      "title": "RoTor / techno",
+      "subtitle": "Velký sál · Koncert",
+      "date": "2026-12-18",
+      "startTime": "20:00",
+      "startIso": "2026-12-18T19:00:00.000Z",
+      "endIso": "2026-12-18T22:00:00.000Z",
+      "url": "https://kluboko.cz/detail-akce/810-18-12-rottor-techno",
+      "sourceUrl": "https://kluboko.cz/detail-akce/810-18-12-rottor-techno"
+    },
+    {
       "id": "svetla-kytice-145744",
       "category": "culture",
       "subcategory": "event",
@@ -1894,6 +1873,22 @@
       "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=tfm2fs6pp%2bZuLXrfiDk6Ag",
       "sourceUrl": "https://mdko.cz/program-kina/neco-jako-rodina-3.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7977.jpg?m=1795591511"
+    },
+    {
+      "id": "hb-kluboko-2026-12-19-2100-vanocni-koncert-kejvavy-kone",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Klub Oko",
+      "title": "Vánoční koncert KEJVAVÝ KONĚ",
+      "subtitle": "Velký sál · Koncert • Vstupné: 250,-",
+      "date": "2026-12-19",
+      "startTime": "21:00",
+      "startIso": "2026-12-19T20:00:00.000Z",
+      "endIso": "2026-12-19T23:00:00.000Z",
+      "url": "https://kluboko.cz/detail-akce/811-19-12-vanocni-koncert-kejvavy-kone",
+      "sourceUrl": "https://kluboko.cz/detail-akce/811-19-12-vanocni-koncert-kejvavy-kone"
     },
     {
       "id": "hb-pool-2026-12-20-1000-1300",
@@ -2225,6 +2220,22 @@
       "sourceUrl": "https://www.kdostrov.cz/stepanska-zabava"
     },
     {
+      "id": "hb-kluboko-2026-12-25-2000-vanocni-unplugged-koncert",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Klub Oko",
+      "title": "VÁNOČNÍ UNPLUGGED KONCERT",
+      "subtitle": "Velký sál · Koncert • Vstupné: 300,-",
+      "date": "2026-12-25",
+      "startTime": "20:00",
+      "startIso": "2026-12-25T19:00:00.000Z",
+      "endIso": "2026-12-25T22:00:00.000Z",
+      "url": "https://kluboko.cz/detail-akce/812-25-12-vanocni-nasrot-2",
+      "sourceUrl": "https://kluboko.cz/detail-akce/812-25-12-vanocni-nasrot-2"
+    },
+    {
       "id": "svetla-kytice-139137",
       "category": "culture",
       "subcategory": "event",
@@ -2238,6 +2249,21 @@
       "endIso": "2026-12-26T10:00:00.000Z",
       "url": "https://shop.entradio.cz/event/139137",
       "sourceUrl": "https://kyticesvetla.cz/akce/53603"
+    },
+    {
+      "id": "svetla-kytice-146448",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce ve městě)",
+      "title": "Vánoční turnaj",
+      "date": "2026-12-27",
+      "startTime": "08:00",
+      "startIso": "2026-12-27T07:00:00.000Z",
+      "endIso": "2026-12-27T09:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/146448",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55941"
     },
     {
       "id": "svetla-kytice-137680",
@@ -2306,6 +2332,21 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8047.jpg?m=1796813085"
     },
     {
+      "id": "svetla-kytice-146449",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce ve městě)",
+      "title": "Vánoční turnaj",
+      "date": "2026-12-28",
+      "startTime": "08:00",
+      "startIso": "2026-12-28T07:00:00.000Z",
+      "endIso": "2026-12-28T09:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/146449",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55941"
+    },
+    {
       "id": "svetla-kytice-141436",
       "category": "culture",
       "subcategory": "event",
@@ -2319,6 +2360,21 @@
       "endIso": "2026-12-28T17:00:00.000Z",
       "url": "https://shop.entradio.cz/event/141436",
       "sourceUrl": "https://kyticesvetla.cz/akce/54412"
+    },
+    {
+      "id": "svetla-kytice-146450",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce ve městě)",
+      "title": "Vánoční turnaj",
+      "date": "2026-12-29",
+      "startTime": "08:00",
+      "startIso": "2026-12-29T07:00:00.000Z",
+      "endIso": "2026-12-29T09:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/146450",
+      "sourceUrl": "https://kyticesvetla.cz/akce/55941"
     },
     {
       "id": "svetla-kytice-145778",
@@ -2387,6 +2443,22 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7400.jpg?m=1777453319"
     },
     {
+      "id": "hb-kluboko-2027-01-08-2000-40-let-totalniho-masakru-tour-2027",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Klub Oko",
+      "title": "40 LET TOTÁLNÍHO MASAKRU TOUR 2027",
+      "subtitle": "Velký sál · Koncert • Vstupné: 450,-",
+      "date": "2027-01-08",
+      "startTime": "20:00",
+      "startIso": "2027-01-08T19:00:00.000Z",
+      "endIso": "2027-01-08T22:00:00.000Z",
+      "url": "https://kluboko.cz/detail-akce/829-40-let-totalniho-masakru-tour-2027",
+      "sourceUrl": "https://kluboko.cz/detail-akce/829-40-let-totalniho-masakru-tour-2027"
+    },
+    {
       "id": "svetla-kytice-122240",
       "category": "culture",
       "subcategory": "theatre",
@@ -2434,6 +2506,22 @@
       "endIso": "2027-01-15T20:30:00.000Z",
       "url": "https://www.kdostrov.cz/maturitni-ples-oahs-havlickuv-brod",
       "sourceUrl": "https://www.kdostrov.cz/maturitni-ples-oahs-havlickuv-brod"
+    },
+    {
+      "id": "hb-kluboko-2027-01-15-2000-pozor-zmena-terminu-kvietah-a-vcely-cerm",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Klub Oko",
+      "title": "Pozor změna termínu: KVIETAH a Včely / CERMAQUE",
+      "subtitle": "Velký sál · Koncert • Vstupné: předprodej 320,- (na místě 400,-)",
+      "date": "2027-01-15",
+      "startTime": "20:00",
+      "startIso": "2027-01-15T19:00:00.000Z",
+      "endIso": "2027-01-15T22:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/75012-kvietah-vcely-klub-oko-klub-oko-havlickuv-brod",
+      "sourceUrl": "https://kluboko.cz/detail-akce/809-12-12-kvietah-a-vcely"
     }
   ],
   "sources": {
@@ -2442,8 +2530,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2451,15 +2540,16 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 35
+      "count": 38
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",
@@ -2498,9 +2588,8 @@
       "city": "hb",
       "label": "Havlíčkův Brod – Klub Oko",
       "url": "https://kluboko.cz/program",
-      "ok": false,
-      "count": 0,
-      "error": "The operation was aborted due to timeout"
+      "ok": true,
+      "count": 6
     },
     "ledec_events": {
       "id": "ledec_events",

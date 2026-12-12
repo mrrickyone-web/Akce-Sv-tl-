@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-12T01:04:42.690Z",
+  "lastUpdated": "2026-12-12T07:09:36.804Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 32.5,
+    "poolTempC": 27.8,
+    "kidsPoolTempC": 32.6,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -327,36 +327,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "svetla-kytice-133296",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Akce ve městě)",
-      "title": "Tvoření pro všechny",
-      "date": "2026-12-11",
-      "startTime": "14:30",
-      "startIso": "2026-12-11T13:30:00.000Z",
-      "endIso": "2026-12-11T15:30:00.000Z",
-      "url": "https://shop.entradio.cz/event/133296",
-      "sourceUrl": "https://kyticesvetla.cz/akce/51306"
-    },
-    {
-      "id": "svetla-kytice-128652",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Akce v okolí)",
-      "title": "Dolní Město seniorům",
-      "date": "2026-12-11",
-      "startTime": "17:30",
-      "startIso": "2026-12-11T16:30:00.000Z",
-      "endIso": "2026-12-11T18:30:00.000Z",
-      "url": "https://shop.entradio.cz/event/128652",
-      "sourceUrl": "https://kyticesvetla.cz/akce/49408"
-    },
-    {
       "id": "hb-kdostrov-2026-12-11-1900-maturitni-ples-szs-a-vosz",
       "category": "culture",
       "subcategory": "event",
@@ -422,6 +392,24 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
     },
     {
+      "id": "humpolec-culture-2026-12-12-1000-tovarna-na-krasno",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "8SMIČKA – zóna pro umění",
+      "title": "Továrna na krásno",
+      "subtitle": "8 Kč • Probíhá do 31. 10.",
+      "date": "2026-12-12",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "startIso": "2026-12-12T09:00:00.000Z",
+      "endIso": "2026-12-12T17:00:00.000Z",
+      "url": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-culture-2026-12-12-1000-vanoce-ve-skanzenu-zichpil",
       "category": "culture",
       "subcategory": "event",
@@ -452,6 +440,24 @@
       "endIso": "2026-12-12T12:00:00.000Z",
       "url": "https://humpolec.cz/akce/vanocni-dilnicky-v-klastere-zeliv/",
       "sourceUrl": "https://humpolec.cz/akce/vanocni-dilnicky-v-klastere-zeliv/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-12-1130-vernisaz-a-vanocni-vystava-betlemu-v-kla",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Vernisáž a vánoční výstava betlémů v Klášteře Želiv",
+      "subtitle": "Probíhá do 15. 1.",
+      "date": "2026-12-12",
+      "startTime": "11:30",
+      "endTime": "16:00",
+      "startIso": "2026-12-12T10:30:00.000Z",
+      "endIso": "2026-12-12T15:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
+      "sourceUrl": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
@@ -570,24 +576,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/11/Vanocni-pochod-Mezi-dvema-svety-2026-450x300.png.webp"
     },
     {
-      "id": "svetla-mesto-2026-12-12-advent-ve-svetle",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Advent ve Světlé",
-      "subtitle": "Doporučené • Probíhá do 28. 12.",
-      "date": "2026-12-12",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "startIso": "2026-12-12T13:30:00.000Z",
-      "endIso": "2026-12-12T14:00:00.000Z",
-      "url": "https://www.svetlans.cz/advent-ve-svetle",
-      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
-    },
-    {
       "id": "hb-mdko-culture-2026-12-12-1500-v-dobre-spolecnosti-vanocni-koncert-radk",
       "category": "culture",
       "subcategory": "theatre",
@@ -618,6 +606,24 @@
       "endIso": "2026-12-12T16:00:00.000Z",
       "url": "https://shop.entradio.cz/event/144333",
       "sourceUrl": "https://kyticesvetla.cz/akce/55305"
+    },
+    {
+      "id": "humpolec-culture-2026-12-12-1600-adventni-prohlidky-hradu-lipnice",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Hrad Lipnice nad Sázavou",
+      "title": "Adventní prohlídky hradu Lipnice",
+      "subtitle": "Probíhá do 13. 12.",
+      "date": "2026-12-12",
+      "startTime": "16:00",
+      "endTime": "20:00",
+      "startIso": "2026-12-12T15:00:00.000Z",
+      "endIso": "2026-12-12T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/adventni-prohlidky/",
+      "sourceUrl": "https://humpolec.cz/akce/adventni-prohlidky/",
+      "imageUrl": "https://humpolec.cz/wp-content/uploads/2025/11/img_5193-450x300.webp"
     },
     {
       "id": "humpolec-culture-2026-12-12-1700-adventni-koncert-v-zahradce-hej-mistre",
@@ -668,6 +674,57 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/55302"
     },
     {
+      "id": "humpolec-culture-2026-12-12-1800-a-vanocni-prichazi-cas",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Knihovna Jiřiny Zábranové",
+      "title": "… a vánoční přichází čas",
+      "subtitle": "zdarma • Probíhá do 21. 12.",
+      "date": "2026-12-12",
+      "startTime": "18:00",
+      "startIso": "2026-12-12T17:00:00.000Z",
+      "endIso": "2026-12-12T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/a-vanocni-prichazi-cas-2/",
+      "sourceUrl": "https://humpolec.cz/akce/a-vanocni-prichazi-cas-2/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/napadnik_venecek-4-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-12-1800-adventni-putovani-s-pernickem",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Humpolec",
+      "title": "Adventní putování s Perníčkem",
+      "subtitle": "Probíhá do 9. 1.",
+      "date": "2026-12-12",
+      "startTime": "18:00",
+      "startIso": "2026-12-12T17:00:00.000Z",
+      "endIso": "2026-12-12T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "sourceUrl": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Adventni-putovani-s-Pernickem-herni-karta2-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-12-1800-betlemy-z-dilny-pavla-zavisky",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Knihovna Jiřiny Zábranové",
+      "title": "Betlémy z dílny Pavla Závišky",
+      "subtitle": "zdarma • Probíhá do 6. 1.",
+      "date": "2026-12-12",
+      "startTime": "18:00",
+      "startIso": "2026-12-12T17:00:00.000Z",
+      "endIso": "2026-12-12T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
+      "sourceUrl": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/1000004283-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-culture-2026-12-12-1800-koncert-diogenes-v-opatskem-kostele-v-ze",
       "category": "culture",
       "subcategory": "concert",
@@ -682,6 +739,23 @@
       "url": "https://humpolec.cz/akce/koncert-diogenes-v-opatskem-kostele-v-zelive/",
       "sourceUrl": "https://humpolec.cz/akce/koncert-diogenes-v-opatskem-kostele-v-zelive/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
+    },
+    {
+      "id": "humpolec-culture-2026-12-12-1800-vanocni-vystava-betlemu-ze-sbirky-josefa",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Horní náměstí 273",
+      "title": "Vánoční výstava betlémů ze sbírky Josefa Horkého",
+      "subtitle": "20 Kč • Probíhá do 27. 12.",
+      "date": "2026-12-12",
+      "startTime": "18:00",
+      "startIso": "2026-12-12T17:00:00.000Z",
+      "endIso": "2026-12-12T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
     },
     {
       "id": "svetla-kytice-144292",
@@ -766,22 +840,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26048-001-2034x2880.jpg.webp"
     },
     {
-      "id": "humpolec-culture-2026-12-12-2000-hasicsky-ples-sdh-budikov",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Kejžlice",
-      "title": "Hasičský ples SDH Budíkov",
-      "date": "2026-12-12",
-      "startTime": "20:00",
-      "startIso": "2026-12-12T19:00:00.000Z",
-      "endIso": "2026-12-12T21:00:00.000Z",
-      "url": "https://humpolec.cz/akce/hasicsky-ples-sdh-budikov/",
-      "sourceUrl": "https://humpolec.cz/akce/hasicsky-ples-sdh-budikov/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/11/Pozvanka-na-ples_navrh-1_page-0001-450x300.jpg.webp"
-    },
-    {
       "id": "hb-pool-2026-12-13-1000-1300",
       "category": "sport",
       "subcategory": "pool",
@@ -796,22 +854,6 @@
       "endIso": "2026-12-13T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-13-1000-humpolecke-hratky",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "SVČ Humpolec",
-      "title": "Humpolecké hrátky",
-      "date": "2026-12-13",
-      "startTime": "10:00",
-      "startIso": "2026-12-13T09:00:00.000Z",
-      "endIso": "2026-12-13T11:00:00.000Z",
-      "url": "https://humpolec.cz/akce/humpolecke-hratky/",
-      "sourceUrl": "https://humpolec.cz/akce/humpolecke-hratky/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/02/letacek2-393x300.png.webp"
     },
     {
       "id": "hb-sauna-2026-12-13-1400-2100",
@@ -845,73 +887,6 @@
       "endIso": "2026-12-13T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-13-1400-adventni-klaster-zeliv-ocima-premonstrat",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Želivský Klášter",
-      "title": "Adventní Klášter Želiv očima premonstráta",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "17:00",
-      "startIso": "2026-12-13T13:00:00.000Z",
-      "endIso": "2026-12-13T16:00:00.000Z",
-      "url": "https://humpolec.cz/akce/adventni-klaster-zeliv-ocima-premonstrata/",
-      "sourceUrl": "https://humpolec.cz/akce/adventni-klaster-zeliv-ocima-premonstrata/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
-    },
-    {
-      "id": "humpolec-culture-2026-12-13-1400-oslava-sv-lucie-v-jezove",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Ježov-Humpolec",
-      "title": "Oslava sv. Lucie v Ježově",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "startIso": "2026-12-13T13:00:00.000Z",
-      "endIso": "2026-12-13T15:00:00.000Z",
-      "url": "https://humpolec.cz/akce/oslava-sv-lucie-v-jezove/",
-      "sourceUrl": "https://humpolec.cz/akce/oslava-sv-lucie-v-jezove/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/928053796_1584469417054639_1080091576305079381_n2-450x300.jpg.webp"
-    },
-    {
-      "id": "svetla-skating-2026-12-13-1400-1600",
-      "category": "sport",
-      "subcategory": "ice_skating",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Zimní stadion Pěšinky",
-      "title": "Veřejné bruslení",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "startIso": "2026-12-13T13:00:00.000Z",
-      "endIso": "2026-12-13T15:00:00.000Z",
-      "url": "https://www.pesinky.cz/verejne-brusleni-8",
-      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-8",
-      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
-    },
-    {
-      "id": "humpolec-culture-2026-12-13-1430-stribrna-nedele",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Horní náměstí",
-      "title": "Stříbrná neděle",
-      "date": "2026-12-13",
-      "startTime": "14:30",
-      "endTime": "19:00",
-      "startIso": "2026-12-13T13:30:00.000Z",
-      "endIso": "2026-12-13T18:00:00.000Z",
-      "url": "https://humpolec.cz/akce/stribrna-nedele/",
-      "sourceUrl": "https://humpolec.cz/akce/stribrna-nedele/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/stribrna_nedele-450x300.jpg.webp"
     },
     {
       "id": "hb-mdko-cinema-2026-12-13-1500-kamenakovi",
@@ -2506,8 +2481,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2515,15 +2491,16 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 38
+      "count": 36
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",
@@ -2588,7 +2565,7 @@
       "label": "Humpolec – Kulturní akce (MěKIS)",
       "url": "https://humpolec.cz/akce/",
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "hb_pool_status": {
       "id": "hb_pool_status",

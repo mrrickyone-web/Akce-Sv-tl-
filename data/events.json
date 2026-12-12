@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-12T12:55:14.557Z",
+  "lastUpdated": "2026-12-12T18:53:09.119Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.6,
-    "kidsPoolTempC": 32.5,
+    "poolTempC": 27.4,
+    "kidsPoolTempC": 33.2,
     "poolOccupancy": {
-      "occupied": 5,
+      "occupied": 12,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 9,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -327,22 +327,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "hb-kdostrov-2026-12-11-1900-maturitni-ples-szs-a-vosz",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "KD Ostrov",
-      "title": "Maturitní ples SZŠ a VOŠZ",
-      "subtitle": "Plesy",
-      "date": "2026-12-11",
-      "startTime": "19:00",
-      "startIso": "2026-12-11T18:00:00.000Z",
-      "endIso": "2026-12-11T20:30:00.000Z",
-      "url": "https://www.kdostrov.cz/maturitni-ples-szs-a-vosz",
-      "sourceUrl": "https://www.kdostrov.cz/maturitni-ples-szs-a-vosz"
-    },
-    {
       "id": "hb-pool-2026-12-12-0900-1100",
       "category": "sport",
       "subcategory": "pool",
@@ -576,21 +560,22 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/11/Vanocni-pochod-Mezi-dvema-svety-2026-450x300.png.webp"
     },
     {
-      "id": "hb-mdko-culture-2026-12-12-1500-v-dobre-spolecnosti-vanocni-koncert-radk",
+      "id": "svetla-mesto-2026-12-12-advent-ve-svetle",
       "category": "culture",
-      "subcategory": "theatre",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Městské divadlo a kino Ostrov",
-      "title": "V dobré společnosti - Vánoční koncert Radka Novotného",
-      "subtitle": "Vánoční koncert • Vstupné: Předprodej na pokladně MDKO 550 Kč, na místě 700 Kč",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Advent ve Světlé",
+      "subtitle": "Doporučené • Probíhá do 28. 12.",
       "date": "2026-12-12",
-      "startTime": "15:00",
-      "startIso": "2026-12-12T14:00:00.000Z",
-      "endIso": "2026-12-12T16:00:00.000Z",
-      "url": "https://mdko.cz/program-divadla/v-dobre-spolecnosti-vanocni-koncert-radka-novotneho-2.html",
-      "sourceUrl": "https://mdko.cz/program-divadla/v-dobre-spolecnosti-vanocni-koncert-radka-novotneho-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7779.jpg?m=1789122511"
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "startIso": "2026-12-12T13:30:00.000Z",
+      "endIso": "2026-12-12T14:00:00.000Z",
+      "url": "https://www.svetlans.cz/advent-ve-svetle",
+      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
+      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
     },
     {
       "id": "svetla-kytice-144333",
@@ -790,39 +775,6 @@
       "imageUrl": "https://attendio-library.attendio.online/f7270b114e308c5c8e60c086f1be48a33cd1ff06.png"
     },
     {
-      "id": "hb-mdko-culture-2026-12-12-1900-v-dobre-spolecnosti-vanocni-koncert-radk",
-      "category": "culture",
-      "subcategory": "theatre",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Městské divadlo a kino Ostrov",
-      "title": "V dobré společnosti - Vánoční koncert Radka Novotného",
-      "subtitle": "Vánoční koncert • Vstupné: Předprodej na pokladně MDKO 550 Kč, na místě 700 Kč",
-      "date": "2026-12-12",
-      "startTime": "19:00",
-      "startIso": "2026-12-12T18:00:00.000Z",
-      "endIso": "2026-12-12T20:00:00.000Z",
-      "url": "https://mdko.cz/program-divadla/v-dobre-spolecnosti-vanocni-koncert-radka-novotneho.html",
-      "sourceUrl": "https://mdko.cz/program-divadla/v-dobre-spolecnosti-vanocni-koncert-radka-novotneho.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7779.jpg?m=1789122511"
-    },
-    {
-      "id": "hb-kdostrov-2026-12-12-2000-divokej-bill",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "KD Ostrov",
-      "title": "DIVOKEJ BILL",
-      "subtitle": "Koncerty",
-      "date": "2026-12-12",
-      "startTime": "20:00",
-      "startIso": "2026-12-12T19:00:00.000Z",
-      "endIso": "2026-12-12T21:30:00.000Z",
-      "url": "https://www.kdostrov.cz/divokej-bill",
-      "sourceUrl": "https://www.kdostrov.cz/divokej-bill"
-    },
-    {
       "id": "humpolec-cinema-2026-12-12-2000-ebenezer-vanocni-koleda",
       "category": "cinema",
       "subcategory": "movie",
@@ -887,6 +839,23 @@
       "endIso": "2026-12-13T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "svetla-skating-2026-12-13-1400-1600",
+      "category": "sport",
+      "subcategory": "ice_skating",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Zimní stadion Pěšinky",
+      "title": "Veřejné bruslení",
+      "date": "2026-12-13",
+      "startTime": "14:00",
+      "endTime": "16:00",
+      "startIso": "2026-12-13T13:00:00.000Z",
+      "endIso": "2026-12-13T15:00:00.000Z",
+      "url": "https://www.pesinky.cz/verejne-brusleni-8",
+      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-8",
+      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
     },
     {
       "id": "hb-mdko-cinema-2026-12-13-1500-kamenakovi",
@@ -2481,9 +2450,8 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 1
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2498,9 +2466,8 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 3
     },
     "hb_pool": {
       "id": "hb_pool",
@@ -2524,7 +2491,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 8
+      "count": 6
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",
@@ -2532,7 +2499,7 @@
       "label": "Havlíčkův Brod – KD Ostrov",
       "url": "https://www.kdostrov.cz/program",
       "ok": true,
-      "count": 6
+      "count": 4
     },
     "hb_kluboko": {
       "id": "hb_kluboko",

@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-13T07:41:53.751Z",
+  "lastUpdated": "2026-12-13T12:56:30.287Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 32.9,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -359,22 +359,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
     },
     {
-      "id": "humpolec-culture-2026-12-12-1100-vanocni-dilnicky-v-klastere-zeliv",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Želivský Klášter",
-      "title": "Vánoční dílničky v Klášteře Želiv",
-      "date": "2026-12-12",
-      "startTime": "11:00",
-      "startIso": "2026-12-12T10:00:00.000Z",
-      "endIso": "2026-12-12T12:00:00.000Z",
-      "url": "https://humpolec.cz/akce/vanocni-dilnicky-v-klastere-zeliv/",
-      "sourceUrl": "https://humpolec.cz/akce/vanocni-dilnicky-v-klastere-zeliv/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
-    },
-    {
       "id": "hb-sauna-2026-12-12-1400-2100",
       "category": "sport",
       "subcategory": "sauna",
@@ -406,6 +390,22 @@
       "endIso": "2026-12-12T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "humpolec-culture-2026-12-12-1800-vanocni-dilnicky-v-klastere-zeliv",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Vánoční dílničky v Klášteře Želiv",
+      "date": "2026-12-12",
+      "startTime": "18:00",
+      "startIso": "2026-12-12T17:00:00.000Z",
+      "endIso": "2026-12-12T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-dilnicky-v-klastere-zeliv/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-dilnicky-v-klastere-zeliv/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
       "id": "hb-pool-2026-12-13-1000-1300",
@@ -542,23 +542,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/928053796_1584469417054639_1080091576305079381_n2-450x300.jpg.webp"
     },
     {
-      "id": "svetla-skating-2026-12-13-1400-1600",
-      "category": "sport",
-      "subcategory": "ice_skating",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Zimní stadion Pěšinky",
-      "title": "Veřejné bruslení",
-      "date": "2026-12-13",
-      "startTime": "14:00",
-      "endTime": "16:00",
-      "startIso": "2026-12-13T13:00:00.000Z",
-      "endIso": "2026-12-13T15:00:00.000Z",
-      "url": "https://www.pesinky.cz/verejne-brusleni-8",
-      "sourceUrl": "https://www.pesinky.cz/verejne-brusleni-8",
-      "imageUrl": "https://www.pesinky.cz/image/4510619/800/600"
-    },
-    {
       "id": "humpolec-culture-2026-12-13-1430-stribrna-nedele",
       "category": "culture",
       "subcategory": "event",
@@ -574,24 +557,6 @@
       "url": "https://humpolec.cz/akce/stribrna-nedele/",
       "sourceUrl": "https://humpolec.cz/akce/stribrna-nedele/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/stribrna_nedele-450x300.jpg.webp"
-    },
-    {
-      "id": "svetla-mesto-2026-12-13-advent-ve-svetle",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Advent ve Světlé",
-      "subtitle": "Doporučené • Probíhá do 28. 12.",
-      "date": "2026-12-13",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "startIso": "2026-12-13T13:30:00.000Z",
-      "endIso": "2026-12-13T14:00:00.000Z",
-      "url": "https://www.svetlans.cz/advent-ve-svetle",
-      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
     },
     {
       "id": "hb-mdko-cinema-2026-12-13-1500-kamenakovi",
@@ -2338,8 +2303,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2354,8 +2320,9 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",

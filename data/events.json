@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-13T12:56:30.287Z",
+  "lastUpdated": "2026-12-13T18:56:20.074Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
     "poolTempC": 27.6,
-    "kidsPoolTempC": 32.7,
+    "kidsPoolTempC": 33,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 12,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 10,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -559,21 +559,22 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/stribrna_nedele-450x300.jpg.webp"
     },
     {
-      "id": "hb-mdko-cinema-2026-12-13-1500-kamenakovi",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Kameňákovi",
-      "subtitle": "Animovaný, rodinný / dabing • Vstupné: 160,- / přístupné / 94 min.",
+      "id": "svetla-mesto-2026-12-13-advent-ve-svetle",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Advent ve Světlé",
+      "subtitle": "Doporučené • Probíhá do 28. 12.",
       "date": "2026-12-13",
-      "startTime": "15:00",
-      "startIso": "2026-12-13T14:00:00.000Z",
-      "endIso": "2026-12-13T15:34:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=DX7q0BfaWHC3UFwdSBPQHQ",
-      "sourceUrl": "https://mdko.cz/program-kina/kamenakovi.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8005.jpg?m=1796115035"
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "startIso": "2026-12-13T13:30:00.000Z",
+      "endIso": "2026-12-13T14:00:00.000Z",
+      "url": "https://www.svetlans.cz/advent-ve-svetle",
+      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
+      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
     },
     {
       "id": "humpolec-cinema-2026-12-13-1500-santova-kouzelna-dilna",
@@ -606,8 +607,7 @@
       "startIso": "2026-12-13T14:00:00.000Z",
       "endIso": "2026-12-13T16:00:00.000Z",
       "url": "https://shop.entradio.cz/event/121626",
-      "sourceUrl": "https://kyticesvetla.cz/akce/45902",
-      "imageUrl": "https://attendio-library.attendio.online/5c46b87714f1675bdd29eb445d46c6ec0a94ec87.jpg"
+      "sourceUrl": "https://kyticesvetla.cz/akce/45902"
     },
     {
       "id": "humpolec-culture-2026-12-13-1600-adventni-prohlidky-hradu-lipnice",
@@ -626,23 +626,6 @@
       "url": "https://humpolec.cz/akce/adventni-prohlidky/",
       "sourceUrl": "https://humpolec.cz/akce/adventni-prohlidky/",
       "imageUrl": "https://humpolec.cz/wp-content/uploads/2025/11/img_5193-450x300.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-13-1700-drevorubec",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Dřevorubec",
-      "subtitle": "Romantický, komedie • Vstupné: 180,- / přístupné od 12 let / 98 min.",
-      "date": "2026-12-13",
-      "startTime": "17:00",
-      "startIso": "2026-12-13T16:00:00.000Z",
-      "endIso": "2026-12-13T17:38:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(rchywooeuobdqmjwq5l1gknw))/akce3.aspx?id=rdfun0cK58MNkTbvuX7rGw",
-      "sourceUrl": "https://mdko.cz/program-kina/drevorubec-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7886.jpg?m=1793696098"
     },
     {
       "id": "humpolec-culture-2026-12-13-1800-a-vanocni-prichazi-cas",
@@ -2120,6 +2103,23 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/55941"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-28-1600-asterix-a-obelix-kralovstvi-nubie",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Asterix a Obelix: Království Núbie",
+      "subtitle": "Animovaný, dobrodružný / dabing • Vstupné: 160,- / přístupné / 86 min.",
+      "date": "2026-12-28",
+      "startTime": "16:00",
+      "startIso": "2026-12-28T15:00:00.000Z",
+      "endIso": "2026-12-28T16:26:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=xLy8lhQzHD5DawpEUZTIXg",
+      "sourceUrl": "https://mdko.cz/program-kina/asterix-a-obelix-kralovstvi-nubie-3.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8019.jpg?m=1796115333"
+    },
+    {
       "id": "svetla-kytice-141436",
       "category": "culture",
       "subcategory": "event",
@@ -2133,6 +2133,23 @@
       "endIso": "2026-12-28T17:00:00.000Z",
       "url": "https://shop.entradio.cz/event/141436",
       "sourceUrl": "https://kyticesvetla.cz/akce/54412"
+    },
+    {
+      "id": "hb-mdko-cinema-2026-12-28-1800-mama-a-tata-jsou-bozi",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Máma a Táta jsou Boží",
+      "subtitle": "Dobrodružný, komedie • Vstupné: 160,- / přístupné / 103 min.",
+      "date": "2026-12-28",
+      "startTime": "18:00",
+      "startIso": "2026-12-28T17:00:00.000Z",
+      "endIso": "2026-12-28T18:43:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=9p7Bm3RRqNRzJKnM1%2fnbFg",
+      "sourceUrl": "https://mdko.cz/program-kina/mama-a-tata-jsou-bozi.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8028.jpg?m=1796115708"
     },
     {
       "id": "svetla-kytice-146450",
@@ -2303,9 +2320,8 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2320,9 +2336,8 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 3
     },
     "hb_pool": {
       "id": "hb_pool",

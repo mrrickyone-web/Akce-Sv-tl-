@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-14T01:06:53.983Z",
+  "lastUpdated": "2026-12-14T07:53:15.592Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 32.9,
+    "poolTempC": 27.8,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -1537,7 +1537,7 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "hb-pool-2026-12-23-1000-1545",
+      "id": "hb-pool-2026-12-23-1100-1545",
       "category": "sport",
       "subcategory": "pool",
       "city": "hb",
@@ -1545,9 +1545,9 @@
       "venue": "Plavecký bazén Kotlina",
       "title": "Veřejné plavání",
       "date": "2026-12-23",
-      "startTime": "10:00",
+      "startTime": "11:00",
       "endTime": "15:45",
-      "startIso": "2026-12-23T09:00:00.000Z",
+      "startIso": "2026-12-23T10:00:00.000Z",
       "endIso": "2026-12-23T14:45:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"

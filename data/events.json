@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-14T13:35:10.043Z",
+  "lastUpdated": "2026-12-14T19:10:35.935Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.4,
-    "kidsPoolTempC": 32.7,
+    "poolTempC": 27.3,
+    "kidsPoolTempC": 30.9,
     "poolOccupancy": {
-      "occupied": 16,
+      "occupied": 11,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 8,
+      "occupied": 16,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -116,6 +116,22 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-12-14-1400-program-spolku-pratel-krasonova-prosinec",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Krasoňov",
+      "title": "Program Spolku přátel Krasoňova – prosinec 2026",
+      "date": "2026-12-14",
+      "startTime": "14:00",
+      "startIso": "2026-12-14T13:00:00.000Z",
+      "endIso": "2026-12-14T15:00:00.000Z",
+      "url": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
+      "sourceUrl": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/krasonov.jpeg.webp"
+    },
+    {
       "id": "svetla-mesto-2026-12-14-advent-ve-svetle",
       "category": "culture",
       "subcategory": "event",
@@ -148,22 +164,6 @@
       "endIso": "2026-12-14T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-14-1700-program-spolku-pratel-krasonova-prosinec",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Krasoňov",
-      "title": "Program Spolku přátel Krasoňova – prosinec 2026",
-      "date": "2026-12-14",
-      "startTime": "17:00",
-      "startIso": "2026-12-14T16:00:00.000Z",
-      "endIso": "2026-12-14T18:00:00.000Z",
-      "url": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
-      "sourceUrl": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/krasonov.jpeg.webp"
     },
     {
       "id": "humpolec-culture-2026-12-14-1800-a-vanocni-prichazi-cas",
@@ -232,23 +232,6 @@
       "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
-    },
-    {
-      "id": "hb-mdko-culture-2026-12-14-1900-male-chytre-lzi",
-      "category": "culture",
-      "subcategory": "theatre",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Městské divadlo a kino Ostrov",
-      "title": "Malé chytré lži",
-      "subtitle": "Divadlo Kalich • Vstupné: 690 Kč, 670 Kč, 650 Kč",
-      "date": "2026-12-14",
-      "startTime": "19:00",
-      "startIso": "2026-12-14T18:00:00.000Z",
-      "endIso": "2026-12-14T20:00:00.000Z",
-      "url": "https://prodej2.disdata.cz:3443/(S(nt40wsihe5unddq5tqol5vj2))/akce3.aspx?id=47uUynJSCds6DsmLfKAB9Q",
-      "sourceUrl": "https://mdko.cz/program-divadla/male-chytre-lzi.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7142.jpg?m=1767867388"
     },
     {
       "id": "hb-pool-2026-12-15-0600-0730",
@@ -2166,7 +2149,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",

@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-15T07:33:09.927Z",
+  "lastUpdated": "2026-12-15T13:17:14.011Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 32.4,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 33.1,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 16,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 3,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -212,24 +212,6 @@
       "endIso": "2026-12-15T20:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "svetla-mesto-2026-12-15-advent-ve-svetle",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Advent ve Světlé",
-      "subtitle": "Doporučené • Probíhá do 28. 12.",
-      "date": "2026-12-15",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "startIso": "2026-12-15T13:30:00.000Z",
-      "endIso": "2026-12-15T14:00:00.000Z",
-      "url": "https://www.svetlans.cz/advent-ve-svetle",
-      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
     },
     {
       "id": "humpolec-culture-2026-12-15-1800-a-vanocni-prichazi-cas",
@@ -748,24 +730,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Komentovky_bytem_sberatele-2-450x300.jpg.webp"
     },
     {
-      "id": "svetla-mesto-2026-12-18-kreativni-vila-tvoreni-pro-vsechny",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Kreativní vila - Tvoření pro všechny",
-      "subtitle": "Doporučené",
-      "date": "2026-12-18",
-      "startTime": "14:30",
-      "endTime": "18:30",
-      "startIso": "2026-12-18T13:30:00.000Z",
-      "endIso": "2026-12-18T17:30:00.000Z",
-      "url": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
-      "sourceUrl": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
-      "imageUrl": "https://www.svetlans.cz/image/4671275/600/600/"
-    },
-    {
       "id": "svetla-kytice-133297",
       "category": "culture",
       "subcategory": "event",
@@ -1091,6 +1055,21 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/55719"
     },
     {
+      "id": "svetla-kytice-147279",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Kostel sv. Václava)",
+      "title": "Čtyři zastavení na cestě k Betlému",
+      "date": "2026-12-19",
+      "startTime": "18:00",
+      "startIso": "2026-12-19T17:00:00.000Z",
+      "endIso": "2026-12-19T19:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/147279",
+      "sourceUrl": "https://kyticesvetla.cz/akce/56280"
+    },
+    {
       "id": "svetla-kytice-140123",
       "category": "cinema",
       "subcategory": "movie",
@@ -1106,6 +1085,21 @@
       "url": "https://shop.entradio.cz/event/140123",
       "sourceUrl": "https://kyticesvetla.cz/akce/53396",
       "imageUrl": "https://attendio-library.attendio.online/ba4ee01d6bcf90fb916828c88134127db36052a8.png"
+    },
+    {
+      "id": "svetla-kytice-147296",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Zámek)",
+      "title": "Zámecký advent po setmění",
+      "date": "2026-12-19",
+      "startTime": "19:00",
+      "startIso": "2026-12-19T18:00:00.000Z",
+      "endIso": "2026-12-19T20:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/147296",
+      "sourceUrl": "https://kyticesvetla.cz/akce/56290"
     },
     {
       "id": "hb-mdko-cinema-2026-12-19-2030-neco-jako-rodina",
@@ -2110,8 +2104,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2119,15 +2114,16 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 30
+      "count": 32
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",

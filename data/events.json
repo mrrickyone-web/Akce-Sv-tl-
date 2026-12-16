@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-16T12:37:02.097Z",
+  "lastUpdated": "2026-12-16T18:28:09.649Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
+    "poolTempC": 27.3,
     "kidsPoolTempC": 32.7,
     "poolOccupancy": {
-      "occupied": 1,
+      "occupied": 17,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 13,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -412,23 +412,6 @@
       "endIso": "2026-12-16T19:00:00.000Z",
       "url": "https://shop.entradio.cz/event/138333",
       "sourceUrl": "https://kyticesvetla.cz/akce/50245"
-    },
-    {
-      "id": "hb-mdko-culture-2026-12-16-1900-rockove-balady-pri-svickach",
-      "category": "culture",
-      "subcategory": "theatre",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Městské divadlo a kino Ostrov",
-      "title": "Rockové Balady při svíčkách",
-      "subtitle": "Koncert • Vstupné: 790 Kč, 690 Kč",
-      "date": "2026-12-16",
-      "startTime": "19:00",
-      "startIso": "2026-12-16T18:00:00.000Z",
-      "endIso": "2026-12-16T20:00:00.000Z",
-      "url": "https://mdko.cz/program-divadla/rockove-balady-pri-svickach.html",
-      "sourceUrl": "https://mdko.cz/program-divadla/rockove-balady-pri-svickach.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7594.jpg?m=1782456405"
     },
     {
       "id": "humpolec-cinema-2026-12-16-1900-duna-cast-treti",
@@ -2059,7 +2042,7 @@
       "city": "svetla",
       "cityName": "Světlá nad Sázavou",
       "venue": "KD Kytice (Kivadlo – Kinosál)",
-      "title": "Ženy v lihu",
+      "title": "Ženy v lihu - DOPO KINO",
       "subtitle": "Originální verze • dopo kino",
       "date": "2027-01-12",
       "startTime": "09:30",
@@ -2199,7 +2182,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",

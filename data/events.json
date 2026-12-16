@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-16T06:35:24.353Z",
+  "lastUpdated": "2026-12-16T12:37:02.097Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.9,
-    "kidsPoolTempC": 33.1,
+    "poolTempC": 27.8,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
-      "occupied": 3,
+      "occupied": 1,
       "capacity": 116
     },
     "saunaOccupancy": {
@@ -1649,6 +1649,21 @@
       "sourceUrl": "https://www.kdostrov.cz/stepanska-zabava"
     },
     {
+      "id": "svetla-kytice-147711",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce v okolí)",
+      "title": "Štěpánská zábava",
+      "date": "2026-12-25",
+      "startTime": "19:00",
+      "startIso": "2026-12-25T18:00:00.000Z",
+      "endIso": "2026-12-25T20:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/147711",
+      "sourceUrl": "https://kyticesvetla.cz/akce/56412"
+    },
+    {
       "id": "hb-kluboko-2026-12-25-2000-vanocni-unplugged-koncert",
       "category": "culture",
       "subcategory": "concert",
@@ -1937,6 +1952,23 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/55721"
     },
     {
+      "id": "svetla-kytice-147697",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Kivadlo – Kinosál)",
+      "title": "Angry Birds ve filmu 3",
+      "subtitle": "Český dabing • pro děti",
+      "date": "2027-01-03",
+      "startTime": "16:00",
+      "startIso": "2027-01-03T15:00:00.000Z",
+      "endIso": "2027-01-03T17:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/147697",
+      "sourceUrl": "https://kyticesvetla.cz/akce/56403",
+      "imageUrl": "https://attendio-library.attendio.online/6ce9e5ff3a4d3954c6f6107204d1428a3e59e72f.jpg"
+    },
+    {
       "id": "svetla-kytice-133742",
       "category": "culture",
       "subcategory": "theatre",
@@ -2021,6 +2053,23 @@
       "imageUrl": "https://attendio-library.attendio.online/675965eda27e9e9ea90ca5f80a7355ff32d7ce16.jpg"
     },
     {
+      "id": "svetla-kytice-147701",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Kivadlo – Kinosál)",
+      "title": "Ženy v lihu",
+      "subtitle": "Originální verze • dopo kino",
+      "date": "2027-01-12",
+      "startTime": "09:30",
+      "startIso": "2027-01-12T08:30:00.000Z",
+      "endIso": "2027-01-12T10:30:00.000Z",
+      "url": "https://shop.entradio.cz/event/147701",
+      "sourceUrl": "https://kyticesvetla.cz/akce/56405",
+      "imageUrl": "https://attendio-library.attendio.online/62a2f20c66d57aa76742035dc6c184fdbe068a85.png"
+    },
+    {
       "id": "hb-mdko-culture-2027-01-12-1900-jiri-pavlica-hradistan",
       "category": "culture",
       "subcategory": "theatre",
@@ -2036,6 +2085,23 @@
       "url": "https://prodej2.disdata.cz:3443/(S(nt40wsihe5unddq5tqol5vj2))/akce3.aspx?id=26y1LrVCQByeWh%2fxkuAjDA",
       "sourceUrl": "https://mdko.cz/program-divadla/jiri-pavlica-hradistan.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7280.jpg?m=1773136006"
+    },
+    {
+      "id": "svetla-kytice-147710",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Kivadlo – Kinosál)",
+      "title": "Lajna - konečně film!",
+      "subtitle": "Originální verze",
+      "date": "2027-01-13",
+      "startTime": "18:00",
+      "startIso": "2027-01-13T17:00:00.000Z",
+      "endIso": "2027-01-13T19:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/147710",
+      "sourceUrl": "https://kyticesvetla.cz/akce/56406",
+      "imageUrl": "https://attendio-library.attendio.online/e3e9f7dfd560ae27a7e9b2868a9e288ec3c409ad.jpg"
     },
     {
       "id": "hb-kdostrov-2027-01-15-1900-maturitni-ples-oahs-i",
@@ -2101,7 +2167,7 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 30
+      "count": 34
     },
     "svetla_mesto": {
       "id": "svetla_mesto",

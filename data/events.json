@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-17T12:32:08.219Z",
+  "lastUpdated": "2026-12-17T18:27:22.614Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
     "poolTempC": 27.6,
-    "kidsPoolTempC": 33,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
-      "occupied": 18,
+      "occupied": 12,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 8,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -314,24 +314,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "svetla-mesto-2026-12-17-advent-ve-svetle",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Advent ve Světlé",
-      "subtitle": "Doporučené • Probíhá do 28. 12.",
-      "date": "2026-12-17",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "startIso": "2026-12-17T13:30:00.000Z",
-      "endIso": "2026-12-17T14:00:00.000Z",
-      "url": "https://www.svetlans.cz/advent-ve-svetle",
-      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
-    },
-    {
       "id": "hb-pool-2026-12-17-1500-2130",
       "category": "sport",
       "subcategory": "pool",
@@ -346,40 +328,6 @@
       "endIso": "2026-12-17T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-17-1700-avengers-doomsday-3d",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Avengers: Doomsday - 3D",
-      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / min.",
-      "date": "2026-12-17",
-      "startTime": "17:00",
-      "startIso": "2026-12-17T16:00:00.000Z",
-      "endIso": "2026-12-17T18:00:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=dYJPjNJadBPPqGn%2b4Gpl2g",
-      "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-3d.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8013.jpg?m=1796115182"
-    },
-    {
-      "id": "humpolec-culture-2026-12-17-1700-ceska-mse-vanocni-jakuba-jana-ryby",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Evangelický kostel",
-      "title": "Česká mše vánoční Jakuba Jana Ryby",
-      "subtitle": "v předprodeji 200 Kč (150 Kč senioři 65+, ZTP, děti do 6 let), na místě 250 Kč (200 Kč zvýhodněné)",
-      "date": "2026-12-17",
-      "startTime": "17:00",
-      "startIso": "2026-12-17T16:00:00.000Z",
-      "endIso": "2026-12-17T18:00:00.000Z",
-      "url": "https://www.smsticket.cz/vstupenky/78346-ceska-mse-vanocni-jakuba-jana-ryby-evangelicky-kostel-humpolec",
-      "sourceUrl": "https://humpolec.cz/akce/ceska-mse-vanocni-jakuba-jana-ryby/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/840642408_2314348759355954_3922025362679600964_n.jpeg.webp"
     },
     {
       "id": "humpolec-cinema-2026-12-17-1700-zimni-kino-mysi-v-akci-vanocni-past",
@@ -501,6 +449,23 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-F26052-001.jpg.webp"
     },
     {
+      "id": "humpolec-culture-2026-12-17-1900-ceska-mse-vanocni-jakuba-jana-ryby",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Evangelický kostel",
+      "title": "Česká mše vánoční Jakuba Jana Ryby",
+      "subtitle": "v předprodeji 200 Kč (150 Kč senioři 65+, ZTP, děti do 6 let), na místě 250 Kč (200 Kč zvýhodněné)",
+      "date": "2026-12-17",
+      "startTime": "19:00",
+      "startIso": "2026-12-17T18:00:00.000Z",
+      "endIso": "2026-12-17T20:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/78346-ceska-mse-vanocni-jakuba-jana-ryby-evangelicky-kostel-humpolec",
+      "sourceUrl": "https://humpolec.cz/akce/ceska-mse-vanocni-jakuba-jana-ryby/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/840642408_2314348759355954_3922025362679600964_n.jpeg.webp"
+    },
+    {
       "id": "hb-mdko-cinema-2026-12-17-2000-duna-cast-treti",
       "category": "cinema",
       "subcategory": "movie",
@@ -583,24 +548,6 @@
       "url": "https://humpolec.cz/akce/komentovky-bytem-sberatele-6/",
       "sourceUrl": "https://humpolec.cz/akce/komentovky-bytem-sberatele-6/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Komentovky_bytem_sberatele-2-450x300.jpg.webp"
-    },
-    {
-      "id": "svetla-mesto-2026-12-18-kreativni-vila-tvoreni-pro-vsechny",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Kreativní vila - Tvoření pro všechny",
-      "subtitle": "Doporučené",
-      "date": "2026-12-18",
-      "startTime": "14:30",
-      "endTime": "18:30",
-      "startIso": "2026-12-18T13:30:00.000Z",
-      "endIso": "2026-12-18T17:30:00.000Z",
-      "url": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
-      "sourceUrl": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
-      "imageUrl": "https://www.svetlans.cz/image/4671275/600/600/"
     },
     {
       "id": "svetla-kytice-133297",
@@ -1891,6 +1838,23 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8028.jpg?m=1796115708"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-28-2000-hunger-games-usvit-sklizne",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Hunger Games: Úsvit sklizně",
+      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / 159 min.",
+      "date": "2026-12-28",
+      "startTime": "20:00",
+      "startIso": "2026-12-28T19:00:00.000Z",
+      "endIso": "2026-12-28T21:39:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=h%2bRWLJolNM1Z%2b2BOyeySTA",
+      "sourceUrl": "https://mdko.cz/program-kina/hunger-games-usvit-sklizne-5.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7935.jpg?m=1794320109"
+    },
+    {
       "id": "svetla-kytice-146450",
       "category": "culture",
       "subcategory": "event",
@@ -2161,8 +2125,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2177,8 +2142,9 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",

@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-18T12:33:36.919Z",
+  "lastUpdated": "2026-12-18T18:29:36.650Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.3,
-    "kidsPoolTempC": 32.5,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 33.1,
     "poolOccupancy": {
-      "occupied": 6,
+      "occupied": 10,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 22,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -432,23 +432,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/948365899_18117922250174660_4128594012207419268_nf-450x300.jpg.webp"
     },
     {
-      "id": "hb-mdko-cinema-2026-12-18-1730-pat-a-mat-zpatky-na-venkove",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Pat a Mat: Zpátky na venkově",
-      "subtitle": "Animovaný, loutkový • Vstupné: 150,- / přístupné / 65 min.",
-      "date": "2026-12-18",
-      "startTime": "17:30",
-      "startIso": "2026-12-18T16:30:00.000Z",
-      "endIso": "2026-12-18T17:35:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=prmWgOKGUmNwm1k2DcUi2Q",
-      "sourceUrl": "https://mdko.cz/program-kina/pat-a-mat-zpatky-na-venkove-7.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7794.jpg?m=1790757144"
-    },
-    {
       "id": "humpolec-culture-2026-12-18-1800-a-vanocni-prichazi-cas",
       "category": "culture",
       "subcategory": "exhibition",
@@ -515,23 +498,6 @@
       "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-18-1900-duna-cast-treti",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Duna: Část třetí",
-      "subtitle": "Fantasy, Sci-fi / titulky • Vstupné: 180,- / od 12 let / 150 min.",
-      "date": "2026-12-18",
-      "startTime": "19:00",
-      "startIso": "2026-12-18T18:00:00.000Z",
-      "endIso": "2026-12-18T20:30:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=wkHD7QkL0nPxBr6RSLHOBg",
-      "sourceUrl": "https://mdko.cz/program-kina/duna-cast-treti-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8007.jpg?m=1796115093"
     },
     {
       "id": "hb-kdostrov-2026-12-18-1900-maturitni-ples-gymnazium-chotebor",
@@ -758,6 +724,21 @@
       "url": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
       "sourceUrl": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/krasonov.jpeg.webp"
+    },
+    {
+      "id": "svetla-kytice-149000",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce ve městě)",
+      "title": "Marťánci - dětská herna s kavárnou",
+      "date": "2026-12-19",
+      "startTime": "14:00",
+      "startIso": "2026-12-19T13:00:00.000Z",
+      "endIso": "2026-12-19T15:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/149000",
+      "sourceUrl": "https://kyticesvetla.cz/akce/56799"
     },
     {
       "id": "hb-mdko-cinema-2026-12-19-1500-hexe-magicky-svet-3d",
@@ -1938,6 +1919,40 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8025.jpg?m=1796115584"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-29-1800-neco-jako-rodina",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Něco jako rodina",
+      "subtitle": "Komedie • Vstupné: 180,- / od 12 let / 95 min.",
+      "date": "2026-12-29",
+      "startTime": "18:00",
+      "startIso": "2026-12-29T17:00:00.000Z",
+      "endIso": "2026-12-29T18:35:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=eZn%2b%2fplbr71PRId1l4e5kg",
+      "sourceUrl": "https://mdko.cz/program-kina/neco-jako-rodina-4.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7977.jpg?m=1795591511"
+    },
+    {
+      "id": "hb-mdko-cinema-2026-12-29-2000-spider-man-zbrusu-zbrusu-novy-den",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Spider-Man: (Zbrusu) Zbrusu nový den",
+      "subtitle": "Dobrodružný, sci-fi / dabing / prodloužená verze • Vstupné: 180,- / od 12 let / 152 min.",
+      "date": "2026-12-29",
+      "startTime": "20:00",
+      "startIso": "2026-12-29T19:00:00.000Z",
+      "endIso": "2026-12-29T21:32:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=tM5D6p%2bXEu6IPpzqaz7Omg",
+      "sourceUrl": "https://mdko.cz/program-kina/spider-man-zbrusu-zbrusu-novy-den-prodlouzena.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7995.jpg?m=1795788646"
+    },
+    {
       "id": "svetla-kytice-145778",
       "category": "culture",
       "subcategory": "event",
@@ -2236,7 +2251,7 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 31
+      "count": 32
     },
     "svetla_mesto": {
       "id": "svetla_mesto",

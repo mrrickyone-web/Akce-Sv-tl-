@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-17T18:27:22.614Z",
+  "lastUpdated": "2026-12-18T00:31:36.017Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
     "poolTempC": 27.6,
-    "kidsPoolTempC": 32.7,
+    "kidsPoolTempC": 30.8,
     "poolOccupancy": {
-      "occupied": 12,
+      "occupied": 0,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 8,
+      "occupied": 0,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -261,42 +261,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "humpolec-culture-2026-12-17-1000-tovarna-na-krasno",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "8SMIČKA – zóna pro umění",
-      "title": "Továrna na krásno",
-      "subtitle": "8 Kč • Probíhá do 31. 10.",
-      "date": "2026-12-17",
-      "startTime": "10:00",
-      "endTime": "18:00",
-      "startIso": "2026-12-17T09:00:00.000Z",
-      "endIso": "2026-12-17T17:00:00.000Z",
-      "url": "https://humpolec.cz/akce/tovarna-na-krasno/",
-      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-krasno/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
-    },
-    {
-      "id": "humpolec-culture-2026-12-17-1130-vernisaz-a-vanocni-vystava-betlemu-v-kla",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Želivský Klášter",
-      "title": "Vernisáž a vánoční výstava betlémů v Klášteře Želiv",
-      "subtitle": "Probíhá do 15. 1.",
-      "date": "2026-12-17",
-      "startTime": "11:30",
-      "endTime": "16:00",
-      "startIso": "2026-12-17T10:30:00.000Z",
-      "endIso": "2026-12-17T15:00:00.000Z",
-      "url": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
-      "sourceUrl": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
-    },
-    {
       "id": "hb-sauna-2026-12-17-1400-2100",
       "category": "sport",
       "subcategory": "sauna",
@@ -328,159 +292,6 @@
       "endIso": "2026-12-17T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-cinema-2026-12-17-1700-zimni-kino-mysi-v-akci-vanocni-past",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Kino Humpolec",
-      "title": "ZIMNÍ KINO – Myši v akci: Vánoční past",
-      "subtitle": "Vstupné dobrovolné",
-      "date": "2026-12-17",
-      "startTime": "17:00",
-      "startIso": "2026-12-17T16:00:00.000Z",
-      "endIso": "2026-12-17T18:00:00.000Z",
-      "url": "https://humpolec.cz/akce/zimni-kino-mysi-v-akci-vanocni-past/",
-      "sourceUrl": "https://humpolec.cz/akce/zimni-kino-mysi-v-akci-vanocni-past/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/P-CNT25016-001.jpg.webp"
-    },
-    {
-      "id": "svetla-kytice-144830",
-      "category": "culture",
-      "subcategory": "theatre",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Kivadlo – Divadelní sál)",
-      "title": "Adventní koncert žáků ZUŠ",
-      "subtitle": "Adventní vystoupení",
-      "date": "2026-12-17",
-      "startTime": "17:30",
-      "startIso": "2026-12-17T16:30:00.000Z",
-      "endIso": "2026-12-17T18:30:00.000Z",
-      "url": "https://shop.entradio.cz/event/144830",
-      "sourceUrl": "https://kyticesvetla.cz/akce/55444",
-      "imageUrl": "https://attendio-library.attendio.online/92d74c5231c835c87fa121561ec5697debb41dba.jpg"
-    },
-    {
-      "id": "humpolec-culture-2026-12-17-1800-a-vanocni-prichazi-cas",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Knihovna Jiřiny Zábranové",
-      "title": "… a vánoční přichází čas",
-      "subtitle": "zdarma • Probíhá do 21. 12.",
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "startIso": "2026-12-17T17:00:00.000Z",
-      "endIso": "2026-12-17T19:00:00.000Z",
-      "url": "https://humpolec.cz/akce/a-vanocni-prichazi-cas-2/",
-      "sourceUrl": "https://humpolec.cz/akce/a-vanocni-prichazi-cas-2/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/napadnik_venecek-4-450x300.jpg.webp"
-    },
-    {
-      "id": "humpolec-culture-2026-12-17-1800-adventni-putovani-s-pernickem",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Humpolec",
-      "title": "Adventní putování s Perníčkem",
-      "subtitle": "Probíhá do 9. 1.",
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "startIso": "2026-12-17T17:00:00.000Z",
-      "endIso": "2026-12-17T19:00:00.000Z",
-      "url": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
-      "sourceUrl": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Adventni-putovani-s-Pernickem-herni-karta2-450x300.jpg.webp"
-    },
-    {
-      "id": "humpolec-culture-2026-12-17-1800-betlemy-z-dilny-pavla-zavisky",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Knihovna Jiřiny Zábranové",
-      "title": "Betlémy z dílny Pavla Závišky",
-      "subtitle": "zdarma • Probíhá do 6. 1.",
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "startIso": "2026-12-17T17:00:00.000Z",
-      "endIso": "2026-12-17T19:00:00.000Z",
-      "url": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
-      "sourceUrl": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/1000004283-450x300.jpg.webp"
-    },
-    {
-      "id": "humpolec-culture-2026-12-17-1800-vanocni-vystava-betlemu-ze-sbirky-josefa",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Horní náměstí 273",
-      "title": "Vánoční výstava betlémů ze sbírky Josefa Horkého",
-      "subtitle": "20 Kč • Probíhá do 27. 12.",
-      "date": "2026-12-17",
-      "startTime": "18:00",
-      "startIso": "2026-12-17T17:00:00.000Z",
-      "endIso": "2026-12-17T19:00:00.000Z",
-      "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
-      "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
-    },
-    {
-      "id": "humpolec-cinema-2026-12-17-1900-avengers-doomsday",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Kino Humpolec",
-      "title": "Avengers: Doomsday",
-      "subtitle": "180 Kč",
-      "date": "2026-12-17",
-      "startTime": "19:00",
-      "startIso": "2026-12-17T18:00:00.000Z",
-      "endIso": "2026-12-17T20:00:00.000Z",
-      "url": "https://www.smsticket.cz/vstupenky/79214-avengers-doomsday-kino-humpolec?utm_campaign=smsticket-prodejni-odkaz",
-      "sourceUrl": "https://humpolec.cz/akce/avengers-doomsday/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-F26052-001.jpg.webp"
-    },
-    {
-      "id": "humpolec-culture-2026-12-17-1900-ceska-mse-vanocni-jakuba-jana-ryby",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Evangelický kostel",
-      "title": "Česká mše vánoční Jakuba Jana Ryby",
-      "subtitle": "v předprodeji 200 Kč (150 Kč senioři 65+, ZTP, děti do 6 let), na místě 250 Kč (200 Kč zvýhodněné)",
-      "date": "2026-12-17",
-      "startTime": "19:00",
-      "startIso": "2026-12-17T18:00:00.000Z",
-      "endIso": "2026-12-17T20:00:00.000Z",
-      "url": "https://www.smsticket.cz/vstupenky/78346-ceska-mse-vanocni-jakuba-jana-ryby-evangelicky-kostel-humpolec",
-      "sourceUrl": "https://humpolec.cz/akce/ceska-mse-vanocni-jakuba-jana-ryby/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/840642408_2314348759355954_3922025362679600964_n.jpeg.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-17-2000-duna-cast-treti",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Duna: Část třetí",
-      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / 150 min.",
-      "date": "2026-12-17",
-      "startTime": "20:00",
-      "startIso": "2026-12-17T19:00:00.000Z",
-      "endIso": "2026-12-17T21:30:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=P%2b%2b%2f1iNGSxlSjcLwgfitBQ",
-      "sourceUrl": "https://mdko.cz/program-kina/duna-cast-treti.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8007.jpg?m=1796115093"
     },
     {
       "id": "hb-pool-2026-12-18-0600-0800",
@@ -548,6 +359,42 @@
       "url": "https://humpolec.cz/akce/komentovky-bytem-sberatele-6/",
       "sourceUrl": "https://humpolec.cz/akce/komentovky-bytem-sberatele-6/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Komentovky_bytem_sberatele-2-450x300.jpg.webp"
+    },
+    {
+      "id": "svetla-mesto-2026-12-18-advent-ve-svetle",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Advent ve Světlé",
+      "subtitle": "Doporučené • Probíhá do 28. 12.",
+      "date": "2026-12-18",
+      "startTime": "14:30",
+      "endTime": "15:00",
+      "startIso": "2026-12-18T13:30:00.000Z",
+      "endIso": "2026-12-18T14:00:00.000Z",
+      "url": "https://www.svetlans.cz/advent-ve-svetle",
+      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
+      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
+    },
+    {
+      "id": "svetla-mesto-2026-12-18-kreativni-vila-tvoreni-pro-vsechny",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Kreativní vila - Tvoření pro všechny",
+      "subtitle": "Doporučené",
+      "date": "2026-12-18",
+      "startTime": "14:30",
+      "endTime": "18:30",
+      "startIso": "2026-12-18T13:30:00.000Z",
+      "endIso": "2026-12-18T17:30:00.000Z",
+      "url": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
+      "sourceUrl": "https://www.svetlans.cz/kreativni-vila-tvoreni-pro-vsechny",
+      "imageUrl": "https://www.svetlans.cz/image/4671275/600/600/"
     },
     {
       "id": "svetla-kytice-133297",
@@ -695,6 +542,23 @@
       "endIso": "2026-12-18T22:00:00.000Z",
       "url": "https://kluboko.cz/detail-akce/810-18-12-rottor-techno",
       "sourceUrl": "https://kluboko.cz/detail-akce/810-18-12-rottor-techno"
+    },
+    {
+      "id": "svetla-mesto-2026-12-19-betlemske-svetlo",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "Světlá nad Sázavou",
+      "title": "Betlémské světlo",
+      "subtitle": "Doporučené",
+      "date": "2026-12-19",
+      "startTime": "08:00",
+      "startIso": "2026-12-19T07:00:00.000Z",
+      "endIso": "2026-12-19T09:00:00.000Z",
+      "url": "https://www.svetlans.cz/betlemske-svetlo",
+      "sourceUrl": "https://www.svetlans.cz/betlemske-svetlo",
+      "imageUrl": "https://www.svetlans.cz/image/4833938/600/600/"
     },
     {
       "id": "svetla-kytice-145744",
@@ -988,6 +852,22 @@
       "sourceUrl": "https://kluboko.cz/detail-akce/811-19-12-vanocni-koncert-kejvavy-kone"
     },
     {
+      "id": "humpolec-culture-2026-12-20-0900-detska-mse-svata-a-vanocni-jarmark",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kostel sv. Mikuláše",
+      "title": "Dětská mše svatá a Vánoční jarmark",
+      "date": "2026-12-20",
+      "startTime": "09:00",
+      "startIso": "2026-12-20T08:00:00.000Z",
+      "endIso": "2026-12-20T10:00:00.000Z",
+      "url": "https://humpolec.cz/akce/mse-svata-pro-deti-a-vanocni-jarmark/",
+      "sourceUrl": "https://humpolec.cz/akce/mse-svata-pro-deti-a-vanocni-jarmark/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/12/destska_mse_a_jarmark_prosinec_2026-450x300.jpg.webp"
+    },
+    {
       "id": "hb-pool-2026-12-20-1000-1300",
       "category": "sport",
       "subcategory": "pool",
@@ -1017,6 +897,23 @@
       "endIso": "2026-12-20T11:00:00.000Z",
       "url": "https://shop.entradio.cz/event/144335",
       "sourceUrl": "https://kyticesvetla.cz/akce/50477"
+    },
+    {
+      "id": "humpolec-culture-2026-12-20-1300-vanocni-cteni-pohadky-pro-deti",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "8SMIČKA – zóna pro umění",
+      "title": "Vánoční čtení pohádky pro děti",
+      "subtitle": "88 Kč",
+      "date": "2026-12-20",
+      "startTime": "13:00",
+      "startIso": "2026-12-20T12:00:00.000Z",
+      "endIso": "2026-12-20T14:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-cteni-pohadky-pro-deti/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-cteni-pohadky-pro-deti/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/vanocni_cteni_pohadky-450x300.jpg.webp"
     },
     {
       "id": "hb-sauna-2026-12-20-1400-2100",
@@ -1052,6 +949,22 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-12-20-1400-adventni-prohlidka-klastera-zeliv-pred-v",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Adventní prohlídka Kláštera Želiv před Vánoci",
+      "date": "2026-12-20",
+      "startTime": "14:00",
+      "startIso": "2026-12-20T13:00:00.000Z",
+      "endIso": "2026-12-20T15:00:00.000Z",
+      "url": "https://humpolec.cz/akce/adventni-prohlidka-klastera-zeliv-pred-vanoci/",
+      "sourceUrl": "https://humpolec.cz/akce/adventni-prohlidka-klastera-zeliv-pred-vanoci/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
+    },
+    {
       "id": "hb-mdko-cinema-2026-12-20-1500-asterix-a-obelix-kralovstvi-nubie",
       "category": "cinema",
       "subcategory": "movie",
@@ -1074,7 +987,7 @@
       "subcategory": "movie",
       "city": "humpolec",
       "cityName": "Humpolec",
-      "venue": "Kino Humpolec (MěKIS)",
+      "venue": "Kino Humpolec",
       "title": "Tři přání pro Popelku",
       "subtitle": "120 Kč – 140 Kč",
       "date": "2026-12-20",
@@ -1083,7 +996,7 @@
       "endIso": "2026-12-20T16:00:00.000Z",
       "url": "https://www.smsticket.cz/vstupenky/79113-tri-prani-pro-popelku-kino-humpolec?utm_campaign=smsticket-prodejni-odkaz",
       "sourceUrl": "https://humpolec.cz/akce/tri-prani-pro-popelku/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-BMP26011-001-540x800.jpg.webp"
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-BMP26011-001.jpg.webp"
     },
     {
       "id": "svetla-kytice-138350",
@@ -1120,12 +1033,29 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8006.jpg?m=1796115051"
     },
     {
+      "id": "humpolec-culture-2026-12-20-1700-adventni-koncerty-v-mladych-bristich",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kostel sv. Jana Křtitele",
+      "title": "Adventní koncerty v Mladých Bříštích",
+      "subtitle": "vstupné dobrovolné",
+      "date": "2026-12-20",
+      "startTime": "17:00",
+      "startIso": "2026-12-20T16:00:00.000Z",
+      "endIso": "2026-12-20T18:00:00.000Z",
+      "url": "https://humpolec.cz/akce/adventni-koncerty-v-mladych-bristich/",
+      "sourceUrl": "https://humpolec.cz/akce/adventni-koncerty-v-mladych-bristich/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/12/mlade_briste-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-cinema-2026-12-20-1800-duna-cast-treti",
       "category": "cinema",
       "subcategory": "movie",
       "city": "humpolec",
       "cityName": "Humpolec",
-      "venue": "Kino Humpolec (MěKIS)",
+      "venue": "Kino Humpolec",
       "title": "Duna: Část třetí",
       "subtitle": "150 Kč",
       "date": "2026-12-20",
@@ -1134,7 +1064,7 @@
       "endIso": "2026-12-20T19:00:00.000Z",
       "url": "https://www.smsticket.cz/vstupenky/79211-duna-cast-treti?utm_campaign=smsticket-prodejni-odkaz",
       "sourceUrl": "https://humpolec.cz/akce/duna-cast-treti-2/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-FRE26019-001-540x800.jpg.webp"
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-FRE26019-001-1943x2880.jpg.webp"
     },
     {
       "id": "svetla-kytice-131628",
@@ -1383,6 +1313,22 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8013.jpg?m=1796115182"
     },
     {
+      "id": "humpolec-culture-2026-12-22-1700-vanocni-koncert-pevecke-tridy-lucie-honz",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Evangelický kostel",
+      "title": "Vánoční koncert pěvecké třídy Lucie Honzlové",
+      "date": "2026-12-22",
+      "startTime": "17:00",
+      "startIso": "2026-12-22T16:00:00.000Z",
+      "endIso": "2026-12-22T18:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-koncert-pevecke-tridy-lucie-honzlove/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-koncert-pevecke-tridy-lucie-honzlove/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/zus22-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-cinema-2026-12-22-1900-avengers-doomsday-3d",
       "category": "cinema",
       "subcategory": "movie",
@@ -1482,6 +1428,23 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-cinema-2026-12-23-1400-angry-birds-ve-filmu-3",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kino Humpolec (MěKIS)",
+      "title": "Angry Birds ve filmu 3",
+      "subtitle": "130 Kč – 160 Kč",
+      "date": "2026-12-23",
+      "startTime": "14:00",
+      "startIso": "2026-12-23T13:00:00.000Z",
+      "endIso": "2026-12-23T15:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/79134-angry-birds-ve-filmu-3-kino-humpolec?utm_campaign=smsticket-prodejni-odkaz",
+      "sourceUrl": "https://humpolec.cz/akce/angry-birds-ve-filmu-3/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26054-001-565x800.jpg.webp"
+    },
+    {
       "id": "hb-mdko-cinema-2026-12-23-1700-angry-birds-ve-filmu-3",
       "category": "cinema",
       "subcategory": "movie",
@@ -1513,6 +1476,23 @@
       "endIso": "2026-12-23T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "humpolec-cinema-2026-12-23-1800-ebenezer-vanocni-koleda",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kino Humpolec (MěKIS)",
+      "title": "Ebenezer: Vánoční koleda",
+      "subtitle": "160 Kč",
+      "date": "2026-12-23",
+      "startTime": "18:00",
+      "startIso": "2026-12-23T17:00:00.000Z",
+      "endIso": "2026-12-23T19:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/79132-ebenezer-vanocni-koleda?utm_campaign=smsticket-prodejni-odkaz",
+      "sourceUrl": "https://humpolec.cz/akce/ebenezer-vanocni-koleda-3/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26048-001-565x800.jpg.webp"
     },
     {
       "id": "hb-mdko-cinema-2026-12-23-1900-jumanji-velky-utek",
@@ -1870,6 +1850,23 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/55941"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-29-1530-jumanji-velky-utek",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Jumanji: Velký útěk",
+      "subtitle": "Dobrodružný, komedie / dabing • Vstupné: 180,- / přístupný / 121 min.",
+      "date": "2026-12-29",
+      "startTime": "15:30",
+      "startIso": "2026-12-29T14:30:00.000Z",
+      "endIso": "2026-12-29T16:31:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=xXfeQDrncDNyUINsJAgX5w",
+      "sourceUrl": "https://mdko.cz/program-kina/jumanji-velky-utek-2.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8025.jpg?m=1796115584"
+    },
+    {
       "id": "svetla-kytice-145778",
       "category": "culture",
       "subcategory": "event",
@@ -2068,6 +2065,23 @@
       "sourceUrl": "https://kluboko.cz/detail-akce/809-12-12-kvietah-a-vcely"
     },
     {
+      "id": "svetla-kytice-147715",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Kivadlo – Kinosál)",
+      "title": "Nezkrotné princezny",
+      "subtitle": "Český dabing • pro děti",
+      "date": "2027-01-17",
+      "startTime": "16:00",
+      "startIso": "2027-01-17T15:00:00.000Z",
+      "endIso": "2027-01-17T17:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/147715",
+      "sourceUrl": "https://kyticesvetla.cz/akce/56410",
+      "imageUrl": "https://attendio-library.attendio.online/900b6079088ea8a330d036f843c4f9878b615fea.jpg"
+    },
+    {
       "id": "hb-mdko-culture-2027-01-19-1800-babouci",
       "category": "culture",
       "subcategory": "theatre",
@@ -2125,9 +2139,8 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -2135,16 +2148,15 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 32
+      "count": 31
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 3
     },
     "hb_pool": {
       "id": "hb_pool",
@@ -2209,7 +2221,7 @@
       "label": "Humpolec – Kulturní akce (MěKIS)",
       "url": "https://humpolec.cz/akce/",
       "ok": true,
-      "count": 23
+      "count": 22
     },
     "hb_pool_status": {
       "id": "hb_pool_status",

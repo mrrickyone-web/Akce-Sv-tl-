@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-18T06:32:50.719Z",
+  "lastUpdated": "2026-12-18T12:33:36.919Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 33.2,
+    "poolTempC": 27.3,
+    "kidsPoolTempC": 32.5,
     "poolOccupancy": {
       "occupied": 6,
       "capacity": 116
@@ -63,22 +63,6 @@
       "endIso": "2026-12-14T20:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-14-1400-program-spolku-pratel-krasonova-prosinec",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Krasoňov",
-      "title": "Program Spolku přátel Krasoňova – prosinec 2026",
-      "date": "2026-12-14",
-      "startTime": "14:00",
-      "startIso": "2026-12-14T13:00:00.000Z",
-      "endIso": "2026-12-14T15:00:00.000Z",
-      "url": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
-      "sourceUrl": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/krasonov.jpeg.webp"
     },
     {
       "id": "hb-pool-2026-12-14-1700-2130",
@@ -177,22 +161,6 @@
       "endIso": "2026-12-16T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2026-12-16-1000-putovani-za-predky",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Skanzen Zichpil",
-      "title": "Putování za předky",
-      "date": "2026-12-16",
-      "startTime": "10:00",
-      "startIso": "2026-12-16T09:00:00.000Z",
-      "endIso": "2026-12-16T11:00:00.000Z",
-      "url": "https://humpolec.cz/akce/putovani-za-predky/",
-      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
     },
     {
       "id": "hb-sauna-2026-12-16-1400-2100",
@@ -711,6 +679,22 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2026-12-19-1000-putovani-za-predky",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Skanzen Zichpil",
+      "title": "Putování za předky",
+      "date": "2026-12-19",
+      "startTime": "10:00",
+      "startIso": "2026-12-19T09:00:00.000Z",
+      "endIso": "2026-12-19T11:00:00.000Z",
+      "url": "https://humpolec.cz/akce/putovani-za-predky/",
+      "sourceUrl": "https://humpolec.cz/akce/putovani-za-predky/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/02/DSC_2418-450x300.jpg.webp"
+    },
+    {
       "id": "humpolec-culture-2026-12-19-1000-vanocni-jarmark",
       "category": "culture",
       "subcategory": "event",
@@ -758,6 +742,22 @@
       "endIso": "2026-12-19T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "humpolec-culture-2026-12-19-1400-program-spolku-pratel-krasonova-prosinec",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Krasoňov",
+      "title": "Program Spolku přátel Krasoňova – prosinec 2026",
+      "date": "2026-12-19",
+      "startTime": "14:00",
+      "startIso": "2026-12-19T13:00:00.000Z",
+      "endIso": "2026-12-19T15:00:00.000Z",
+      "url": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
+      "sourceUrl": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/krasonov.jpeg.webp"
     },
     {
       "id": "hb-mdko-cinema-2026-12-19-1500-hexe-magicky-svet-3d",
@@ -1953,6 +1953,23 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/55721"
     },
     {
+      "id": "humpolec-culture-2026-12-31-1500-silvestr-v-divadle-dokonala-svatba",
+      "category": "culture",
+      "subcategory": "theatre",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kino Humpolec",
+      "title": "Silvestr v divadle – Dokonalá svatba",
+      "subtitle": "150 Kč, na místě 180 Kč",
+      "date": "2026-12-31",
+      "startTime": "15:00",
+      "startIso": "2026-12-31T14:00:00.000Z",
+      "endIso": "2026-12-31T16:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/78408-silvestr-v-divadle-dokonala-svatba-kino-humpolec",
+      "sourceUrl": "https://humpolec.cz/akce/silvestr-v-divadle-dokonala-svatba/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/WhatsApp-Image-2025-10-14-at-17.06.32.jpeg.webp"
+    },
+    {
       "id": "svetla-kytice-147697",
       "category": "cinema",
       "subcategory": "movie",
@@ -2292,7 +2309,7 @@
       "label": "Humpolec – Kulturní akce (MěKIS)",
       "url": "https://humpolec.cz/akce/",
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "hb_pool_status": {
       "id": "hb_pool_status",

@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-19T12:27:12.330Z",
+  "lastUpdated": "2026-12-19T18:22:28.106Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 33.1,
+    "poolTempC": 27.7,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
-      "occupied": 34,
+      "occupied": 23,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 12,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -491,22 +491,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "humpolec-culture-2026-12-19-1400-program-spolku-pratel-krasonova-prosinec",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Krasoňov",
-      "title": "Program Spolku přátel Krasoňova – prosinec 2026",
-      "date": "2026-12-19",
-      "startTime": "14:00",
-      "startIso": "2026-12-19T13:00:00.000Z",
-      "endIso": "2026-12-19T15:00:00.000Z",
-      "url": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
-      "sourceUrl": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/krasonov.jpeg.webp"
-    },
-    {
       "id": "svetla-kytice-149000",
       "category": "culture",
       "subcategory": "event",
@@ -540,23 +524,6 @@
       "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
     },
     {
-      "id": "hb-mdko-cinema-2026-12-19-1500-hexe-magicky-svet-3d",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Hexe: Magický svět - 3D",
-      "subtitle": "Animovaný, dobrodružný / dabing • Vstupné: 160,- / přístupné / 100 min.",
-      "date": "2026-12-19",
-      "startTime": "15:00",
-      "startIso": "2026-12-19T14:00:00.000Z",
-      "endIso": "2026-12-19T15:40:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=YBNdP7hR17%2bo%2bqCNWs0jXQ",
-      "sourceUrl": "https://mdko.cz/program-kina/hexe-magicky-svet-3d-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7974.jpg?m=1795591346"
-    },
-    {
       "id": "humpolec-cinema-2026-12-19-1500-asterix-a-obelix-kralovstvi-nubie",
       "category": "cinema",
       "subcategory": "movie",
@@ -574,21 +541,20 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/Nepojmenovane-2.jpg.webp"
     },
     {
-      "id": "hb-mdko-cinema-2026-12-19-1800-louskacek-vanocni-pribeh-primy-prenos-ze",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Louskáček - Vánoční příběh, přímý přenos ze Státní opery",
-      "subtitle": "přímý přenos ze Státní opery • Vstupné: zdarma / rezervujte si své místo",
+      "id": "humpolec-culture-2026-12-19-1700-program-spolku-pratel-krasonova-prosinec",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Krasoňov",
+      "title": "Program Spolku přátel Krasoňova – prosinec 2026",
       "date": "2026-12-19",
-      "startTime": "18:00",
-      "startIso": "2026-12-19T17:00:00.000Z",
-      "endIso": "2026-12-19T19:00:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=44ZhcN9Ff2yHbq9BQQdUCg",
-      "sourceUrl": "https://mdko.cz/program-kina/louskacek-vanocni-pribeh-primy-prenos-ze-statni-opery.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7999.jpg?m=1796039710"
+      "startTime": "17:00",
+      "startIso": "2026-12-19T16:00:00.000Z",
+      "endIso": "2026-12-19T18:00:00.000Z",
+      "url": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
+      "sourceUrl": "https://humpolec.cz/akce/program-spolku-pratel-krasonova-unor-2026/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/krasonov.jpeg.webp"
     },
     {
       "id": "humpolec-culture-2026-12-19-1800-a-vanocni-prichazi-cas",
@@ -1837,6 +1803,40 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7995.jpg?m=1795788646"
     },
     {
+      "id": "hb-mdko-cinema-2026-12-30-1600-pat-a-mat-zpatky-na-venkove",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Pat a Mat: Zpátky na venkově",
+      "subtitle": "Animovaný, loutkový • Vstupné: 150,- / přístupné / 65 min.",
+      "date": "2026-12-30",
+      "startTime": "16:00",
+      "startIso": "2026-12-30T15:00:00.000Z",
+      "endIso": "2026-12-30T16:05:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=50qesiy0xTkUeIdw2kaiqQ",
+      "sourceUrl": "https://mdko.cz/program-kina/pat-a-mat-zpatky-na-venkove-8.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7794.jpg?m=1790757144"
+    },
+    {
+      "id": "hb-mdko-cinema-2026-12-30-1800-drevorubec",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Dřevorubec",
+      "subtitle": "Romantický, komedie • Vstupné: 180,- / přístupné od 12 let / 98 min.",
+      "date": "2026-12-30",
+      "startTime": "18:00",
+      "startIso": "2026-12-30T17:00:00.000Z",
+      "endIso": "2026-12-30T18:38:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=OEyWdkNd0JWcO6tvbp6bjw",
+      "sourceUrl": "https://mdko.cz/program-kina/drevorubec-4.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7886.jpg?m=1793696098"
+    },
+    {
       "id": "svetla-kytice-145778",
       "category": "culture",
       "subcategory": "event",
@@ -2167,7 +2167,7 @@
       "label": "Havlíčkův Brod – Divadlo Ostrov (MDKO)",
       "url": "https://mdko.cz/program-divadla/",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "hb_kdostrov": {
       "id": "hb_kdostrov",

@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-21T12:41:50.318Z",
+  "lastUpdated": "2026-12-21T18:31:18.275Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
     "poolTempC": 27.8,
-    "kidsPoolTempC": 33.2,
+    "kidsPoolTempC": 32.7,
     "poolOccupancy": {
-      "occupied": 11,
+      "occupied": 14,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 14,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -130,41 +130,6 @@
       "endIso": "2026-12-21T20:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "svetla-mesto-2026-12-21-advent-ve-svetle",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "Světlá nad Sázavou",
-      "title": "Advent ve Světlé",
-      "subtitle": "Doporučené • Probíhá do 28. 12.",
-      "date": "2026-12-21",
-      "startTime": "14:30",
-      "endTime": "15:00",
-      "startIso": "2026-12-21T13:30:00.000Z",
-      "endIso": "2026-12-21T14:00:00.000Z",
-      "url": "https://www.svetlans.cz/advent-ve-svetle",
-      "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
-      "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-21-1700-duna-cast-treti",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Duna: Část třetí",
-      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / 150 min.",
-      "date": "2026-12-21",
-      "startTime": "17:00",
-      "startIso": "2026-12-21T16:00:00.000Z",
-      "endIso": "2026-12-21T18:30:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=GrB2cNsgqHK8n2f1CGH1cw",
-      "sourceUrl": "https://mdko.cz/program-kina/duna-cast-treti-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8007.jpg?m=1796115093"
     },
     {
       "id": "hb-pool-2026-12-21-1700-2130",
@@ -583,6 +548,23 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/470198215_921914373251133_2562582203432244515_n-450x300.jpg.webp"
     },
     {
+      "id": "humpolec-culture-2026-12-24-2100-stedrovecerni-vytrubovani",
+      "category": "culture",
+      "subcategory": "concert",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Horní náměstí 300",
+      "title": "Štědrovečerní vytrubování",
+      "subtitle": "ZDARMA",
+      "date": "2026-12-24",
+      "startTime": "21:00",
+      "startIso": "2026-12-24T20:00:00.000Z",
+      "endIso": "2026-12-24T22:00:00.000Z",
+      "url": "https://humpolec.cz/akce/stedrovecerni-vytrubovani/",
+      "sourceUrl": "https://humpolec.cz/akce/stedrovecerni-vytrubovani/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/Radnice-zimni-450x300.png.webp"
+    },
+    {
       "id": "hb-mdko-culture-2026-12-24-2359-pulnocni-mse-svata",
       "category": "culture",
       "subcategory": "theatre",
@@ -885,22 +867,6 @@
       "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=ZgrJsxUribvCP3KkWA8cFA",
       "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-4.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8006.jpg?m=1796115051"
-    },
-    {
-      "id": "humpolec-culture-2026-12-27-1700-vanocni-koncert-lipnickeho-potulneho-sbo",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Hrad Lipnice nad Sázavou",
-      "title": "Vánoční koncert Lipnického potulného sboru",
-      "date": "2026-12-27",
-      "startTime": "17:00",
-      "startIso": "2026-12-27T16:00:00.000Z",
-      "endIso": "2026-12-27T18:00:00.000Z",
-      "url": "https://humpolec.cz/akce/vanocni-koncert-lipnickeho-potulneho-sboru/",
-      "sourceUrl": "https://humpolec.cz/akce/vanocni-koncert-lipnickeho-potulneho-sboru/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/nnnnb-450x300.png.webp"
     },
     {
       "id": "svetla-kytice-149375",
@@ -1462,6 +1428,23 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/Jumanji3_1080x1350-640x800.jpg.webp"
     },
     {
+      "id": "hb-mdko-cinema-2027-01-02-1730-wildwood-tajemstvi-zakazaneho-lesa",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Wildwood: Tajemství zakázaného lesa",
+      "subtitle": "Animovaný, dobrodružný / dabing • Vstupné: 150,- / přístupný / 130 min.",
+      "date": "2027-01-02",
+      "startTime": "17:30",
+      "startIso": "2027-01-02T16:30:00.000Z",
+      "endIso": "2027-01-02T18:40:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=6OFy79f%2b1s4ACg56vls97w",
+      "sourceUrl": "https://mdko.cz/program-kina/wildwood-tajemstvi-zakazaneho-lesa-2.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8029.jpg?m=1796115816"
+    },
+    {
       "id": "humpolec-cinema-2027-01-02-2000-odyssea",
       "category": "cinema",
       "subcategory": "movie",
@@ -1852,8 +1835,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -1868,8 +1852,9 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",

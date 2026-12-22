@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-22T06:43:25.041Z",
+  "lastUpdated": "2026-12-22T12:38:32.290Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 27.4,
+    "kidsPoolTempC": 33.2,
     "poolOccupancy": {
-      "occupied": 3,
+      "occupied": 12,
       "capacity": 116
     },
     "saunaOccupancy": {
@@ -822,20 +822,20 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8006.jpg?m=1796115051"
     },
     {
-      "id": "humpolec-culture-2026-12-27-1700-vanocni-koncert-lipnickeho-potulneho-sbo",
+      "id": "humpolec-culture-2026-12-27-1700-vanocni-koncert-michaela-maleho",
       "category": "culture",
       "subcategory": "concert",
       "city": "humpolec",
       "cityName": "Humpolec",
-      "venue": "Hrad Lipnice nad Sázavou",
-      "title": "Vánoční koncert Lipnického potulného sboru",
+      "venue": "Červená Řečice",
+      "title": "Vánoční koncert Michaela Malého",
       "date": "2026-12-27",
       "startTime": "17:00",
       "startIso": "2026-12-27T16:00:00.000Z",
       "endIso": "2026-12-27T18:00:00.000Z",
-      "url": "https://humpolec.cz/akce/vanocni-koncert-lipnickeho-potulneho-sboru/",
-      "sourceUrl": "https://humpolec.cz/akce/vanocni-koncert-lipnickeho-potulneho-sboru/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/nnnnb-450x300.png.webp"
+      "url": "https://humpolec.cz/akce/vanocni-koncert-michaela-maleho/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-koncert-michaela-maleho/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/600h-450x300.png.webp"
     },
     {
       "id": "svetla-kytice-149375",

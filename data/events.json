@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-22T12:38:32.290Z",
+  "lastUpdated": "2026-12-22T18:32:54.587Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.4,
-    "kidsPoolTempC": 33.2,
+    "poolTempC": 27.5,
+    "kidsPoolTempC": 32.5,
     "poolOccupancy": {
-      "occupied": 12,
+      "occupied": 13,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 12,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -199,23 +199,6 @@
       "url": "https://www.smsticket.cz/vstupenky/79101-asterix-a-obelix-kralovstvi-nubie?utm_campaign=smsticket-prodejni-odkaz",
       "sourceUrl": "https://humpolec.cz/akce/asterix-a-obelix-kralovstvi-nubie-4/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/10/Nepojmenovane-2.jpg.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-22-1700-avengers-doomsday-3d",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Avengers: Doomsday - 3D",
-      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / 150 min.",
-      "date": "2026-12-22",
-      "startTime": "17:00",
-      "startIso": "2026-12-22T16:00:00.000Z",
-      "endIso": "2026-12-22T18:30:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=0FvQvPjIo9lYO4Sx0UrqUQ",
-      "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-3d-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8013.jpg?m=1796115182"
     },
     {
       "id": "humpolec-culture-2026-12-22-1700-vanocni-koncert-pevecke-tridy-lucie-honz",
@@ -659,6 +642,21 @@
       "endIso": "2026-12-26T19:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "svetla-kytice-149937",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce v okolí)",
+      "title": "Spolek Přátelé pod Sítí",
+      "date": "2026-12-26",
+      "startTime": "13:00",
+      "startIso": "2026-12-26T12:00:00.000Z",
+      "endIso": "2026-12-26T14:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/149937",
+      "sourceUrl": "https://kyticesvetla.cz/akce/57044"
     },
     {
       "id": "hb-sauna-2026-12-26-1400-1930",
@@ -1200,6 +1198,21 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "svetla-kytice-149942",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce v okolí)",
+      "title": "Silvestrovský výstup na vrchol Melechova",
+      "date": "2026-12-31",
+      "startTime": "09:00",
+      "startIso": "2026-12-31T08:00:00.000Z",
+      "endIso": "2026-12-31T10:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/149942",
+      "sourceUrl": "https://kyticesvetla.cz/akce/57048"
+    },
+    {
       "id": "hb-sauna-2026-12-31-1000-1300",
       "category": "sport",
       "subcategory": "sauna",
@@ -1514,6 +1527,23 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26054-001-565x800.jpg.webp"
     },
     {
+      "id": "hb-mdko-cinema-2027-01-03-1600-jumanji-velky-utek",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Jumanji: Velký útěk",
+      "subtitle": "Dobrodružný, komedie / dabing • Vstupné: 180,- / přístupný / 121 min.",
+      "date": "2027-01-03",
+      "startTime": "16:00",
+      "startIso": "2027-01-03T15:00:00.000Z",
+      "endIso": "2027-01-03T17:01:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=CUbh%2byyLAe%2fHTA9wiPj1mA",
+      "sourceUrl": "https://mdko.cz/program-kina/jumanji-velky-utek-3.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8025.jpg?m=1796115584"
+    },
+    {
       "id": "svetla-kytice-147697",
       "category": "cinema",
       "subcategory": "movie",
@@ -1748,6 +1778,21 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7737.jpg?m=1788503977"
     },
     {
+      "id": "svetla-kytice-149940",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce ve městě)",
+      "title": "Sbírka oblečení",
+      "date": "2027-01-20",
+      "startTime": "14:00",
+      "startIso": "2027-01-20T13:00:00.000Z",
+      "endIso": "2027-01-20T15:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/149940",
+      "sourceUrl": "https://kyticesvetla.cz/akce/57047"
+    },
+    {
       "id": "hb-mdko-culture-2027-01-21-1900-pstruzi",
       "category": "culture",
       "subcategory": "theatre",
@@ -1830,7 +1875,7 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 19
+      "count": 22
     },
     "svetla_mesto": {
       "id": "svetla_mesto",

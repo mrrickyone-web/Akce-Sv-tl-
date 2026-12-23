@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-23T12:38:56.960Z",
+  "lastUpdated": "2026-12-23T22:28:29.842Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.4,
-    "kidsPoolTempC": 33,
+    "poolTempC": 27.5,
+    "kidsPoolTempC": 31,
     "poolOccupancy": {
-      "occupied": 10,
+      "occupied": 0,
       "capacity": 116
     },
     "saunaOccupancy": {
@@ -283,23 +283,6 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/12/SKAUT_BetlemskeSvetlo_horizontalni_logo-scaled-1-450x300.jpg.webp"
     },
     {
-      "id": "hb-mdko-cinema-2026-12-23-1700-angry-birds-ve-filmu-3",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Angry Birds ve filmu 3",
-      "subtitle": "Animovaný, komedie / dabing • Vstupné: 160,- / přístupný / 96 min.",
-      "date": "2026-12-23",
-      "startTime": "17:00",
-      "startIso": "2026-12-23T16:00:00.000Z",
-      "endIso": "2026-12-23T17:36:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=LuLxQ2ZMSunmazEzAB7okg",
-      "sourceUrl": "https://mdko.cz/program-kina/angry-birds-ve-filmu-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8021.jpg?m=1796115496"
-    },
-    {
       "id": "hb-pool-2026-12-23-1745-2130",
       "category": "sport",
       "subcategory": "pool",
@@ -382,23 +365,6 @@
       "url": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "sourceUrl": "https://humpolec.cz/akce/vanocni-vystava-betlemu-ze-sbirky-josefa-horkeho/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/07/1-450x300.png.webp"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-23-1900-jumanji-velky-utek",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Jumanji: Velký útěk",
-      "subtitle": "Dobrodružný, komedie / dabing • Vstupné: 180,- / přístupný / 121 min.",
-      "date": "2026-12-23",
-      "startTime": "19:00",
-      "startIso": "2026-12-23T18:00:00.000Z",
-      "endIso": "2026-12-23T20:01:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(vtfmv1nbep2ukkkjuzmjccb2))/akce3.aspx?id=mXokonpvqo3UPCqwbpzI7g",
-      "sourceUrl": "https://mdko.cz/program-kina/jumanji-velky-utek.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8025.jpg?m=1796115584"
     },
     {
       "id": "humpolec-culture-2026-12-23-1900-svareny-sane-brass-quintet",
@@ -1949,7 +1915,7 @@
       "label": "Havlíčkův Brod – Kino Ostrov (MDKO)",
       "url": "https://mdko.cz/program-kina/",
       "ok": true,
-      "count": 20
+      "count": 18
     },
     "hb_mdko_divadlo": {
       "id": "hb_mdko_divadlo",

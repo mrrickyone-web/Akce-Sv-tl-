@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-23T06:42:51.982Z",
+  "lastUpdated": "2026-12-23T12:38:56.960Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 33.3,
+    "poolTempC": 27.4,
+    "kidsPoolTempC": 33,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 10,
       "capacity": 116
     },
     "saunaOccupancy": {
@@ -960,6 +960,22 @@
       "endIso": "2026-12-29T09:00:00.000Z",
       "url": "https://shop.entradio.cz/event/146450",
       "sourceUrl": "https://kyticesvetla.cz/akce/55941"
+    },
+    {
+      "id": "humpolec-sport-2026-12-29-1000-vanocni-3-3-turnaj-v-basketbalu",
+      "category": "sport",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Česká zemědělská akademie v Humpolci",
+      "title": "Vánoční 3×3 turnaj v basketbalu",
+      "date": "2026-12-29",
+      "startTime": "10:00",
+      "startIso": "2026-12-29T09:00:00.000Z",
+      "endIso": "2026-12-29T11:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vanocni-3x3-turnaj-v-basketbalu/",
+      "sourceUrl": "https://humpolec.cz/akce/vanocni-3x3-turnaj-v-basketbalu/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/3x3_vanocni_turnaj_basketbal_humpolec_29_12_2026-450x300.jpg.webp"
     },
     {
       "id": "hb-sauna-2026-12-29-1400-2100",

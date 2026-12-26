@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-26T04:03:41.884Z",
+  "lastUpdated": "2026-12-26T12:14:18.047Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 28,
-    "kidsPoolTempC": 33,
+    "poolTempC": 27.7,
+    "kidsPoolTempC": 32.5,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 20,
       "capacity": 116
     },
     "saunaOccupancy": {

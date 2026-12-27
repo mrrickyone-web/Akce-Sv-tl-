@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-27T12:28:05.097Z",
+  "lastUpdated": "2026-12-27T21:46:09.754Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.7,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 30.6,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -378,40 +378,6 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/53053"
     },
     {
-      "id": "hb-mdko-cinema-2026-12-27-1500-angry-birds-ve-filmu-3",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Angry Birds ve filmu 3",
-      "subtitle": "Animovaný, komedie / dabing • Vstupné: 160,- / přístupný / 96 min.",
-      "date": "2026-12-27",
-      "startTime": "15:00",
-      "startIso": "2026-12-27T14:00:00.000Z",
-      "endIso": "2026-12-27T15:36:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=BKqEzMSHIZoQ81ywzAylhQ",
-      "sourceUrl": "https://mdko.cz/program-kina/angry-birds-ve-filmu-3-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8021.jpg?m=1796115496"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-27-1700-avengers-doomsday",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Avengers: Doomsday",
-      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / 150 min.",
-      "date": "2026-12-27",
-      "startTime": "17:00",
-      "startIso": "2026-12-27T16:00:00.000Z",
-      "endIso": "2026-12-27T18:30:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=ZgrJsxUribvCP3KkWA8cFA",
-      "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-4.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8006.jpg?m=1796115051"
-    },
-    {
       "id": "humpolec-culture-2026-12-27-1700-vanocni-koncert-lipnickeho-potulneho-sbo",
       "category": "culture",
       "subcategory": "concert",
@@ -508,23 +474,6 @@
       "endIso": "2026-12-27T19:00:00.000Z",
       "url": "https://shop.entradio.cz/event/149375",
       "sourceUrl": "https://kyticesvetla.cz/akce/55719"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-27-2000-lajna-konecne-film",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Lajna - Konečně film!",
-      "subtitle": "Komedie • Vstupné: 180,- / od 15 let / 109 min.",
-      "date": "2026-12-27",
-      "startTime": "20:00",
-      "startIso": "2026-12-27T19:00:00.000Z",
-      "endIso": "2026-12-27T20:49:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(m1yex3ikxki0xmocdguvbtf3))/akce3.aspx?id=ZQ8Rwpex98B1VSnLjRAKdw",
-      "sourceUrl": "https://mdko.cz/program-kina/lajna-konecne-film.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8047.jpg?m=1796813085"
     },
     {
       "id": "hb-pool-2026-12-28-0800-2130",
@@ -1742,7 +1691,7 @@
       "label": "Havlíčkův Brod – Kino Ostrov (MDKO)",
       "url": "https://mdko.cz/program-kina/",
       "ok": true,
-      "count": 18
+      "count": 15
     },
     "hb_mdko_divadlo": {
       "id": "hb_mdko_divadlo",

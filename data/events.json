@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-28T04:10:35.481Z",
+  "lastUpdated": "2026-12-28T15:18:04.951Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 28,
-    "kidsPoolTempC": 33.3,
+    "poolTempC": 27.6,
+    "kidsPoolTempC": 32.6,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 55,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 20,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -116,23 +116,6 @@
       "url": "https://www.svetlans.cz/advent-ve-svetle",
       "sourceUrl": "https://www.svetlans.cz/advent-ve-svetle",
       "imageUrl": "https://www.svetlans.cz/image/4748310/600/600/"
-    },
-    {
-      "id": "hb-mdko-cinema-2026-12-28-1600-asterix-a-obelix-kralovstvi-nubie",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Asterix a Obelix: Království Núbie",
-      "subtitle": "Animovaný, dobrodružný / dabing • Vstupné: 160,- / přístupný / 86 min.",
-      "date": "2026-12-28",
-      "startTime": "16:00",
-      "startIso": "2026-12-28T15:00:00.000Z",
-      "endIso": "2026-12-28T16:26:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=xLy8lhQzHD5DawpEUZTIXg",
-      "sourceUrl": "https://mdko.cz/program-kina/asterix-a-obelix-kralovstvi-nubie-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8019.jpg?m=1796115333"
     },
     {
       "id": "svetla-kytice-141436",
@@ -962,6 +945,23 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-culture-2027-01-04-1800-tovarna-na-prapodivne-vynalezy",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Knihovna Jiřiny Zábranové",
+      "title": "Továrna na prapodivné vynálezy",
+      "subtitle": "zdarma • Probíhá do 26. 2.",
+      "date": "2027-01-04",
+      "startTime": "18:00",
+      "startIso": "2027-01-04T17:00:00.000Z",
+      "endIso": "2027-01-04T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/tovarna-na-prapodivne-vynalezy/",
+      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-prapodivne-vynalezy/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/Knihovny-plne-vynalezu-450x300.png.webp"
+    },
+    {
       "id": "hb-pool-2027-01-05-0600-0730",
       "category": "sport",
       "subcategory": "pool",
@@ -1408,23 +1408,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "humpolec-cinema-2027-01-09-1700-angry-birds-ve-filmu-3",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Kino Humpolec",
-      "title": "Angry Birds ve filmu 3",
-      "subtitle": "130 Kč – 160 Kč",
-      "date": "2027-01-09",
-      "startTime": "17:00",
-      "startIso": "2027-01-09T16:00:00.000Z",
-      "endIso": "2027-01-09T18:00:00.000Z",
-      "url": "https://www.smsticket.cz/vstupenky/80435-angry-birds-ve-filmu-3?utm_campaign=smsticket-prodejni-odkaz",
-      "sourceUrl": "https://humpolec.cz/akce/angry-birds-ve-filmu-3-3/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26054-001-450x300.jpg.webp"
-    },
-    {
       "id": "hb-pool-2027-01-10-1100-1300",
       "category": "sport",
       "subcategory": "pool",
@@ -1573,6 +1556,36 @@
       "sourceUrl": "https://kluboko.cz/detail-akce/809-12-12-kvietah-a-vcely"
     },
     {
+      "id": "svetla-kytice-150360",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce ve městě)",
+      "title": "WORKSHOP háčkování",
+      "date": "2027-01-16",
+      "startTime": "10:00",
+      "startIso": "2027-01-16T09:00:00.000Z",
+      "endIso": "2027-01-16T11:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/150360",
+      "sourceUrl": "https://kyticesvetla.cz/akce/57168"
+    },
+    {
+      "id": "svetla-kytice-150268",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce v okolí)",
+      "title": "Myslivecký ples",
+      "date": "2027-01-16",
+      "startTime": "20:00",
+      "startIso": "2027-01-16T19:00:00.000Z",
+      "endIso": "2027-01-16T21:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/150268",
+      "sourceUrl": "https://kyticesvetla.cz/akce/57150"
+    },
+    {
       "id": "svetla-kytice-147715",
       "category": "cinema",
       "subcategory": "movie",
@@ -1656,6 +1669,21 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/09/7-padu.jpg.webp"
     },
     {
+      "id": "svetla-kytice-150269",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "svetla",
+      "cityName": "Světlá nad Sázavou",
+      "venue": "KD Kytice (Akce v okolí)",
+      "title": "Hasičský ples",
+      "date": "2027-01-23",
+      "startTime": "20:00",
+      "startIso": "2027-01-23T19:00:00.000Z",
+      "endIso": "2027-01-23T21:00:00.000Z",
+      "url": "https://shop.entradio.cz/event/150269",
+      "sourceUrl": "https://kyticesvetla.cz/akce/57151"
+    },
+    {
       "id": "hb-kdostrov-2027-01-24-1500-detsky-karneval",
       "category": "culture",
       "subcategory": "concert",
@@ -1737,7 +1765,7 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 14
+      "count": 17
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
@@ -1761,7 +1789,7 @@
       "label": "Havlíčkův Brod – Kino Ostrov (MDKO)",
       "url": "https://mdko.cz/program-kina/",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "hb_mdko_divadlo": {
       "id": "hb_mdko_divadlo",

@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-30T04:28:52.068Z",
+  "lastUpdated": "2026-12-30T13:29:39.382Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 28,
-    "kidsPoolTempC": 33.4,
+    "poolTempC": 27.5,
+    "kidsPoolTempC": 32.8,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 36,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 10,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"

@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-31T04:38:27.311Z",
+  "lastUpdated": "2026-12-31T13:45:11.691Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 28,
-    "kidsPoolTempC": 33.3,
+    "poolTempC": 27.7,
+    "kidsPoolTempC": 30.4,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -526,7 +526,7 @@
       "endIso": "2027-01-02T20:49:00.000Z",
       "url": "https://prodej2.disdata.cz/(S(m1yex3ikxki0xmocdguvbtf3))/akce3.aspx?id=b8Sew8MRoNLJ5mO0THM5bw",
       "sourceUrl": "https://mdko.cz/program-kina/lajna-konecne-film-2.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8047.jpg?m=1796813085"
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8060.jpg?m=1798718644"
     },
     {
       "id": "humpolec-cinema-2027-01-02-2000-odyssea",
@@ -1225,21 +1225,20 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26054-001-450x300.jpg.webp"
     },
     {
-      "id": "humpolec-cinema-2027-01-09-2000-vyvoleny",
-      "category": "cinema",
-      "subcategory": "movie",
+      "id": "humpolec-culture-2027-01-09-2000-myslivecky-ples-v-kejzlici",
+      "category": "culture",
+      "subcategory": "event",
       "city": "humpolec",
       "cityName": "Humpolec",
-      "venue": "Kino Humpolec",
-      "title": "Vyvolený",
-      "subtitle": "140 Kč",
+      "venue": "Kejžlice",
+      "title": "Myslivecký ples v Kejžlici",
       "date": "2027-01-09",
       "startTime": "20:00",
       "startIso": "2027-01-09T19:00:00.000Z",
       "endIso": "2027-01-09T21:00:00.000Z",
-      "url": "https://www.smsticket.cz/vstupenky/80466-vyvoleny?utm_campaign=smsticket-prodejni-odkaz",
-      "sourceUrl": "https://humpolec.cz/akce/vyvoleny-2/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-R26007-001-450x300.png.webp"
+      "url": "https://humpolec.cz/akce/myslivecky-ples/",
+      "sourceUrl": "https://humpolec.cz/akce/myslivecky-ples/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/01/ples2.jpg.webp"
     },
     {
       "id": "hb-pool-2027-01-10-1100-1300",
@@ -1590,9 +1589,8 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -1607,9 +1605,8 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "hb_pool": {
       "id": "hb_pool",

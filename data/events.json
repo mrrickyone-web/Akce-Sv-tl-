@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-30T23:10:05.746Z",
+  "lastUpdated": "2026-12-31T04:38:27.311Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.7,
-    "kidsPoolTempC": 32.2,
+    "poolTempC": 28,
+    "kidsPoolTempC": 33.3,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -1225,6 +1225,23 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26054-001-450x300.jpg.webp"
     },
     {
+      "id": "humpolec-cinema-2027-01-09-2000-vyvoleny",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kino Humpolec",
+      "title": "Vyvolený",
+      "subtitle": "140 Kč",
+      "date": "2027-01-09",
+      "startTime": "20:00",
+      "startIso": "2027-01-09T19:00:00.000Z",
+      "endIso": "2027-01-09T21:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/80466-vyvoleny?utm_campaign=smsticket-prodejni-odkaz",
+      "sourceUrl": "https://humpolec.cz/akce/vyvoleny-2/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-R26007-001-450x300.png.webp"
+    },
+    {
       "id": "hb-pool-2027-01-10-1100-1300",
       "category": "sport",
       "subcategory": "pool",
@@ -1573,8 +1590,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -1589,8 +1607,9 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",
@@ -1655,7 +1674,7 @@
       "label": "Humpolec – Kulturní akce (MěKIS)",
       "url": "https://humpolec.cz/akce/",
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "hb_pool_status": {
       "id": "hb_pool_status",

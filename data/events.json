@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2027-01-01T04:53:30.369Z",
+  "lastUpdated": "2027-01-01T14:18:41.111Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 28,
-    "kidsPoolTempC": 33.1,
+    "poolTempC": 27.4,
+    "kidsPoolTempC": 32.9,
     "poolOccupancy": {
-      "occupied": 0,
+      "occupied": 20,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 0,
+      "occupied": 6,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -1546,9 +1546,8 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -1563,9 +1562,8 @@
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "hb_pool": {
       "id": "hb_pool",

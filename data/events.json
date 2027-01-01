@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-31T23:00:33.090Z",
+  "lastUpdated": "2027-01-01T04:53:30.369Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 32.8,
+    "poolTempC": 28,
+    "kidsPoolTempC": 33.1,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -148,21 +148,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "svetla-kytice-149942",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Akce v okolí)",
-      "title": "Silvestrovský výstup na vrchol Melechova",
-      "date": "2026-12-31",
-      "startTime": "09:00",
-      "startIso": "2026-12-31T08:00:00.000Z",
-      "endIso": "2026-12-31T10:00:00.000Z",
-      "url": "https://shop.entradio.cz/event/149942",
-      "sourceUrl": "https://kyticesvetla.cz/akce/57048"
-    },
-    {
       "id": "hb-sauna-2026-12-31-1000-1300",
       "category": "sport",
       "subcategory": "sauna",
@@ -178,101 +163,6 @@
       "endIso": "2026-12-31T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "svetla-kytice-145778",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Akce ve městě)",
-      "title": "Silvestr v Pivnici Na Zastávce",
-      "date": "2026-12-31",
-      "startTime": "12:00",
-      "startIso": "2026-12-31T11:00:00.000Z",
-      "endIso": "2026-12-31T13:00:00.000Z",
-      "url": "https://shop.entradio.cz/event/145778",
-      "sourceUrl": "https://kyticesvetla.cz/akce/55721"
-    },
-    {
-      "id": "humpolec-culture-2026-12-31-1300-silvestrovske-rozhledy",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Orlík nad Humpolcem",
-      "title": "Silvestrovské rozhledy",
-      "date": "2026-12-31",
-      "startTime": "13:00",
-      "endTime": "15:00",
-      "startIso": "2026-12-31T12:00:00.000Z",
-      "endIso": "2026-12-31T14:00:00.000Z",
-      "url": "https://humpolec.cz/akce/silvestrovske-rozhledy/",
-      "sourceUrl": "https://humpolec.cz/akce/silvestrovske-rozhledy/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/11/cislo-49-1-450x300.jpg.webp"
-    },
-    {
-      "id": "svetla-kytice-149365",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Akce v okolí)",
-      "title": "Občerstvení na cyklostezce Mariadol",
-      "date": "2026-12-31",
-      "startTime": "13:00",
-      "startIso": "2026-12-31T12:00:00.000Z",
-      "endIso": "2026-12-31T14:00:00.000Z",
-      "url": "https://shop.entradio.cz/event/149365",
-      "sourceUrl": "https://kyticesvetla.cz/akce/56912"
-    },
-    {
-      "id": "humpolec-culture-2026-12-31-1500-silvestr-v-divadle-dokonala-svatba",
-      "category": "culture",
-      "subcategory": "theatre",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Kino Humpolec",
-      "title": "Silvestr v divadle – Dokonalá svatba",
-      "subtitle": "150 Kč, na místě 180 Kč",
-      "date": "2026-12-31",
-      "startTime": "15:00",
-      "startIso": "2026-12-31T14:00:00.000Z",
-      "endIso": "2026-12-31T16:00:00.000Z",
-      "url": "https://www.smsticket.cz/vstupenky/78408-silvestr-v-divadle-dokonala-svatba-kino-humpolec",
-      "sourceUrl": "https://humpolec.cz/akce/silvestr-v-divadle-dokonala-svatba/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/WhatsApp-Image-2025-10-14-at-17.06.32.jpeg.webp"
-    },
-    {
-      "id": "svetla-kytice-150508",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "svetla",
-      "cityName": "Světlá nad Sázavou",
-      "venue": "KD Kytice (Akce ve městě)",
-      "title": "Silvestr Hradby",
-      "date": "2026-12-31",
-      "startTime": "15:00",
-      "startIso": "2026-12-31T14:00:00.000Z",
-      "endIso": "2026-12-31T16:00:00.000Z",
-      "url": "https://shop.entradio.cz/event/150508",
-      "sourceUrl": "https://kyticesvetla.cz/akce/57210"
-    },
-    {
-      "id": "humpolec-culture-2026-12-31-1600-svareny-sane-moby-dick",
-      "category": "culture",
-      "subcategory": "concert",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Horní náměstí",
-      "title": "Svařený sáně – Moby Dick",
-      "date": "2026-12-31",
-      "startTime": "16:00",
-      "startIso": "2026-12-31T15:00:00.000Z",
-      "endIso": "2026-12-31T17:00:00.000Z",
-      "url": "https://humpolec.cz/akce/svareny-sane-moby-dick/",
-      "sourceUrl": "https://humpolec.cz/akce/svareny-sane-moby-dick/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/470198215_921914373251133_2562582203432244515_n-450x300.jpg.webp"
     },
     {
       "id": "humpolec-culture-2027-01-01-1000-tovarna-na-krasno",
@@ -1241,6 +1131,23 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/01/ples2.jpg.webp"
     },
     {
+      "id": "humpolec-cinema-2027-01-09-2000-vyvoleny",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kino Humpolec",
+      "title": "Vyvolený",
+      "subtitle": "140 Kč",
+      "date": "2027-01-09",
+      "startTime": "20:00",
+      "startIso": "2027-01-09T19:00:00.000Z",
+      "endIso": "2027-01-09T21:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/80466-vyvoleny?utm_campaign=smsticket-prodejni-odkaz",
+      "sourceUrl": "https://humpolec.cz/akce/vyvoleny-2/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-R26007-001-450x300.png.webp"
+    },
+    {
       "id": "hb-pool-2027-01-10-1100-1300",
       "category": "sport",
       "subcategory": "pool",
@@ -1290,6 +1197,23 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "humpolec-cinema-2027-01-10-1500-angry-birds-ve-filmu-3",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kino Humpolec",
+      "title": "Angry Birds ve filmu 3",
+      "subtitle": "130 Kč – 160 Kč",
+      "date": "2027-01-10",
+      "startTime": "15:00",
+      "startIso": "2027-01-10T14:00:00.000Z",
+      "endIso": "2027-01-10T16:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/80436-angry-birds-ve-filmu-3?utm_campaign=smsticket-prodejni-odkaz",
+      "sourceUrl": "https://humpolec.cz/akce/angry-birds-ve-filmu-3-4/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26054-001-450x300.jpg.webp"
+    },
+    {
       "id": "svetla-kytice-122240",
       "category": "culture",
       "subcategory": "theatre",
@@ -1305,6 +1229,23 @@
       "url": "https://shop.entradio.cz/event/122240",
       "sourceUrl": "https://kyticesvetla.cz/akce/46649",
       "imageUrl": "https://attendio-library.attendio.online/675965eda27e9e9ea90ca5f80a7355ff32d7ce16.jpg"
+    },
+    {
+      "id": "humpolec-cinema-2027-01-10-1900-lajna-konecne-film",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kino Humpolec",
+      "title": "Lajna – Konečně film!",
+      "subtitle": "160 Kč",
+      "date": "2027-01-10",
+      "startTime": "19:00",
+      "startIso": "2027-01-10T18:00:00.000Z",
+      "endIso": "2027-01-10T20:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/80462-lajna-konecne-film-?utm_campaign=smsticket-prodejni-odkaz",
+      "sourceUrl": "https://humpolec.cz/akce/lajna-konecne-film-3/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/lajna_web_poster_1413x2000-450x300.jpg.webp"
     },
     {
       "id": "svetla-kytice-147701",
@@ -1605,8 +1546,9 @@
       "city": "svetla",
       "label": "Světlá – Veřejné bruslení (Pěšinky)",
       "url": "https://www.pesinky.cz/",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "svetla_kytice": {
       "id": "svetla_kytice",
@@ -1614,15 +1556,16 @@
       "label": "Světlá – KD Kytice / Kivadlo (kino a kultura)",
       "url": "https://kyticesvetla.cz/kultura",
       "ok": true,
-      "count": 15
+      "count": 11
     },
     "svetla_mesto": {
       "id": "svetla_mesto",
       "city": "svetla",
       "label": "Světlá – Kalendář města (svetlans.cz)",
       "url": "https://www.svetlans.cz/kalendar-udalosti",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "fetch failed"
     },
     "hb_pool": {
       "id": "hb_pool",
@@ -1687,7 +1630,7 @@
       "label": "Humpolec – Kulturní akce (MěKIS)",
       "url": "https://humpolec.cz/akce/",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     "hb_pool_status": {
       "id": "hb_pool_status",

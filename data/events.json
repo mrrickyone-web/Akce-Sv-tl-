@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2027-01-01T14:18:41.111Z",
+  "lastUpdated": "2027-01-01T23:06:07.111Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.4,
-    "kidsPoolTempC": 32.9,
+    "poolTempC": 27.8,
+    "kidsPoolTempC": 31.8,
     "poolOccupancy": {
-      "occupied": 20,
+      "occupied": 0,
       "capacity": 116
     },
     "saunaOccupancy": {
-      "occupied": 6,
+      "occupied": 0,
       "capacity": 30
     },
     "sourceUrl": "https://www.brodskasportovni.cz/plavecky-bazen-sauna/"
@@ -165,24 +165,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "humpolec-culture-2027-01-01-1000-tovarna-na-krasno",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "8SMIČKA – zóna pro umění",
-      "title": "Továrna na krásno",
-      "subtitle": "8 Kč • Probíhá do 31. 10.",
-      "date": "2027-01-01",
-      "startTime": "10:00",
-      "endTime": "18:00",
-      "startIso": "2027-01-01T09:00:00.000Z",
-      "endIso": "2027-01-01T17:00:00.000Z",
-      "url": "https://humpolec.cz/akce/tovarna-na-krasno/",
-      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-krasno/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
-    },
-    {
       "id": "humpolec-culture-2027-01-01-1100-novorocni-ctyrlistek",
       "category": "culture",
       "subcategory": "event",
@@ -198,24 +180,6 @@
       "url": "https://humpolec.cz/akce/novorocni-ctyrlistek/",
       "sourceUrl": "https://humpolec.cz/akce/novorocni-ctyrlistek/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/12/logo-slapoty-b-100x100-1.png.webp"
-    },
-    {
-      "id": "humpolec-culture-2027-01-01-1130-vernisaz-a-vanocni-vystava-betlemu-v-kla",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Želivský Klášter",
-      "title": "Vernisáž a vánoční výstava betlémů v Klášteře Želiv",
-      "subtitle": "Probíhá do 15. 1.",
-      "date": "2027-01-01",
-      "startTime": "11:30",
-      "endTime": "16:00",
-      "startIso": "2027-01-01T10:30:00.000Z",
-      "endIso": "2027-01-01T15:00:00.000Z",
-      "url": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
-      "sourceUrl": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
       "id": "hb-pool-2027-01-01-1300-2000",
@@ -251,74 +215,6 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
-      "id": "hb-mdko-cinema-2027-01-01-1600-angry-birds-ve-filmu-3",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Angry Birds ve filmu 3",
-      "subtitle": "Animovaný, komedie / dabing • Vstupné: 160,- / přístupný / 96 min.",
-      "date": "2027-01-01",
-      "startTime": "16:00",
-      "startIso": "2027-01-01T15:00:00.000Z",
-      "endIso": "2027-01-01T16:36:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=PKzopTMCceEoG%2ffN9nzM%2fQ",
-      "sourceUrl": "https://mdko.cz/program-kina/angry-birds-ve-filmu-3-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8021.jpg?m=1796115496"
-    },
-    {
-      "id": "hb-mdko-cinema-2027-01-01-1800-avengers-doomsday",
-      "category": "cinema",
-      "subcategory": "movie",
-      "city": "hb",
-      "cityName": "Havlíčkův Brod",
-      "venue": "Kino Ostrov",
-      "title": "Avengers: Doomsday",
-      "subtitle": "Fantasy, Sci-fi / titulky • Vstupné: 180,- / od 12 let / 150 min.",
-      "date": "2027-01-01",
-      "startTime": "18:00",
-      "startIso": "2027-01-01T17:00:00.000Z",
-      "endIso": "2027-01-01T19:30:00.000Z",
-      "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=dVBNvvYqKAMooNynuHS2VQ",
-      "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-3.html",
-      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8006.jpg?m=1796115051"
-    },
-    {
-      "id": "humpolec-culture-2027-01-01-1800-adventni-putovani-s-pernickem",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Humpolec",
-      "title": "Adventní putování s Perníčkem",
-      "subtitle": "Probíhá do 9. 1.",
-      "date": "2027-01-01",
-      "startTime": "18:00",
-      "startIso": "2027-01-01T17:00:00.000Z",
-      "endIso": "2027-01-01T19:00:00.000Z",
-      "url": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
-      "sourceUrl": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Adventni-putovani-s-Pernickem-herni-karta2-450x300.jpg.webp"
-    },
-    {
-      "id": "humpolec-culture-2027-01-01-1800-betlemy-z-dilny-pavla-zavisky",
-      "category": "culture",
-      "subcategory": "exhibition",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Knihovna Jiřiny Zábranové",
-      "title": "Betlémy z dílny Pavla Závišky",
-      "subtitle": "zdarma • Probíhá do 6. 1.",
-      "date": "2027-01-01",
-      "startTime": "18:00",
-      "startIso": "2027-01-01T17:00:00.000Z",
-      "endIso": "2027-01-01T19:00:00.000Z",
-      "url": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
-      "sourceUrl": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/1000004283-450x300.jpg.webp"
-    },
-    {
       "id": "hb-pool-2027-01-02-0900-1100",
       "category": "sport",
       "subcategory": "pool",
@@ -333,6 +229,42 @@
       "endIso": "2027-01-02T10:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "humpolec-culture-2027-01-02-1000-tovarna-na-krasno",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "8SMIČKA – zóna pro umění",
+      "title": "Továrna na krásno",
+      "subtitle": "8 Kč • Probíhá do 31. 10.",
+      "date": "2027-01-02",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "startIso": "2027-01-02T09:00:00.000Z",
+      "endIso": "2027-01-02T17:00:00.000Z",
+      "url": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "sourceUrl": "https://humpolec.cz/akce/tovarna-na-krasno/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/tovarna-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2027-01-02-1130-vernisaz-a-vanocni-vystava-betlemu-v-kla",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Želivský Klášter",
+      "title": "Vernisáž a vánoční výstava betlémů v Klášteře Želiv",
+      "subtitle": "Probíhá do 15. 1.",
+      "date": "2027-01-02",
+      "startTime": "11:30",
+      "endTime": "16:00",
+      "startIso": "2027-01-02T10:30:00.000Z",
+      "endIso": "2027-01-02T15:00:00.000Z",
+      "url": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
+      "sourceUrl": "https://humpolec.cz/akce/vernisaz-a-vanocni-vystava-betlemu-v-klastere-zeliv/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/10/klaster_zeliv-450x300.png.webp"
     },
     {
       "id": "hb-sauna-2027-01-02-1400-2100",
@@ -400,6 +332,40 @@
       "url": "https://prodej2.disdata.cz/(S(bc3updrrwqrllohuws1fscie))/akce3.aspx?id=6OFy79f%2b1s4ACg56vls97w",
       "sourceUrl": "https://mdko.cz/program-kina/wildwood-tajemstvi-zakazaneho-lesa-2.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/8/8029.jpg?m=1796115816"
+    },
+    {
+      "id": "humpolec-culture-2027-01-02-1800-adventni-putovani-s-pernickem",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Humpolec",
+      "title": "Adventní putování s Perníčkem",
+      "subtitle": "Probíhá do 9. 1.",
+      "date": "2027-01-02",
+      "startTime": "18:00",
+      "startIso": "2027-01-02T17:00:00.000Z",
+      "endIso": "2027-01-02T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "sourceUrl": "https://humpolec.cz/akce/adventni-putovani-s-pernickem/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/Adventni-putovani-s-Pernickem-herni-karta2-450x300.jpg.webp"
+    },
+    {
+      "id": "humpolec-culture-2027-01-02-1800-betlemy-z-dilny-pavla-zavisky",
+      "category": "culture",
+      "subcategory": "exhibition",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Knihovna Jiřiny Zábranové",
+      "title": "Betlémy z dílny Pavla Závišky",
+      "subtitle": "zdarma • Probíhá do 6. 1.",
+      "date": "2027-01-02",
+      "startTime": "18:00",
+      "startIso": "2027-01-02T17:00:00.000Z",
+      "endIso": "2027-01-02T19:00:00.000Z",
+      "url": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
+      "sourceUrl": "https://humpolec.cz/akce/betlemy-z-dilny-pavla-zavisky/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/1000004283-450x300.jpg.webp"
     },
     {
       "id": "hb-mdko-cinema-2027-01-02-2000-lajna-konecne-film",
@@ -1000,6 +966,23 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "hb-mdko-cinema-2027-01-08-1730-jumanji-velky-utek",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Jumanji: Velký útěk",
+      "subtitle": "Dobrodružný, komedie / dabing • Vstupné: 180,- / přístupný / 121 min.",
+      "date": "2027-01-08",
+      "startTime": "17:30",
+      "startIso": "2027-01-08T16:30:00.000Z",
+      "endIso": "2027-01-08T18:31:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=mPHBO0TETuMAE5P2Qv3Rjg",
+      "sourceUrl": "https://mdko.cz/program-kina/jumanji-velky-utek-4.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8025.jpg?m=1796115584"
+    },
+    {
       "id": "hb-kluboko-2027-01-08-2000-40-let-totalniho-masakru-tour-2027",
       "category": "culture",
       "subcategory": "concert",
@@ -1014,6 +997,23 @@
       "endIso": "2027-01-08T22:00:00.000Z",
       "url": "https://kluboko.cz/detail-akce/829-40-let-totalniho-masakru-tour-2027",
       "sourceUrl": "https://kluboko.cz/detail-akce/829-40-let-totalniho-masakru-tour-2027"
+    },
+    {
+      "id": "hb-mdko-cinema-2027-01-08-2000-lajna-konecne-film",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Lajna - Konečně film!",
+      "subtitle": "Komedie • Vstupné: 180,- / od 15 let / 109 min.",
+      "date": "2027-01-08",
+      "startTime": "20:00",
+      "startIso": "2027-01-08T19:00:00.000Z",
+      "endIso": "2027-01-08T20:49:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=DPxYfCu1YBaiOpxrfgfarQ",
+      "sourceUrl": "https://mdko.cz/program-kina/lajna-konecne-film-3.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8060.jpg?m=1798718644"
     },
     {
       "id": "humpolec-cinema-2027-01-08-2000-lajna-konecne-film",
@@ -1098,6 +1098,23 @@
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
     },
     {
+      "id": "hb-mdko-cinema-2027-01-09-1700-nezkrotne-princezny",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Nezkrotné princezny",
+      "subtitle": "Animovaný, rodinný / dabing • Vstupné: 160,- / přístupný / 91 min.",
+      "date": "2027-01-09",
+      "startTime": "17:00",
+      "startIso": "2027-01-09T16:00:00.000Z",
+      "endIso": "2027-01-09T17:31:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=16mOwnp3Jnkn5c8iXciQMg",
+      "sourceUrl": "https://mdko.cz/program-kina/nezkrotne-princezny.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8066.jpg?m=1798816752"
+    },
+    {
       "id": "humpolec-cinema-2027-01-09-1700-angry-birds-ve-filmu-3",
       "category": "cinema",
       "subcategory": "movie",
@@ -1113,6 +1130,23 @@
       "url": "https://www.smsticket.cz/vstupenky/80435-angry-birds-ve-filmu-3?utm_campaign=smsticket-prodejni-odkaz",
       "sourceUrl": "https://humpolec.cz/akce/angry-birds-ve-filmu-3-3/",
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/11/P-U26054-001-450x300.jpg.webp"
+    },
+    {
+      "id": "hb-mdko-cinema-2027-01-09-1900-papirovy-tygr",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Papírový tygr",
+      "subtitle": "Thriller / titulky • Vstupné: 180,- / od 12 let / 115 min.",
+      "date": "2027-01-09",
+      "startTime": "19:00",
+      "startIso": "2027-01-09T18:00:00.000Z",
+      "endIso": "2027-01-09T19:55:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=Rf2OfNcshRh7ulp1vPtw8g",
+      "sourceUrl": "https://mdko.cz/program-kina/papirovy-tygr.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8067.jpg?m=1798817376"
     },
     {
       "id": "humpolec-culture-2027-01-09-2000-myslivecky-ples-v-kejzlici",
@@ -1195,6 +1229,23 @@
       "endIso": "2027-01-10T20:30:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
+    },
+    {
+      "id": "hb-mdko-cinema-2027-01-10-1500-angry-birds-ve-filmu-3",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Angry Birds ve filmu 3",
+      "subtitle": "Animovaný, komedie / dabing • Vstupné: 160,- / přístupný / 96 min.",
+      "date": "2027-01-10",
+      "startTime": "15:00",
+      "startIso": "2027-01-10T14:00:00.000Z",
+      "endIso": "2027-01-10T15:36:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=%2bgtQeimg2LMxdynQxqj50Q",
+      "sourceUrl": "https://mdko.cz/program-kina/angry-birds-ve-filmu-3-4.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8021.jpg?m=1796115496"
     },
     {
       "id": "humpolec-cinema-2027-01-10-1500-angry-birds-ve-filmu-3",
@@ -1299,6 +1350,40 @@
       "imageUrl": "https://attendio-library.attendio.online/e3e9f7dfd560ae27a7e9b2868a9e288ec3c409ad.jpg"
     },
     {
+      "id": "hb-mdko-cinema-2027-01-14-1700-biograf-sen-tango-pro-3",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Biograf Sen: Tango pro 3",
+      "subtitle": "Romantický, komedie, taneční • Vstupné: 80,- / od 12 let / 111 min.",
+      "date": "2027-01-14",
+      "startTime": "17:00",
+      "startIso": "2027-01-14T16:00:00.000Z",
+      "endIso": "2027-01-14T17:51:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=dmb6i8WnEVA2KWEndJl7ag",
+      "sourceUrl": "https://mdko.cz/program-kina/biograf-sen-tango-pro-3.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7790.jpg?m=1790756606"
+    },
+    {
+      "id": "hb-mdko-cinema-2027-01-15-1800-drevorubec",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Dřevorubec",
+      "subtitle": "Romantický, komedie • Vstupné: 180,- / od 12 let / 98 min.",
+      "date": "2027-01-15",
+      "startTime": "18:00",
+      "startIso": "2027-01-15T17:00:00.000Z",
+      "endIso": "2027-01-15T18:38:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=MeAwI5t8udz9BH%2bUkKhX9A",
+      "sourceUrl": "https://mdko.cz/program-kina/drevorubec-5.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/7/7886.jpg?m=1793696098"
+    },
+    {
       "id": "hb-kdostrov-2027-01-15-1900-maturitni-ples-oahs-i",
       "category": "culture",
       "subcategory": "event",
@@ -1345,6 +1430,23 @@
       "sourceUrl": "https://kyticesvetla.cz/akce/57168"
     },
     {
+      "id": "hb-mdko-cinema-2027-01-16-1730-avengers-doomsday-3d",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Avengers: Doomsday - 3D",
+      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / min.",
+      "date": "2027-01-16",
+      "startTime": "17:30",
+      "startIso": "2027-01-16T16:30:00.000Z",
+      "endIso": "2027-01-16T18:30:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=7PiOQ4GXRhnOopI%2bZf1oTQ",
+      "sourceUrl": "https://mdko.cz/program-kina/avengers-doomsday-3d-3.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8013.jpg?m=1796115182"
+    },
+    {
       "id": "svetla-kytice-150268",
       "category": "culture",
       "subcategory": "event",
@@ -1358,6 +1460,40 @@
       "endIso": "2027-01-16T21:00:00.000Z",
       "url": "https://shop.entradio.cz/event/150268",
       "sourceUrl": "https://kyticesvetla.cz/akce/57150"
+    },
+    {
+      "id": "hb-mdko-cinema-2027-01-16-2015-lajna-konecne-film",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Lajna - Konečně film!",
+      "subtitle": "Komedie • Vstupné: 180,- / od 15 let / 109 min.",
+      "date": "2027-01-16",
+      "startTime": "20:15",
+      "startIso": "2027-01-16T19:15:00.000Z",
+      "endIso": "2027-01-16T21:04:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=pEdtrKclc6jdFk6wflF0qA",
+      "sourceUrl": "https://mdko.cz/program-kina/lajna-konecne-film-4.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8060.jpg?m=1798718644"
+    },
+    {
+      "id": "hb-mdko-cinema-2027-01-17-1500-asterix-a-obelix-kralovstvi-nubie",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Asterix a Obelix: Království Núbie",
+      "subtitle": "Animovaný, dobrodružný / dabing • Vstupné: 160,- / přístupný / 86 min.",
+      "date": "2027-01-17",
+      "startTime": "15:00",
+      "startIso": "2027-01-17T14:00:00.000Z",
+      "endIso": "2027-01-17T15:26:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=He0qOZWKI2xgD%2bMBEz4uNA",
+      "sourceUrl": "https://mdko.cz/program-kina/asterix-a-obelix-kralovstvi-nubie-4.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8019.jpg?m=1796115333"
     },
     {
       "id": "svetla-kytice-147715",
@@ -1443,6 +1579,23 @@
       "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/09/7-padu.jpg.webp"
     },
     {
+      "id": "hb-mdko-cinema-2027-01-22-2000-duna-cast-treti",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Duna: Část třetí",
+      "subtitle": "Fantasy, Sci-fi / dabing • Vstupné: 180,- / od 12 let / 150 min.",
+      "date": "2027-01-22",
+      "startTime": "20:00",
+      "startIso": "2027-01-22T19:00:00.000Z",
+      "endIso": "2027-01-22T21:30:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=qoq0ZWGta3L2wMVvvTvALA",
+      "sourceUrl": "https://mdko.cz/program-kina/duna-cast-treti-5.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8007.jpg?m=1796115093"
+    },
+    {
       "id": "svetla-kytice-150269",
       "category": "culture",
       "subcategory": "event",
@@ -1472,6 +1625,23 @@
       "endIso": "2027-01-24T16:30:00.000Z",
       "url": "https://www.kdostrov.cz/detsky-karneval",
       "sourceUrl": "https://www.kdostrov.cz/detsky-karneval"
+    },
+    {
+      "id": "hb-mdko-cinema-2027-01-24-1500-nezkrotne-princezny",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Nezkrotné princezny",
+      "subtitle": "Animovaný, rodinný / dabing • Vstupné: 160,- / přístupný / 91 min.",
+      "date": "2027-01-24",
+      "startTime": "15:00",
+      "startIso": "2027-01-24T14:00:00.000Z",
+      "endIso": "2027-01-24T15:31:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=AyZVjw%2b3JgZPplk6IW5zYQ",
+      "sourceUrl": "https://mdko.cz/program-kina/nezkrotne-princezny-2.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8066.jpg?m=1798816752"
     },
     {
       "id": "hb-mdko-culture-2027-01-25-1800-mammapohyb-ve-vzduchu",
@@ -1508,6 +1678,40 @@
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7485.jpg?m=1779089069"
     },
     {
+      "id": "hb-mdko-cinema-2027-01-29-1730-angry-birds-ve-filmu-3",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Angry Birds ve filmu 3",
+      "subtitle": "Animovaný, komedie / dabing • Vstupné: 160,- / přístupný / 96 min.",
+      "date": "2027-01-29",
+      "startTime": "17:30",
+      "startIso": "2027-01-29T16:30:00.000Z",
+      "endIso": "2027-01-29T18:06:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=gAQq7BPkUuEgh2zZCdBHNA",
+      "sourceUrl": "https://mdko.cz/program-kina/angry-birds-ve-filmu-3-5.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8021.jpg?m=1796115496"
+    },
+    {
+      "id": "hb-mdko-cinema-2027-01-29-1930-lajna-konecne-film",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "Kino Ostrov",
+      "title": "Lajna - Konečně film!",
+      "subtitle": "Komedie • Vstupné: 180,- / od 15 let / 109 min.",
+      "date": "2027-01-29",
+      "startTime": "19:30",
+      "startIso": "2027-01-29T18:30:00.000Z",
+      "endIso": "2027-01-29T20:19:00.000Z",
+      "url": "https://prodej2.disdata.cz/(S(k3nbyhanx3lvvmetxha3hpti))/akce3.aspx?id=CSoYeemP7s%2fPG7doaINwTQ",
+      "sourceUrl": "https://mdko.cz/program-kina/lajna-konecne-film-5.html",
+      "imageUrl": "https://mdko.cz/photos/texty/_n/8/8060.jpg?m=1798718644"
+    },
+    {
       "id": "hb-kdostrov-2027-01-30-1000-nejvetsi-k-pop-show",
       "category": "culture",
       "subcategory": "concert",
@@ -1538,6 +1742,22 @@
       "endIso": "2027-02-05T22:00:00.000Z",
       "url": "https://kluboko.cz/detail-akce/828-gothic-rock-koncert",
       "sourceUrl": "https://kluboko.cz/detail-akce/828-gothic-rock-koncert"
+    },
+    {
+      "id": "hb-kdostrov-2027-02-06-1900-ples-ceskeho-cerveneho-krize",
+      "category": "culture",
+      "subcategory": "event",
+      "city": "hb",
+      "cityName": "Havlíčkův Brod",
+      "venue": "KD Ostrov",
+      "title": "PLES ČESKÉHO ČERVENÉHO KŘÍŽE",
+      "subtitle": "Plesy",
+      "date": "2027-02-06",
+      "startTime": "19:00",
+      "startIso": "2027-02-06T18:00:00.000Z",
+      "endIso": "2027-02-06T20:30:00.000Z",
+      "url": "https://www.kdostrov.cz/ples-ceskeho-cerveneho-krize",
+      "sourceUrl": "https://www.kdostrov.cz/ples-ceskeho-cerveneho-krize"
     }
   ],
   "sources": {
@@ -1579,7 +1799,7 @@
       "label": "Havlíčkův Brod – Kino Ostrov (MDKO)",
       "url": "https://mdko.cz/program-kina/",
       "ok": true,
-      "count": 6
+      "count": 18
     },
     "hb_mdko_divadlo": {
       "id": "hb_mdko_divadlo",
@@ -1595,7 +1815,7 @@
       "label": "Havlíčkův Brod – KD Ostrov",
       "url": "https://www.kdostrov.cz/program",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "hb_kluboko": {
       "id": "hb_kluboko",

@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2027-01-01T23:06:07.111Z",
+  "lastUpdated": "2027-01-02T04:23:42.632Z",
   "timezone": "Europe/Prague",
   "poolStatus": {
-    "poolTempC": 27.8,
-    "kidsPoolTempC": 31.8,
+    "poolTempC": 28,
+    "kidsPoolTempC": 33.1,
     "poolOccupancy": {
       "occupied": 0,
       "capacity": 116
@@ -163,23 +163,6 @@
       "endIso": "2026-12-31T12:00:00.000Z",
       "url": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999",
       "sourceUrl": "https://rozpis.eu/public/schedule?tenantId=39567125-a950-06ee-676b-2ff66968ac18&resource=999"
-    },
-    {
-      "id": "humpolec-culture-2027-01-01-1100-novorocni-ctyrlistek",
-      "category": "culture",
-      "subcategory": "event",
-      "city": "humpolec",
-      "cityName": "Humpolec",
-      "venue": "Orlík nad Humpolcem",
-      "title": "Novoroční čtyřlístek",
-      "date": "2027-01-01",
-      "startTime": "11:00",
-      "endTime": "16:00",
-      "startIso": "2027-01-01T10:00:00.000Z",
-      "endIso": "2027-01-01T15:00:00.000Z",
-      "url": "https://humpolec.cz/akce/novorocni-ctyrlistek/",
-      "sourceUrl": "https://humpolec.cz/akce/novorocni-ctyrlistek/",
-      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2025/12/logo-slapoty-b-100x100-1.png.webp"
     },
     {
       "id": "hb-pool-2027-01-01-1300-2000",
@@ -1331,6 +1314,23 @@
       "url": "https://prodej2.disdata.cz:3443/(S(nt40wsihe5unddq5tqol5vj2))/akce3.aspx?id=26y1LrVCQByeWh%2fxkuAjDA",
       "sourceUrl": "https://mdko.cz/program-divadla/jiri-pavlica-hradistan.html",
       "imageUrl": "https://mdko.cz/photos/texty/_n/7/7280.jpg?m=1773136006"
+    },
+    {
+      "id": "humpolec-cinema-2027-01-12-1900-filmovy-klub-cizinec",
+      "category": "cinema",
+      "subcategory": "movie",
+      "city": "humpolec",
+      "cityName": "Humpolec",
+      "venue": "Kino Humpolec",
+      "title": "FILMOVÝ KLUB – Cizinec",
+      "subtitle": "120 Kč FK / 140 Kč",
+      "date": "2027-01-12",
+      "startTime": "19:00",
+      "startIso": "2027-01-12T18:00:00.000Z",
+      "endIso": "2027-01-12T20:00:00.000Z",
+      "url": "https://www.smsticket.cz/vstupenky/80467-filmovy-klub-cizinec?utm_campaign=smsticket-prodejni-odkaz",
+      "sourceUrl": "https://humpolec.cz/akce/filmovy-klub-cizinec/",
+      "imageUrl": "https://humpolec.cz/wp-content/smush-webp/2026/12/C-digiposter-pravepromitame-1-450x300.png.webp"
     },
     {
       "id": "svetla-kytice-147710",
